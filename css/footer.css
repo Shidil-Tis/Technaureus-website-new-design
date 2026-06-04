@@ -68,6 +68,7 @@
 /* Branding & Address styling */
 .footer-branding-col {
   padding-left: 1.053rem; /* 20px / 19 */
+  border-left: 0.123rem solid #000;
 }
 
 .footer-logo {
@@ -84,7 +85,6 @@
   display: flex;
   flex-direction: column;
   gap: 1.053rem; /* 20px / 19 */
-  border-left: 0.053rem solid var(--border-medium); /* 1px / 19 */
   padding-left: 1.579rem; /* 30px / 19 */
 }
 

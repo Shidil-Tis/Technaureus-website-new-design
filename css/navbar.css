@@ -112,7 +112,7 @@
   background-color: var(--bg-light);
 }
 
-.action-icon-btn img {
+.action-icon-btn svg {
   width: 1rem; /* 19px / 19 */
   height: 1rem;
 }
