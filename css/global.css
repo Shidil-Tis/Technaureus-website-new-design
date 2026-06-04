@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Reset and base styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Color system */
+  --primary-blue: #084b81;
+  --secondary-dark: #241e20;
+  --base-dark: #090914;
+  --neutral-dark: #191d23;
+  --text-sub: #464646;
+  --blue-gray-500: #64748b;
+  --border-gray: #dfdfdf;
+  --border-medium: #bcbcbc;
+  --bg-light: #f8f8f8;
+  --bg-white: #ffffff;
+  --accent-cyan: #03c8ff;
+  --accent-purple: #843970;
+
+  /* Font system */
+  --font-primary: 'Outfit', 'Sofia Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-secondary: 'Poppins', sans-serif;
+  --font-tertiary: 'DM Sans', sans-serif;
+}
+
+html {
+  font-size: 19px;
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+@media (max-width: 1600px) {
+  html { font-size: 17px; }
+}
+@media (max-width: 1400px) {
+  html { font-size: 16px; }
+}
+@media (max-width: 1199px) {
+  html { font-size: 15px; }
+}
+@media (max-width: 991px) {
+  html { font-size: 14px; }
+}
+@media (max-width: 767px) {
+  html { font-size: 13px; }
+}
+@media (max-width: 575px) {
+  html { font-size: 12px; }
+}
+
+body {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--base-dark);
+  background-color: var(--bg-white);
+  min-height: 100%;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Common layout utility classes */
+.container {
+  width: 100%;
+  max-width: 75.47rem; /* 1434px / 19 */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Button variants */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.737rem 1.21rem; /* 14px 23px */
+  border-radius: 1.684rem; /* 32px */
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 0.842rem; /* 16px */
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--primary-blue);
+  color: var(--bg-white);
+  border: 1px solid var(--primary-blue);
+}
+
+.btn-primary:hover {
+  /* background-color: transparent; */
+  color: #6abafb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(8, 75, 129, 0.55);
+}
+
+
+.btn-secondary {
+  position: relative;
+  background-color: transparent;
+  color: var(--base-dark);
+  border: 0.042rem solid var(--base-dark);
+  overflow: hidden;
+  transition: color 0.4s ease, border-color 0.4s ease;
+  z-index: 0;
+}
+
+.btn-secondary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #1f7dc9; /* blue fill — swap to any color you like */
+  transform: scaleX(0);
+  transform-origin: left center;
+  z-index: -1;
+  transition: none;
+}
+
+.btn-secondary:hover {
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.btn-secondary:hover::before {
+  animation: fillBounce 1.2s cubic-bezier(0.05, 0.6, 0.3, 1) forwards;
+}
+
+@keyframes fillBounce {
+  0%   { transform: scaleX(0); }
+  72%  { transform: scaleX(1.07); }
+  82%  { transform: scaleX(0.97); }
+  90%  { transform: scaleX(1.02); }
+  100% { transform: scaleX(1); }
+}
+
+.btn-contact {
+  background-color: var(--bg-white);
+  color: var(--base-dark);
+  border: 0.053rem solid var(--primary-blue); /* 1px */
+}
+
+.btn-contact:hover {
+  background-color: var(--primary-blue);
+  color: var(--bg-white);
+  transform: translateY(-2px);
+}
+
+.btn-talk {
+  background-color: var(--primary-blue);
+  color: var(--bg-white);
+  border: 0.053rem solid var(--bg-white); /* 1px */
+  gap: 0.474rem; /* 9px */
+  box-shadow: 0 4px 16px rgba(0,0,0,0.16);
+}
+
+.btn-talk:hover {
+  background-color: var(--bg-white);
+  color: var(--primary-blue);
+  border-color: var(--primary-blue);
+  transform: translateY(-2px);
+}
+
+.btn-talk img {
+  width: 1.105rem; /* 21px */
+  height: 1.105rem; /* 21px */
+}
