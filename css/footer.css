@@ -67,12 +67,12 @@
 
 /* Branding & Address styling */
 .footer-branding-col {
-  padding-left: 1.053rem; /* 20px / 19 */
+  padding-left: 2.37rem; /* 20px / 19 */
   border-left: 0.123rem solid #000;
 }
 
 .footer-logo {
-  width: 13.158rem; /* 250px / 19 */
+  width: 21.75rem; /* 250px / 19 */
   margin-bottom: 2.105rem; /* 40px / 19 */
 }
 
@@ -83,24 +83,31 @@
 
 .address-container {
   display: flex;
-  flex-direction: column;
-  gap: 1.053rem; /* 20px / 19 */
-  padding-left: 1.579rem; /* 30px / 19 */
+  flex-direction: row;        /* change from column to row */
+  gap: 1.053rem;
+  /* padding-left: 1.579rem; */
+  align-items: flex-start;   /* align to top */
 }
 
 .address-header {
   display: flex;
+  flex-direction: column;    /* stack flag above country name */
   align-items: center;
-  gap: 0.526rem; /* 10px / 19 */
+  gap: 0.4rem;
+  flex-shrink: 0;            /* prevent it from shrinking */
+  padding-top: 0.1rem;       /* slight top alignment tweak */
+}
+
+.address-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.789rem;
 }
 
 /* Flag shape */
-.flag-icon {
-  width: 1.263rem; /* 24px / 19 */
-  height: 0.842rem; /* 16px / 19 */
-  display: flex;
-  flex-direction: column;
-  border: 0.053rem solid rgba(0, 0, 0, 0.05);
+.flag-icon svg {
+  width: 2.375rem;
+height: 1.8125rem;
 }
 
 .flag-stripe {

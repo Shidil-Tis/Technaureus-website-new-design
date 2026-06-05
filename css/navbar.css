@@ -141,7 +141,7 @@
 }
 
 /* Secondary menu toggle button */
-.menu-grid-btn img {
+.menu-grid-btn svg {
   width: 1.523rem; /* 28.94px / 19 */
   height: 1.523rem;
 }
