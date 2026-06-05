@@ -1,17 +1,11 @@
 // document.addEventListener('DOMContentLoaded', () => {
 //   initAccordion();
 //   initTestimonialSlider();
-//   initSubjectSelector();
 // });
 
 document.addEventListener('DOMContentLoaded', () => {
   initAccordion();
   initTestimonialSlider();
-});
-
-document.addEventListener('components:loaded', () => {
-  initSubjectSelector();
-  initContactForm();
 });
 
 /**
@@ -142,36 +136,5 @@ function initTestimonialSlider() {
   nextBtn.addEventListener('click', () => {
     currentIndex = (currentIndex + 1) % testimonials.length;
     renderTestimonials();
-  });
-}
-
-/**
- * Subject tags selector pills for Contact Form
- */
-function initSubjectSelector() {
-  const subjectBtns = document.querySelectorAll('.subject-tag-btn');
-  
-  subjectBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      // Toggle selected class on button click
-      btn.classList.toggle('selected');
-      
-      // Update the underlying hidden input checkbox state
-      const checkboxId = btn.getAttribute('data-target');
-      const checkbox = document.getElementById(checkboxId);
-      if (checkbox) {
-        checkbox.checked = btn.classList.contains('selected');
-      }
-    });
-  });
-}
-
-function initContactForm() {
-  const form = document.getElementById('contact-form');
-  if (!form) return;
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    // handle submission here
   });
 }
