@@ -1,0 +1,418 @@
+/* =============================================================
+   case_study_detail.css — Single case study page styles
+   Base: 19px → scaled via global.css media queries
+
+   Sections:
+   1. Page-level layout
+   2. Header (tags, title, sidebar controls)
+   3. Hero image
+   4. Body (client overview + voices of success)
+   5. Reading mode
+   6. Related case studies
+   7. Responsive
+   ============================================================= */
+
+/* ─── 0. Shared container override ──────────────────────────── */
+.csd-container {
+  max-width: 85.47rem; /* wider than default, matches case studies */
+}
+
+/* ─── 1. Page-level layout ───────────────────────────────────── */
+.csd-page {
+  background-color: var(--bg-white);
+}
+
+/* ─── 2. HEADER SECTION ─────────────────────────────────────── */
+.csd-header-section {
+  padding-top: 9.474rem;   /* 180px / 19 — accounts for navbar */
+  padding-bottom: 0;
+}
+
+.csd-header-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2.105rem;
+  margin-bottom: 0.526rem;
+}
+
+/* Left column: tags + title */
+.csd-header-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.421rem; /* ~27px / 19 */
+  max-width: 52.579rem; /* 999px / 19 */
+}
+
+/* Tag group */
+.csd-tag-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.474rem; /* ~9px / 19 */
+}
+
+.csd-tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.421rem; /* ~8px */
+  align-items: center;
+}
+
+.csd-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 0.737rem;   /* 14px / 19 */
+  line-height: 1.053rem; /* 20px / 19 */
+  padding: 0.211rem 0.526rem; /* 4px 10px */
+  border-radius: 0.211rem;   /* 4px */
+  white-space: nowrap;
+  height: 1.895rem;          /* 36px / 19 */
+}
+
+.badge-location-grey {
+  background-color: #e8e8e8;
+  color: var(--base-dark);
+}
+
+.badge-blue {
+  background-color: #ddeeff;
+  color: var(--base-dark);
+}
+
+.badge-orange {
+  background-color: rgba(248, 153, 35, 0.16);
+  color: var(--base-dark);
+}
+
+.badge-green {
+  background-color: rgba(125, 255, 118, 0.16);
+  color: var(--base-dark);
+}
+
+/* Title */
+.csd-title {
+  font-family: var(--font-secondary); /* Poppins */
+  font-weight: 500;
+  font-size: 2.526rem;  /* 48px / 19 */
+  line-height: 3.684rem; /* 70px / 19 */
+  color: var(--base-dark);
+}
+
+/* Right column: reading mode + share */
+.csd-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.053rem;
+  padding-top: 0.526rem;
+  flex-shrink: 0;
+}
+
+.csd-reading-mode-control {
+  display: flex;
+  align-items: center;
+  gap: 0.526rem;
+}
+
+.csd-reading-mode-label {
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+  color: var(--base-dark);
+  font-weight: 400;
+}
+
+/* Reuse switch-toggle from case_studies: same tokens, no .case-studies-section scope */
+.csd-reading-mode-control .switch-toggle {
+  position: relative;
+  display: inline-block;
+  width: 3.158rem;
+  height: 1.684rem;
+}
+
+.csd-reading-mode-control .switch-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.csd-reading-mode-control .switch-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #e2e8f0;
+  transition: .3s;
+  border-radius: 1.684rem;
+}
+
+.csd-reading-mode-control .switch-slider::before {
+  content: "";
+  position: absolute;
+  height: 1.263rem;
+  width: 1.263rem;
+  left: 0.211rem;
+  bottom: 0.211rem;
+  background-color: var(--bg-white);
+  transition: .3s;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.csd-reading-mode-control .switch-toggle input:checked + .switch-slider {
+  background-color: var(--primary-blue);
+}
+
+.csd-reading-mode-control .switch-toggle input:checked + .switch-slider::before {
+  transform: translateX(1.474rem);
+}
+
+/* Share buttons */
+.csd-share-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.526rem;
+}
+
+.csd-share-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.737rem;   /* ~52px / 19 */
+  height: 2.737rem;
+  border-radius: 1.563rem;
+  border: 0.065rem solid #d2d2d2;
+  background-color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.csd-share-btn:hover {
+  background-color: var(--bg-light);
+  border-color: var(--primary-blue);
+}
+
+.csd-share-btn svg {
+  display: block;
+}
+
+/* ─── 3. HERO IMAGE ─────────────────────────────────────────── */
+.csd-hero-image-wrap {
+  padding: 0.526rem;
+  border-radius: 0.316rem;
+  overflow: hidden;
+  max-width: 54.211rem; /* ~1030px / 19 */
+}
+
+.csd-hero-image {
+  width: 100%;
+  height: 21.263rem; /* ~404px / 19 */
+  object-fit: cover;
+  border-radius: 0.316rem;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* Reading mode hides hero */
+.csd-page.reading-mode-active .csd-hero-image-wrap {
+  display: none;
+}
+
+/* ─── 4. BODY SECTION ───────────────────────────────────────── */
+.csd-body-section {
+  padding-top: 3.474rem;   /* ~66px / 19 */
+  padding-bottom: 4.211rem;
+}
+
+.csd-body-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 4.0rem; /* ~76px / 19 */
+  max-width: 58.632rem; /* ~1114px / 19 */
+}
+
+/* Client Overview */
+.csd-section-heading {
+  font-family: var(--font-secondary); /* Poppins */
+  font-weight: 500;
+  font-size: 1.842rem; /* ~35px / 19 */
+  line-height: 1.2;
+  color: var(--base-dark);
+  margin-bottom: 0.947rem;
+}
+
+.csd-body-text {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem; /* 19px / 19 — matches global body */
+  line-height: 1.684rem; /* 32px / 19 */
+  color: var(--secondary-dark);
+}
+
+.csd-body-text p {
+  margin-bottom: 1.053rem; /* ~20px */
+}
+
+.csd-body-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Voices of Success */
+.csd-voices-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.632rem; /* ~12px / 19 */
+}
+
+.csd-voices-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.csd-voices-title {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 2.368rem; /* ~45px / 19 */
+  line-height: 1.2;
+  color: var(--base-dark);
+}
+
+.csd-voices-sub {
+  font-family: var(--font-secondary);
+  font-weight: 300;
+  font-size: 0.842rem; /* 16px / 19 */
+  color: var(--base-dark);
+}
+
+/* Pull-quote */
+.csd-quote {
+  position: relative;
+  margin: 0;
+  padding: 1.158rem 0 1.158rem 2.947rem; /* 22px 0 22px 56px */
+}
+
+.csd-quote p {
+  font-family: 'Times New Roman', Georgia, serif;
+  font-weight: 400;
+  font-size: 0.895rem; /* ~17px / 19 */
+  line-height: 1.474rem; /* ~28px / 19 */
+  color: var(--base-dark);
+  margin: 0;
+}
+
+.csd-quote-mark {
+  display: block;
+  width: 2.316rem; /* ~44px / 19 */
+  height: 2.316rem;
+}
+
+.csd-quote-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.csd-quote-open {
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+}
+
+.csd-quote-close {
+  position: absolute;
+  right: 0;
+  bottom: 0.05rem;
+  transform: rotate(180deg);
+}
+
+/* ─── 5. READING MODE ───────────────────────────────────────── */
+.csd-page.reading-mode-active .csd-body-inner {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.csd-page.reading-mode-active .csd-body-text {
+  font-size: 1.053rem;
+  line-height: 1.842rem;
+}
+
+/* ─── 6. RELATED CASE STUDIES ───────────────────────────────── */
+.csd-related-section {
+  padding-top: 0;
+  padding-bottom: 5.263rem;
+}
+
+.csd-related-heading {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 1.648rem; /* ~31.3px / 19 */
+  color: var(--base-dark);
+  margin-bottom: 2.368rem; /* ~45px / 19 */
+  padding: 0.526rem;
+}
+
+/* Force 3-col grid for related cards; inherits all .cs-card styles */
+.csd-related-grid {
+  grid-template-columns: repeat(3, 1fr);
+  padding-bottom: 0;
+}
+
+/* ─── 7. RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .csd-related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .csd-header-inner {
+    flex-direction: column;
+  }
+  .csd-sidebar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .csd-share-group {
+    flex-direction: row;
+  }
+  .csd-hero-image-wrap {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .csd-header-section {
+    padding-top: 7.5rem;
+  }
+  .csd-title {
+    font-size: 1.842rem;
+    line-height: 2.526rem;
+  }
+  .csd-hero-image {
+    height: 14rem;
+  }
+  .csd-voices-title {
+    font-size: 1.684rem;
+  }
+  .csd-related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .csd-title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  .csd-quote {
+    padding-left: 0;
+  }
+  .csd-quote-open,
+  .csd-quote-close {
+    display: none;
+  }
+}

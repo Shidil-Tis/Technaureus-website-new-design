@@ -300,17 +300,17 @@
 /* Category badge colours — same as blogs */
 .badge-mobile {
   background-color: #def;
-  color: var(--primary-blue);
+  color: var(--base-dark);
 }
 
 .badge-cloud {
   background-color: rgba(248, 153, 35, 0.16);
-  color: #c26c00;
+  color: var(--base-dark);
 }
 
 .badge-catchweight {
   background-color: rgba(132, 57, 112, 0.12);
-  color: var(--accent-purple);
+  color: var(--base-dark);
 }
 
 .cs-card-title {
