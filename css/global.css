@@ -198,3 +198,130 @@ ul {
   width: 1.105rem; /* 21px */
   height: 1.105rem; /* 21px */
 }
+
+/* 6. Pagination — Figma uses rounded-rectangle buttons (not circles) */
+.cs-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.053rem; /* 20px / 19 */
+  border-top: 0.053rem solid #eaecf0;
+  margin-top: 0;
+}
+
+/* Previous / Next buttons */
+.cs-pagination-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.421rem; /* ~8px */
+  height: 2.316rem; /* ~44px / 19 */
+  padding: 0 0.737rem; /* ~14px */
+  border-radius: 0.421rem; /* ~8px */
+  border: 0.053rem solid #d0d5dd;
+  background-color: var(--bg-white);
+  color: var(--base-dark);
+  font-family: var(--font-primary); /* Poppins */
+  font-size: 0.737rem; /* 14px / 19 */
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  transition: all 0.25s ease;
+}
+
+.cs-pagination-btn svg {
+  transition: transform 0.25s ease;
+}
+
+.cs-pagination-btn:hover:not(:disabled) {
+  background-color: var(--primary-blue);
+  color: var(--bg-white);
+  border-color: var(--primary-blue);
+}
+
+.cs-prev-btn:hover:not(:disabled) svg {
+  transform: translateX(-3px);
+}
+
+.cs-next-btn:hover:not(:disabled) svg {
+  transform: translateX(3px);
+}
+
+.cs-pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Page number buttons */
+.cs-pagination-pages {
+  display: flex;
+  align-items: center;
+  gap: 0.105rem; /* ~2px */
+}
+
+.cs-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.105rem;  /* 40px / 19 */
+  height: 2.105rem;
+  border-radius: 0.421rem; /* 8px */
+  border: none;
+  background-color: transparent;
+  font-family: var(--font-primary);
+  font-size: 0.842rem; /* 16px / 19 */
+  font-weight: 400;
+  color: #667085;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cs-page-btn:hover {
+  background-color: rgba(8, 75, 129, 0.06);
+  color: var(--primary-blue);
+}
+
+.cs-page-btn.active {
+  background-color: #f9f5ff; /* Primary/50 from Figma */
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+.cs-page-dots {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.105rem;
+  height: 2.105rem;
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+  color: #667085;
+  font-weight: 500;
+}
+
+.ct-info-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 3.579rem; /* 68px / 19 */
+}
+
+.ct-info-title {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 3.211rem; /* 61px / 19 */
+  line-height: 4.316rem; /* 82px / 19 */
+  color: var(--base-dark);
+  text-align: center;
+}
+
+.ct-info-email-block {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.263rem; /* 5px / 19 */
+}

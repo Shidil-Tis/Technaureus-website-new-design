@@ -1,0 +1,436 @@
+/* =============================================================
+   portfolio.css — Portfolio page styles
+   Base: 19px → scaled via global.css media queries
+   Design: Figma node 735-11664 "Showcasing Excellence" section
+   Reuses: cs-pagination-* classes from global.css / case-studies.css
+   ============================================================= */
+
+/* ── 1. Page Section Wrapper ─────────────────────────────── */
+
+.pf-section {
+  padding-top: 9.474rem;   /* 180px / 19 — clears fixed navbar */
+  padding-bottom: 5rem;
+  background-color: var(--bg-white);
+}
+
+.pf-container {
+  /* Slightly wider than the default container to match Figma's 1434px content */
+  max-width: 80rem;
+}
+
+/* ── 2. Header Row ───────────────────────────────────────── */
+
+.pf-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4.737rem;  /* ~90px / 19 */
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.pf-title {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 3.158rem;  /* 60px / 19 */
+  color: var(--base-dark);
+  line-height: 1.15;
+}
+
+/* ── 3. Controls / Dropdown ──────────────────────────────── */
+
+.pf-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.053rem;
+}
+
+/* Reuse .dropdown-wrapper / .dropdown-toggle / .dropdown-menu patterns
+   from case-studies.css — just scope to .pf-section so they don't
+   collide with the cs- dropdown on other pages. */
+
+.pf-section .dropdown-wrapper {
+  position: relative;
+}
+
+.pf-section .dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 0.053rem solid #d9d9d9;
+  border-radius: 1.579rem;
+  padding: 0 1.579rem;
+  height: 2.474rem;
+  min-width: 8.684rem;
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+  font-weight: 400;
+  color: var(--base-dark);
+  background-color: var(--bg-white);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  gap: 0.526rem;
+}
+
+.pf-section .dropdown-toggle:hover {
+  border-color: var(--primary-blue);
+  box-shadow: 0 2px 8px rgba(8, 75, 129, 0.05);
+}
+
+.pf-section .dropdown-arrow {
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.pf-section .dropdown-wrapper.open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.pf-section .dropdown-menu {
+  position: absolute;
+  top: 115%;
+  right: 0;
+  background-color: var(--bg-white);
+  border: 0.053rem solid #e8e8ea;
+  border-radius: 0.526rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  min-width: 13rem;
+  z-index: 100;
+  padding: 0.421rem 0;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pf-section .dropdown-wrapper.open .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.pf-section .dropdown-item {
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+  color: var(--text-sub);
+  padding: 0.526rem 1.053rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pf-section .dropdown-item:hover {
+  background-color: rgba(8, 75, 129, 0.06);
+  color: var(--primary-blue);
+}
+
+.pf-section .dropdown-item.active {
+  background-color: rgba(8, 75, 129, 0.1);
+  color: var(--primary-blue);
+  font-weight: 500;
+}
+
+/* ── 4. Cards List ───────────────────────────────────────── */
+
+.pf-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;            /* gaps handled by pf-divider */
+  margin-bottom: 2.105rem;
+}
+
+/* ── 5. Individual Card ──────────────────────────────────── */
+
+.pf-card {
+  display: flex;
+  flex-direction: row;
+  gap: 2.316rem;     /* ~44px / 19 — space between image col and content col */
+  padding: 3.684rem 0;  /* ~70px / 19 top+bottom */
+  align-items: flex-start;
+  transition: opacity 0.3s ease;
+}
+
+.pf-card[style*="display: none"] {
+  display: none !important;
+}
+
+/* ── 5a. Image Column ────────────────────────────────────── */
+
+.pf-card-image-col {
+  flex: 0 0 21.632rem;  /* ~411px / 19 */
+  width: 21.632rem;
+}
+
+.pf-card-image-wrapper {
+  width: 100%;
+  height: 20.579rem;  /* ~391px / 19 */
+  border-radius: 0.421rem;
+  overflow: hidden;
+  background-color: #d9d9d9;
+  position: relative;
+}
+
+.pf-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.pf-card:hover .pf-card-image {
+  transform: scale(1.04);
+}
+
+/* ── 5b. Content Column ──────────────────────────────────── */
+
+.pf-card-content-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Top row: title + View Work link */
+.pf-card-top-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 0.526rem;  /* ~10px */
+}
+
+.pf-card-title {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 1.684rem;  /* 32px / 19 */
+  color: var(--base-dark);
+  line-height: 1.3;
+}
+
+.pf-view-work-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.316rem;
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 1rem;   /* ~19px / 19 */
+  color: var(--primary-blue);
+  white-space: nowrap;
+  transition: gap 0.2s ease;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.pf-view-work-link:hover {
+  gap: 0.526rem;
+}
+
+/* Subtitle line */
+.pf-card-subtitle {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem;   /* 19px / 19 */
+  color: var(--base-dark);
+  margin-bottom: 1.316rem;  /* ~25px */
+  line-height: 1.5;
+}
+
+/* Preview box (grey placeholder for screenshot) */
+.pf-card-preview-box {
+  width: 100%;
+  background-color: #fcfcfc;
+  border: 0.053rem solid #e8e8ea;
+  border-radius: 0.316rem;
+  margin-bottom: 1.368rem;  /* ~26px */
+  flex-shrink: 0;
+  padding: 1.47rem;
+}
+
+/* Description paragraph */
+.pf-card-description {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem;   /* 19px / 19 */
+  color: var(--text-sub);
+  line-height: 1.579rem;  /* ~30px / 19 */
+  margin-bottom: 1.842rem;  /* ~35px */
+  white-space: pre-line;
+}
+
+/* Footer row: tags + Visit Website button */
+.pf-card-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.842rem;
+}
+
+.pf-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.526rem;   /* ~10px */
+  align-items: center;
+}
+
+.pf-tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem;   /* 19px / 19 */
+  color: var(--base-dark);
+  background-color: #eef7ff;
+  border: 0.053rem solid #e8e8ea;
+  border-radius: 1.842rem;  /* ~35px / 19 */
+  padding: 0.211rem 1.053rem;  /* ~4px 20px */
+  height: 1.842rem;  /* ~35px / 19 */
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pf-tag:hover {
+  background-color: rgba(8, 75, 129, 0.1);
+  color: var(--primary-blue);
+}
+
+/* Visit Website button — blue filled pill */
+.pf-visit-btn {
+  background-color: #006cc2;
+  color: var(--bg-white);
+  border: 0.053rem solid #e8e8ea;
+  border-radius: 1.842rem;
+  padding: 0.316rem 1.368rem;  /* ~6px 26px */
+  height: 1.842rem;
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 0.947rem;  /* ~18px / 19 */
+  white-space: nowrap;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+  line-height: 1;
+}
+
+.pf-visit-btn:hover {
+  background-color: var(--primary-blue);
+  transform: translateY(-1px);
+}
+
+/* ── 6. Divider between cards ────────────────────────────── */
+
+.pf-divider {
+  height: 0;
+  border: none;
+  border-top: 0.053rem solid #eaecf0;
+  width: 100%;
+}
+
+/* ── 7. Pagination ───────────────────────────────────────── */
+
+/* Reuse cs-pagination-* classes already defined in global.css.
+   Just add the wrapper class with the right border-top spacing. */
+
+.pf-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.053rem;
+  border-top: 0.053rem solid #eaecf0;
+  margin-top: 0.526rem;
+}
+
+/* ── 8. Filter animation ─────────────────────────────────── */
+
+.pf-card.is-hidden {
+  display: none;
+}
+
+.pf-card.is-fading {
+  opacity: 0;
+  transform: scale(0.98);
+}
+
+/* ── 9. Responsive ───────────────────────────────────────── */
+
+@media (max-width: 1024px) {
+  .pf-card {
+    gap: 1.684rem;
+  }
+
+  .pf-card-image-col {
+    flex: 0 0 16rem;
+    width: 16rem;
+  }
+
+  .pf-card-image-wrapper {
+    height: 16rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .pf-section {
+    padding-top: 7.5rem;
+    padding-bottom: 4rem;
+  }
+
+  .pf-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 2.632rem;
+  }
+
+  .pf-title {
+    font-size: 2.316rem;
+  }
+
+  .pf-card {
+    flex-direction: column;
+    padding: 2.105rem 0;
+  }
+
+  .pf-card-image-col {
+    width: 100%;
+    flex: none;
+  }
+
+  .pf-card-image-wrapper {
+    height: 14rem;
+  }
+
+  .pf-card-top-row {
+    flex-direction: column;
+    gap: 0.526rem;
+  }
+
+  .pf-card-footer-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pf-pagination {
+    flex-direction: column;
+    gap: 1.053rem;
+    align-items: center;
+  }
+
+  .cs-pagination-pages {
+    order: -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .pf-section .dropdown-wrapper,
+  .pf-section .dropdown-toggle {
+    width: 100%;
+  }
+
+  .pf-section .dropdown-menu {
+    left: 0;
+    width: 100%;
+  }
+
+  .cs-pagination-pages {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

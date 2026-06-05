@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life @ TIS | Technaureus - Our Culture & Team</title>
+  <meta name="description" content="Get a glimpse into life at Technaureus — our culture, team moments, events, and the people who make TIS special.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <!-- <link rel="stylesheet" href="css/contact.css"> -->
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/life-at-tis.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+  <!-- Dynamic Navbar Mount -->
+  <div id="navbar-container"></div>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1: Life @ TIS — Photo Gallery
+    ============================================================ -->
+    <section class="section lat-section">
+      <div class="container lat-container">
+
+        <!-- Page Header -->
+        <div class="ct-info-header">
+          <h1 class="lat-title">Life @ TIS</h1>
+
+          <!-- Filter Dropdown -->
+          <div class="ct-info-email-block" id="lat-filter-dropdown-wrapper">
+            <button
+              class="dropdown-toggle"
+              id="lat-filter-dropdown-btn"
+              aria-expanded="false"
+              aria-haspopup="listbox"
+            >
+              <span id="lat-selected-filter">All</span>
+              <svg class="dropdown-arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="lat-filter-dropdown-menu" role="listbox">
+              <li class="dropdown-item active" data-value="all">All</li>
+              <li class="dropdown-item" data-value="events">Events</li>
+              <li class="dropdown-item" data-value="team">Team</li>
+              <li class="dropdown-item" data-value="office">Office</li>
+              <li class="dropdown-item" data-value="celebrations">Celebrations</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="lat-grid" id="lat-grid">
+
+          <!-- Row 1 -->
+          <div class="lat-item" data-category="celebrations">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/073919f6-0ba7-43ff-84e4-5bd5d7aafa60" alt="Team celebration moment" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="team">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/607e8d3f-a4a6-46ee-be24-c2d571d7ca9b" alt="Team outing at sunset" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="team">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/ba3258eb-0f52-4de4-ae91-cf0f8ff5fcd2" alt="Colleagues collaborating" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="office">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/a83552d8-85ed-4b3c-b928-2b48802e3430" alt="Team meeting in office" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="lat-item" data-category="celebrations">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/073919f6-0ba7-43ff-84e4-5bd5d7aafa60" alt="Celebration party" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="events">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/607e8d3f-a4a6-46ee-be24-c2d571d7ca9b" alt="Company event" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="team">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/ba3258eb-0f52-4de4-ae91-cf0f8ff5fcd2" alt="Team at work" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="office">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/a83552d8-85ed-4b3c-b928-2b48802e3430" alt="Office environment" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="lat-item" data-category="events">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/073919f6-0ba7-43ff-84e4-5bd5d7aafa60" alt="Team event" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="team">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/607e8d3f-a4a6-46ee-be24-c2d571d7ca9b" alt="Team bonding" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="team">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/ba3258eb-0f52-4de4-ae91-cf0f8ff5fcd2" alt="Working together" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+          <div class="lat-item" data-category="office">
+            <div class="lat-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/a83552d8-85ed-4b3c-b928-2b48802e3430" alt="Office life" class="lat-img" onerror="this.parentElement.classList.add('lat-img-placeholder')">
+            </div>
+            <p class="lat-caption">Lorem ipsum dolor sit</p>
+          </div>
+
+        </div><!-- /.lat-grid -->
+
+        <!-- Pagination -->
+        <div class="lat-pagination">
+          <button class="cs-pagination-btn cs-prev-btn" id="lat-prev-page" disabled>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            Previous
+          </button>
+
+          <div class="cs-pagination-pages" id="lat-pagination-pages">
+            <button class="cs-page-btn active" data-page="1">1</button>
+            <button class="cs-page-btn" data-page="2">2</button>
+            <button class="cs-page-btn" data-page="3">3</button>
+            <span class="cs-page-dots">...</span>
+            <button class="cs-page-btn" data-page="8">8</button>
+            <button class="cs-page-btn" data-page="9">9</button>
+            <button class="cs-page-btn" data-page="10">10</button>
+          </div>
+
+          <button class="cs-pagination-btn cs-next-btn" id="lat-next-page">
+            Next
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         Contact Form Component (reused)
+    ============================================================ -->
+    <div id="contact-container"></div>
+
+  </main>
+
+  <!-- Dynamic Footer Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script defer src="js/life-at-tis.js"></script>
+
+</body>
+</html>

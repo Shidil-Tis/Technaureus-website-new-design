@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Studies | Technaureus - Strategic IT & Business Partner</title>
+  <meta name="description" content="Explore our case studies on Odoo ERP, AWS Cloud, Mobile App Development, DevOps, and custom IT solutions. See how we've helped businesses transform.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/case_studies.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- Dynamic Header Navigation Mount -->
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- Case Studies Listing Section -->
+    <section class="section case-studies-section">
+      <div class="container case-studies-sec">
+
+        <!-- Header row with title and controls -->
+        <div class="case-studies-header">
+          <h1 class="case-studies-title">Case studies</h1>
+
+          <div class="case-studies-controls">
+            <!-- Industry Dropdown -->
+            <div class="dropdown-wrapper" id="cs-industry-dropdown-wrapper">
+              <button class="dropdown-toggle" id="cs-industry-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+                <span id="cs-selected-industry">Industry</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="dropdown-arrow">
+                  <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <ul class="dropdown-menu" id="cs-industry-dropdown-menu" role="menu">
+                <li class="dropdown-item active" data-value="all" role="menuitem">All Industries</li>
+                <li class="dropdown-item" data-value="mobile" role="menuitem">Mobile App Development</li>
+                <li class="dropdown-item" data-value="cloud" role="menuitem">Cloud Solutions</li>
+                <li class="dropdown-item" data-value="catchweight" role="menuitem">Catchweight Solutions</li>
+              </ul>
+            </div>
+
+            <!-- Reading Mode Toggle -->
+            <div class="reading-mode-control">
+              <span class="reading-mode-label">Reading Mode</span>
+              <label class="switch-toggle" for="cs-reading-mode-toggle" aria-label="Toggle Reading Mode">
+                <input type="checkbox" id="cs-reading-mode-toggle">
+                <span class="switch-slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Studies Grid -->
+        <div class="cs-grid" id="cs-grid">
+
+          <!-- Card 1 -->
+          <div class="cs-card" data-category="mobile">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/e36417d29bae8bf64a5d6931469c438846f5ea12.png" alt="Mobile App development" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-mobile">Mobile App Development</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="cs-card" data-category="cloud">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/514d5463f71d9d2581b772fdc2cd0678b102c1a5.png" alt="Cloud Solutions" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-cloud">Cloud Solutions</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="cs-card" data-category="catchweight">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/46dad046d8c9a530c7fd17106353caac551cd1d5.png" alt="Catchweight Solutions" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-catchweight">Catchweight Solutions</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="cs-card" data-category="mobile">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/e36417d29bae8bf64a5d6931469c438846f5ea12.png" alt="Mobile App development" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-mobile">Mobile App Development</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="cs-card" data-category="cloud">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/514d5463f71d9d2581b772fdc2cd0678b102c1a5.png" alt="Cloud Solutions" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-cloud">Cloud Solutions</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="cs-card" data-category="catchweight">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/46dad046d8c9a530c7fd17106353caac551cd1d5.png" alt="Catchweight Solutions" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-catchweight">Catchweight Solutions</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="cs-card" data-category="mobile">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/e36417d29bae8bf64a5d6931469c438846f5ea12.png" alt="Mobile App development" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-mobile">Mobile App Development</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="cs-card" data-category="cloud">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/514d5463f71d9d2581b772fdc2cd0678b102c1a5.png" alt="Cloud Solutions" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-cloud">Cloud Solutions</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+          <!-- Card 9 -->
+          <div class="cs-card" data-category="catchweight">
+            <div class="cs-card-image-wrapper">
+              <img src="http://localhost:3845/assets/46dad046d8c9a530c7fd17106353caac551cd1d5.png" alt="Catchweight Solutions" class="cs-card-image">
+              <button class="cs-card-bookmark" aria-label="Bookmark">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                  <path d="M1 1H13V17L7 13L1 17V1Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="cs-card-content">
+              <div class="cs-card-badges">
+                <span class="cs-card-badge badge-location">India</span>
+                <span class="cs-card-badge badge-catchweight">Catchweight Solutions</span>
+              </div>
+              <h3 class="cs-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+              <p class="cs-card-excerpt">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="cs-pagination">
+          <button class="cs-pagination-btn cs-prev-btn" id="cs-prev-page" aria-label="Previous Page" disabled>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Previous</span>
+          </button>
+
+          <div class="cs-pagination-pages" id="cs-pagination-pages">
+            <button class="cs-page-btn active" data-page="1">1</button>
+            <button class="cs-page-btn" data-page="2">2</button>
+            <button class="cs-page-btn" data-page="3">3</button>
+            <span class="cs-page-dots">...</span>
+            <button class="cs-page-btn" data-page="8">8</button>
+            <button class="cs-page-btn" data-page="9">9</button>
+            <button class="cs-page-btn" data-page="10">10</button>
+          </div>
+
+          <button class="cs-pagination-btn cs-next-btn" id="cs-next-page" aria-label="Next Page">
+            <span>Next</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Dynamic Contact Form Component Mount -->
+    <div id="contact-container"></div>
+  </main>
+
+  <!-- Dynamic Footer Component Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script defer src="js/case_studies.js"></script>
+</body>
+</html>

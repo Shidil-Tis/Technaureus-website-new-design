@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Technaureus - Showcasing Excellence</title>
+  <meta name="description" content="Explore Technaureus's portfolio of successful projects across Odoo ERP, cloud services, web development, and custom IT solutions.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+
+  <!-- Dynamic Navbar Mount -->
+  <div id="navbar-container"></div>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1: Showcasing Excellence — Portfolio Listing
+    ============================================================ -->
+    <section class="section pf-section">
+      <div class="container pf-container">
+
+        <!-- Header -->
+        <div class="ct-info-header">
+          <h1 class="ct-info-title">Showcasing Excellence</h1>
+
+          <!-- Industry Dropdown -->
+          <div class="ct-info-email-block">
+            <div class="dropdown-wrapper" id="pf-industry-dropdown-wrapper">
+              <button
+                class="dropdown-toggle"
+                id="pf-industry-dropdown-btn"
+                aria-expanded="false"
+                aria-haspopup="listbox"
+              >
+                <span id="pf-selected-industry">Industry</span>
+                <svg class="dropdown-arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <ul class="dropdown-menu" id="pf-industry-dropdown-menu" role="listbox">
+                <li class="dropdown-item active" data-value="all">All Industries</li>
+                <li class="dropdown-item" data-value="finance">Finance</li>
+                <li class="dropdown-item" data-value="ecommerce">E-Commerce</li>
+                <li class="dropdown-item" data-value="healthcare">Healthcare</li>
+                <li class="dropdown-item" data-value="logistics">Logistics</li>
+                <li class="dropdown-item" data-value="retail">Retail</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Cards -->
+        <div class="pf-cards-list" id="pf-cards-list">
+
+          <!-- Card 1 -->
+          <article class="pf-card" data-category="finance">
+            <div class="pf-card-image-col">
+              <div class="pf-card-image-wrapper">
+                <img
+                  src="img/portfolio_1.jpg"
+                  alt="Finance web application project"
+                  class="pf-card-image"
+                  onerror="this.style.background='#d9d9d9';this.style.display='block';this.removeAttribute('src')"
+                >
+              </div>
+            </div>
+
+            <div class="pf-card-content-col">
+              <div class="pf-card-top-row">
+                <h2 class="pf-card-title">Lorem ipsum</h2>
+                <a href="#" class="pf-view-work-link">
+                  View Work
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+
+              <p class="pf-card-subtitle">A visually appealing website that blends aesthetic beauty with easy-to-use navigation.</p>
+
+              <div class="pf-card-preview-box">
+                <p class="pf-card-description">Lorem ipsum dolor sit amet consectetur. Nibh et turpis tempor duis tellus morbi. Sed turpis eget pellentesque malesuada ac tempor. Mattis quam bibendum urna sed turpis. Tortor eget bibendum in id at nunc. Erat massa eget in odio fermentum ultricies consectetur. Tellus sed metus sed dis orci integer quam. Habitasse nulla auctor quam aliquam mauris id pharetra. Ac elit sem lorem porttitor. Orci blandit molestie sapien faucibus. Quis diam tellus nisl amet semper accumsan ac volutpat blandit.</p>
+              
+                <div class="pf-card-footer-row">
+                    <div class="pf-card-tags">
+                    <span class="pf-tag">Finance</span>
+                    <span class="pf-tag">UI UX</span>
+                    <span class="pf-tag">Web application</span>
+                    </div>
+                    <a href="#" class="btn pf-visit-btn">Visit Website</a>
+                </div>
+            </div>
+
+              
+
+              
+            </div>
+          </article>
+
+          <div class="pf-divider"></div>
+
+          <!-- Card 2 -->
+          <article class="pf-card" data-category="ecommerce">
+            <div class="pf-card-image-col">
+              <div class="pf-card-image-wrapper">
+                <img
+                  src="img/portfolio_2.jpg"
+                  alt="E-Commerce project showcase"
+                  class="pf-card-image"
+                  onerror="this.style.background='#d9d9d9';this.style.display='block';this.removeAttribute('src')"
+                >
+              </div>
+            </div>
+
+            <div class="pf-card-content-col">
+              <div class="pf-card-top-row">
+                <h2 class="pf-card-title">Lorem ipsum</h2>
+                <a href="#" class="pf-view-work-link">
+                  View Work
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+
+              <p class="pf-card-subtitle">A simple and beautiful website that's easy to use.</p>
+
+              <div class="pf-card-preview-box">
+                <p class="pf-card-description">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi a. Praesent est mauris fermentum nam tortor imperdiet scelerisque. Faucibus egestas curabitur aliquam lorem egestas et in. Dictum odio volutpat congue neque consequat tortor morbi adipiscing. Diam nulla neque maecenas massa et. Tortor ante nibh sit elit vitae urna. Elementum interdum mi purus cursus. Lectus nisi pretium id semper leo nullam sagittis. Malesuada ac tempus faucibus egestas morbi sagittis in est.
+                                                Nunc egestas nunc sed diam ipsum. Vulputate est adipiscing maecenas amet nisi libero odio. Urna viverra ac.</p>
+
+                <div class="pf-card-footer-row">
+                    <div class="pf-card-tags">
+                    <span class="pf-tag">E-Commerce</span>
+                    <span class="pf-tag">UI UX</span>
+                    <span class="pf-tag">Web application</span>
+                    </div>
+                    <a href="#" class="btn pf-visit-btn">Visit Website</a>
+                </div>
+              </div>
+
+              
+            </div>
+          </article>
+
+          <div class="pf-divider"></div>
+
+          <!-- Card 3 -->
+          <article class="pf-card" data-category="ecommerce">
+            <div class="pf-card-image-col">
+              <div class="pf-card-image-wrapper">
+                <img
+                  src="img/portfolio_3.jpg"
+                  alt="Web application project"
+                  class="pf-card-image"
+                  onerror="this.style.background='#d9d9d9';this.style.display='block';this.removeAttribute('src')"
+                >
+              </div>
+            </div>
+
+            <div class="pf-card-content-col">
+              <div class="pf-card-top-row">
+                <h2 class="pf-card-title">Lorem ipsum</h2>
+                <a href="#" class="pf-view-work-link">
+                  View Work
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+
+              <p class="pf-card-subtitle">A simple and beautiful website that's easy to use.</p>
+
+              <div class="pf-card-preview-box">
+                <p class="pf-card-description">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi a. Praesent est mauris fermentum nam tortor imperdiet scelerisque. Faucibus egestas curabitur aliquam lorem egestas et in. Dictum odio volutpat congue neque consequat tortor morbi adipiscing. Diam nulla neque maecenas massa et. Tortor ante nibh sit elit vitae urna. Elementum interdum mi purus cursus. Lectus nisi pretium id semper leo nullam sagittis. Malesuada ac tempus faucibus egestas morbi sagittis in est.
+                                                Nunc egestas nunc sed diam ipsum. Vulputate est adipiscing maecenas amet nisi libero odio. Urna viverra ac.</p>
+                <div class="pf-card-footer-row">
+                    <div class="pf-card-tags">
+                    <span class="pf-tag">E-Commerce</span>
+                    <span class="pf-tag">UI UX</span>
+                    <span class="pf-tag">Web application</span>
+                    </div>
+                    <a href="#" class="btn pf-visit-btn">Visit Website</a>
+                </div>
+              </div>
+
+              
+            </div>
+          </article>
+
+        </div><!-- /.pf-cards-list -->
+
+        <!-- Pagination -->
+        <div class="pf-pagination">
+          <button class="cs-pagination-btn cs-prev-btn" id="pf-prev-page" disabled>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            Previous
+          </button>
+
+          <div class="cs-pagination-pages" id="pf-pagination-pages">
+            <button class="cs-page-btn active" data-page="1">1</button>
+            <button class="cs-page-btn" data-page="2">2</button>
+            <button class="cs-page-btn" data-page="3">3</button>
+            <span class="cs-page-dots">...</span>
+            <button class="cs-page-btn" data-page="8">8</button>
+            <button class="cs-page-btn" data-page="9">9</button>
+            <button class="cs-page-btn" data-page="10">10</button>
+          </div>
+
+          <button class="cs-pagination-btn cs-next-btn" id="pf-next-page">
+            Next
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         Contact Form Component (reused)
+    ============================================================ -->
+    <div id="contact-container"></div>
+
+  </main>
+
+  <!-- Dynamic Footer Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script defer src="js/portfolio.js"></script>
+
+</body>
+</html>
