@@ -27,6 +27,20 @@
   --font-secondary: 'Poppins', sans-serif;
   --font-tertiary: 'DM Sans', sans-serif;
 }
+/* =============================================
+   DARK MODE THEME
+   Toggled by: body.dark-theme
+   ============================================= */
+body.dark-theme {
+  --bg-white: #0e0e14;
+  --bg-light: #161620;
+  --base-dark: #f0f0f0;
+  --text-sub: #a0a0b0;
+  --border-gray: #2a2a38;
+  --border-medium: #3a3a4a;
+  --neutral-dark: #e0e0e0;
+  --blue-gray-500: #8890a4;
+}
 
 html {
   font-size: 19px;

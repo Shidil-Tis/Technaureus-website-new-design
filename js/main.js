@@ -25,21 +25,16 @@ function initNavbarBehavior() {
 
   // Scroll effect on header
   window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
-    }
+    header.classList.toggle('scrolled', window.scrollY > 50);
   });
 
-  // Toggle mobile navigation links drawer
+  // Toggle mobile navigation
   if (mobileToggle && navLinks) {
     mobileToggle.addEventListener('click', () => {
       navLinks.classList.toggle('active');
       mobileToggle.classList.toggle('active');
     });
 
-    // Close mobile menu on clicking any navigation link
     document.querySelectorAll('.nav-link').forEach(link => {
       link.addEventListener('click', () => {
         navLinks.classList.remove('active');
@@ -48,20 +43,16 @@ function initNavbarBehavior() {
     });
   }
 
-  // Dark/Light Theme toggle logic
+  // Theme toggle — persisted via localStorage
   if (themeToggle) {
+    // Apply saved preference on load
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark-theme');
+    }
+
     themeToggle.addEventListener('click', () => {
-      document.body.classList.toggle('dark-theme');
-      const isDark = document.body.classList.contains('dark-theme');
-      
-      // Update theme toggle icon visually (e.g. adjust filter/opacity or replace src)
-      const img = themeToggle.querySelector('img');
-      if (img) {
-        img.style.transform = 'rotate(180deg)';
-        setTimeout(() => {
-          img.style.transform = 'none';
-        }, 300);
-      }
+      const isDark = document.body.classList.toggle('dark-theme');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
     });
   }
 }

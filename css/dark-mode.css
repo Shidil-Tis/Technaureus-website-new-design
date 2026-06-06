@@ -1,0 +1,551 @@
+/* =============================================================
+   dark-mode.css — Overrides for dark theme across all pages
+   Applied when: body.dark-theme
+   ============================================================= */
+
+/* ============================================================
+   NAVBAR — White bg navbar (navbar.css)
+   ============================================================ */
+body.dark-theme .navbar-header {
+  background-color: #0e0e14;
+  border-bottom-color: #2a2a38;
+}
+
+body.dark-theme .navbar-header.scrolled {
+  background-color: #0e0e14;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-theme .nav-link {
+  color: #e0e0e0;
+}
+
+body.dark-theme .nav-link:hover,
+body.dark-theme .nav-link.active {
+  color: #4da6ff;
+}
+
+body.dark-theme .nav-link::after {
+  background-color: #4da6ff;
+}
+
+body.dark-theme .navbar-header.scrolled .action-icon-btn svg path,
+body.dark-theme .navbar-header.scrolled .action-icon-btn svg rect,
+body.dark-theme.navbar-header.scrolled .action-icon-btn svg circle {
+  stroke: rgb(255, 255, 255);
+  fill: none;
+}
+
+body.dark-theme .action-icon-btn svg path,
+body.dark-theme .action-icon-btn svg rect,
+body.dark-theme .action-icon-btn svg circle {
+  stroke: #e0e0e0;
+}
+
+body.dark-theme .action-icon-btn svg path[fill="black"],
+body.dark-theme .action-icon-btn svg path[fill="#241E20"] {
+  fill: #e0e0e0;
+  stroke: none;
+}
+
+body.dark-theme .action-icon-btn:hover {
+  background-color: #1e1e2e;
+}
+
+body.dark-theme .menu-grid-btn svg path {
+  stroke: #e0e0e0;
+}
+
+body.dark-theme .cart-badge-container svg path {
+  stroke: #e0e0e0;
+}
+
+body.dark-theme .mobile-toggle .bar {
+  background-color: #e0e0e0;
+}
+
+/* Logo swap — dark navbar */
+body.dark-theme .navbar-header .logo-dark { display: none; }
+body.dark-theme .navbar-header .logo-light { display: block; }
+
+/* Scrolled state on transparent navbar pages */
+body.dark-theme .navbar-header.scrolled .logo-dark { display: none; }
+body.dark-theme .navbar-header.scrolled .logo-light { display: block; }
+
+body.dark-theme .btn-contact {
+  background-color: transparent;
+  border-color: #4da6ff;
+  color: #4da6ff;
+}
+
+body.dark-theme .btn-contact:hover {
+  background-color: #4da6ff;
+  color: #0e0e14;
+}
+
+body.dark-theme .btn-talk {
+  background-color: #4da6ff;
+  border-color: transparent;
+  color: #0e0e14;
+}
+
+/* ============================================================
+   TRANSPARENT NAVBAR (navbar2.css) — dark mode
+   ============================================================ */
+body.dark-theme .navbar-header .nav-link-w {
+  color: #e0e0e0;
+}
+
+/* ============================================================
+   ABOUT PAGE
+   ============================================================ */
+
+/* Intro section */
+body.dark-theme .intro-section {
+  background-color: #0e0e14;
+}
+
+body.dark-theme .intro-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .intro-title span {
+  color: #4da6ff;
+}
+
+body.dark-theme .intro-desc {
+  color: #a0a0b0;
+}
+
+/* Vision & Mission */
+body.dark-theme .vision-mission-section {
+  background-color: #0e0e14;
+}
+
+body.dark-theme .col-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .col-desc {
+  color: #a0a0b0;
+}
+
+body.dark-theme .vision-col .col-title-underline {
+  background-color: #4da6ff;
+}
+
+body.dark-theme .col-image-wrapper {
+  background-color: #1e1e2e;
+}
+
+/* Values section */
+body.dark-theme .values-section {
+  background-color: #161620;
+}
+
+body.dark-theme .values-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .value-card {
+  background-color: #1e1e2e;
+  border-color: #2a2a38;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme .value-card:hover {
+  border-color: #4da6ff;
+  box-shadow: 0 8px 24px rgba(77, 166, 255, 0.12);
+}
+
+body.dark-theme .value-icon-container {
+  border-color: #2a2a38;
+  background-color: #0e0e14;
+}
+
+body.dark-theme .value-icon-container svg path,
+body.dark-theme .value-icon-container svg g path {
+  fill: #a0a0b0;
+  stroke: none;
+}
+
+/* For icons that use stroke instead of fill */
+body.dark-theme .value-icon-container svg path[stroke="#464646"] {
+  stroke: #a0a0b0;
+  fill: none;
+}
+
+body.dark-theme .value-card-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .value-card-desc {
+  color: #a0a0b0;
+}
+
+/* Why Choose section */
+body.dark-theme .why-choose-section {
+  background-color: #0e0e14;
+}
+
+body.dark-theme .why-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .why-title span {
+  color: #4da6ff;
+}
+
+body.dark-theme .accordion-item {
+  border-bottom-color: #2a2a38;
+}
+
+body.dark-theme .accordion-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .accordion-text {
+  color: #a0a0b0;
+}
+
+body.dark-theme .accordion-arrow path {
+  stroke: #a0a0b0;
+}
+
+body.dark-theme .shadow-backdrop {
+  background-color: #1e1e2e;
+}
+
+body.dark-theme .purple-container {
+  background-color: #1a1028;
+}
+
+/* Journey & Team section */
+body.dark-theme .journey-team-section {
+  background-color: #0e0e14;
+}
+
+body.dark-theme .journey-title,
+body.dark-theme .team-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .journey-text,
+body.dark-theme .team-text {
+  color: #a0a0b0;
+}
+
+body.dark-theme .journey-text span {
+  color: #f0f0f0;
+}
+
+/* Clients section */
+body.dark-theme .clients-section {
+  background-color: #161620;
+}
+
+body.dark-theme .clients-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .clients-desc {
+  color: #a0a0b0;
+}
+
+body.dark-theme .client-logo-item {
+  filter: grayscale(100%) brightness(1.8);
+}
+
+body.dark-theme .client-logo-item:hover {
+  filter: grayscale(0%) brightness(1);
+}
+
+/* Testimonials section */
+body.dark-theme .testimonials-section {
+  background-color: #0e0e14;
+}
+
+body.dark-theme .testimonials-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .testimonials-subtitle {
+  color: #a0a0b0;
+}
+
+body.dark-theme .view-all-link {
+  color: #a0a0b0;
+}
+
+body.dark-theme .view-all-link:hover {
+  color: #4da6ff;
+}
+
+body.dark-theme .view-all-link svg path {
+  stroke: #a0a0b0;
+}
+
+body.dark-theme .slider-arrow-btn {
+  background-color: #1e1e2e;
+}
+
+body.dark-theme .slider-arrow-btn svg path {
+  stroke: #e0e0e0;
+}
+
+body.dark-theme .slider-arrow-btn:hover {
+  background-color: #4da6ff;
+}
+
+body.dark-theme .slider-arrow-btn:hover svg path {
+  stroke: #0e0e14;
+}
+
+body.dark-theme .testimonial-card {
+  background-color: #1e1e2e;
+}
+
+body.dark-theme .testimonial-text {
+  color: #d0d0e0;
+}
+
+body.dark-theme .user-name {
+  color: #f0f0f0;
+}
+
+body.dark-theme .user-company {
+  color: #8890a4;
+}
+
+/* ============================================================
+   NEWS & EVENTS PAGE
+   ============================================================ */
+body.dark-theme .ne-events-section,
+body.dark-theme .ne-news-section {
+  background-color: #0e0e14;
+  border-top-color: #2a2a38;
+}
+
+body.dark-theme .ne-section-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .ne-featured-name,
+body.dark-theme .ne-news-name {
+  color: #f0f0f0;
+}
+
+body.dark-theme .ne-featured-desc,
+body.dark-theme .ne-news-desc,
+body.dark-theme .ne-featured-date,
+body.dark-theme .ne-news-date {
+  color: #a0a0b0;
+}
+
+body.dark-theme .ne-featured-img-wrapper,
+body.dark-theme .ne-news-img-wrapper {
+  background-color: #1e1e2e;
+}
+
+/* Year dropdown in dark mode */
+body.dark-theme .ne-news-section .dropdown-toggle {
+  /* background-color: #1e1e2e; */
+  border-color: #f0f0f0;
+  color: #f0f0f0;
+}
+
+body.dark-theme .ne-news-section .dropdown-toggle:hover {
+  border-color: #4da6ff;
+}
+
+body.dark-theme .ne-news-section .dropdown-arrow path {
+  stroke: #a0a0b0;
+}
+
+body.dark-theme .ne-news-section .dropdown-menu {
+  background-color: #1e1e2e;
+  border-color: #2a2a38;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-theme .ne-news-section .dropdown-item {
+  color: #a0a0b0;
+}
+
+body.dark-theme .ne-news-section .dropdown-item:hover {
+  background-color: rgba(77, 166, 255, 0.1);
+  color: #4da6ff;
+}
+
+body.dark-theme .ne-news-section .dropdown-item.active {
+  background-color: rgba(77, 166, 255, 0.15);
+  color: #4da6ff;
+}
+
+body.dark-theme .ne-view-all-btn {
+  border-color: #a0a0b0;
+  color: #e0e0e0;
+}
+
+body.dark-theme .ne-view-all-btn:hover {
+  background-color: #4da6ff;
+  border-color: #4da6ff;
+  color: #0e0e14;
+}
+
+/* ============================================================
+   CONTACT COMPONENT
+   ============================================================ */
+body.dark-theme .contact-section {
+  background-color: #212121 !important;
+  border-top-color: #2a2a38;
+}
+
+body.dark-theme .contact-greeting {
+  color: #a0a0b0;
+}
+
+body.dark-theme .contact-heading {
+  color: #f0f0f0;
+}
+
+body.dark-theme .contact-heading span {
+  color: #4da6ff;
+}
+
+body.dark-theme .contact-desc {
+  color: #a0a0b0;
+}
+
+body.dark-theme .trusted-title {
+  color: #a0a0b0;
+}
+
+body.dark-theme .trusted-logo-item {
+  filter: grayscale(100%) brightness(2);
+  opacity: 0.3;
+}
+
+body.dark-theme .contact-card {
+  background-color: #0D0D0D;
+  border-color: #2a2a38;
+  box-shadow: 0 4px 20px 0 rgba(8, 75, 129, 0.25);
+}
+
+body.dark-theme .contact-card .btn-submit {
+    /* background: #FFF; */
+    background: #4da6ff;
+    box-shadow: 0 0 14px 0 rgba(0, 0, 0, 0.12);
+}
+
+body.dark-theme .form-label {
+  color: #a0a0b0;
+}
+
+body.dark-theme .form-input {
+  color: #f0f0f0;
+  border-bottom-color: #3a3a4a;
+  background-color: transparent;
+}
+
+body.dark-theme .form-input:focus {
+  border-bottom-color: #4da6ff;
+}
+
+body.dark-theme .form-input::placeholder {
+  color: #555568;
+}
+
+body.dark-theme .subject-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .subject-tag-btn {
+  color: #a0a0b0;
+}
+
+body.dark-theme .subject-tag-btn:hover {
+  background-color: #2a2a38;
+}
+
+body.dark-theme .subject-tag-btn.selected {
+  color: #4da6ff;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+body.dark-theme .footer-section {
+  background-color: #0e0e14;
+  border-top-color: #2a2a38;
+}
+
+body.dark-theme .footer-title {
+  color: #f0f0f0;
+}
+
+body.dark-theme .footer-links a {
+  color: #a0a0b0;
+}
+
+body.dark-theme .footer-links a:hover {
+  color: #4da6ff;
+}
+
+body.dark-theme .footer-branding-col {
+  border-left-color: #2a2a38;
+}
+
+body.dark-theme .address-text {
+  color: #a0a0b0;
+}
+
+body.dark-theme .contact-link {
+  color: #d0d0e0;
+}
+
+body.dark-theme .contact-link:hover {
+  color: #4da6ff;
+}
+
+body.dark-theme .footer-copyright-band {
+  background-color: #080810;
+}
+
+/* Footer logo swap */
+/* body.dark-theme .footer-logo-light {
+  display: none;
+}
+
+body.dark-theme .footer-logo-dark {
+  display: block;
+} */
+
+/* ============================================================
+   CTA SECTION (global)
+   ============================================================ */
+body.dark-theme .cta-section {
+  background-color: #080810;
+}
+
+/* ============================================================
+   GLOBAL SECTION BG FALLBACK
+   ============================================================ */
+body.dark-theme .section {
+  background-color: #0e0e14;
+}
+
+/* Ensure btn-secondary works in dark mode */
+body.dark-theme .btn-secondary {
+  color: #e0e0e0;
+  border-color: #a0a0b0;
+}
+
+body.dark-theme .btn-secondary:hover {
+  color: #ffffff;
+  border-color: #4da6ff;
+}
+
+body.dark-theme .btn-secondary::before {
+  background: #4da6ff;
+}

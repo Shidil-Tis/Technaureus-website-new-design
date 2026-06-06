@@ -11,8 +11,13 @@
   <link rel="stylesheet" href="css/navbar.css">
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/life-at-tis.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+
 </head>
 <body>
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-theme');
+  </script>
 
   <!-- Dynamic Navbar Mount -->
   <div id="navbar-container"></div>

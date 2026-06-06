@@ -11,8 +11,12 @@
   <link rel="stylesheet" href="css/navbar2.css">
   <link rel="stylesheet" href="css/news-events.css">
   <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
 </head>
 <body>
+    <script>
+        if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-theme');
+    </script>
 
   <!-- Dynamic Header Navigation Mount -->
   <div id="navbar2-container"></div>

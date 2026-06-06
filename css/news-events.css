@@ -62,14 +62,7 @@
 
 /* "News and events" label — bottom-left badge */
 .ne-hero-badge {
-    margin-top: 10.19rem;
-  /* position: absolute;
-  bottom: 5.789rem; 
-  left: 50%;
-  transform: none;
-  right: auto;
-  left: 8.33%;
-  z-index: 2; */
+  margin-top: 10.19rem;
 }
 
 .ne-hero-badge span {
