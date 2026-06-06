@@ -1,0 +1,372 @@
+/* =============================================================
+   career.css — Career page styles
+   Base: 19px → scaled via global.css media queries
+   ============================================================= */
+
+/* ─────────────────────────────────────────────
+   1. Hero Section
+───────────────────────────────────────────── */
+.career-hero {
+  padding-top: 10.526rem;  /* 200px / 19 — navbar offset */
+  padding-bottom: 4.737rem; /* 90px / 19 */
+  background-color: var(--bg-white);
+  text-align: center;
+}
+
+.career-hero-inner {
+  max-width: 56rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.053rem; /* 20px / 19 */
+}
+
+.career-hero-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 3.632rem; /* ~69px / 19 */
+  line-height: 1.1;
+  color: var(--base-dark);
+}
+
+.career-hero-subtitle {
+  font-family: var(--font-secondary);
+  font-weight: 300;
+  font-size: 1rem; /* 19px / 19 */
+  line-height: 1.895rem; /* 36px / 19 */
+  color: var(--text-sub);
+  max-width: 47rem;
+}
+
+/* ─────────────────────────────────────────────
+   2. Job Listings Section
+───────────────────────────────────────────── */
+.career-listings-section {
+  padding-top: 0;
+  padding-bottom: 5.263rem; /* 100px / 19 */
+  background-color: var(--bg-white);
+}
+
+.career-listings-sec {
+  max-width: 85.47rem;
+}
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.263rem; /* 24px / 19 */
+}
+
+/* ── Job Card ── */
+.job-card {
+  background-color: var(--bg-white);
+  border: 0.053rem solid #f3f4f6;
+  border-radius: 1.263rem; /* 24px / 19 */
+  padding: 0.053rem 1.737rem; /* ~1px 33px / 19 */
+  min-height: 8.947rem; /* 170px / 19 */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.105rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.job-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 32px rgba(8, 75, 129, 0.07);
+  transform: translateY(-2px);
+}
+
+/* Left column */
+.job-card-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.632rem; /* 12px / 19 */
+  flex: 1;
+  min-width: 0;
+}
+
+/* Meta row — badges + location + vacancies */
+.job-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.632rem; /* 12px / 19 */
+  flex-wrap: wrap;
+}
+
+.job-dept-badge {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f0f7ff;
+  color: #0e3a5f;
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 0.632rem; /* 12px / 19 */
+  line-height: 1;
+  padding: 0.211rem 0.842rem; /* 4px 16px */
+  border-radius: 99rem;
+  white-space: nowrap;
+}
+
+.job-location,
+.job-vacancies {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.316rem; /* 6px */
+  font-family: var(--font-secondary);
+  font-size: 0.737rem; /* 14px / 19 */
+  font-weight: 400;
+  color: var(--text-sub);
+  white-space: nowrap;
+}
+
+.job-vacancies {
+  background-color: #f0f7ff;
+  color: #0e3a5f;
+  font-weight: 600;
+  font-size: 0.632rem;
+  padding: 0.211rem 0.632rem;
+  border-radius: 0.421rem; /* 8px */
+}
+
+.job-vacancies svg,
+.job-location svg {
+  flex-shrink: 0;
+  color: #6a7282;
+}
+
+.job-vacancies svg {
+  color: #0e3a5f;
+}
+
+/* Title */
+.job-title {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 1.053rem; /* 20px / 19 */
+  line-height: 1.684rem; /* 32px / 19 */
+  color: #0a0a0a;
+}
+
+/* Excerpt */
+.job-excerpt {
+  font-family: var(--font-secondary);
+  font-weight: 400;
+  font-size: 1rem; /* ~19px — matches Figma's 20px scaled */
+  line-height: 1.263rem; /* 24px / 19 */
+  color: #4a5565;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Right column */
+.job-card-right {
+  display: flex;
+  align-items: center;
+  gap: 1.684rem; /* 32px / 19 */
+  flex-shrink: 0;
+}
+
+.job-type {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.421rem; /* 8px */
+  font-family: var(--font-secondary);
+  font-size: 0.842rem; /* 16px / 19 */
+  font-weight: 400;
+  color: #6a7282;
+  white-space: nowrap;
+}
+
+.job-type svg {
+  color: #6a7282;
+  flex-shrink: 0;
+}
+
+.job-apply-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0e3a5f;
+  color: var(--bg-white);
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 0.842rem; /* 16px / 19 */
+  line-height: 1.263rem; /* 24px / 19 */
+  padding: 0.737rem 2.105rem; /* ~14px 40px */
+  border-radius: 99rem;
+  white-space: nowrap;
+  min-width: 7.789rem; /* ~148px / 19 */
+  transition: all 0.25s ease;
+}
+
+.job-apply-btn:hover {
+  background-color: var(--primary-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(8, 75, 129, 0.3);
+}
+
+/* ─────────────────────────────────────────────
+   3. Connect Us / Contact Info Strip
+───────────────────────────────────────────── */
+.career-connect-section {
+  padding-top: 3.158rem;  /* 60px / 19 */
+  padding-bottom: 4.211rem; /* 80px / 19 */
+  background-color: var(--bg-white);
+}
+
+.career-connect-sec {
+  max-width: 85.47rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.737rem; /* ~33px / 19 */
+}
+
+/* Header row */
+.connect-header {
+  display: flex;
+  align-items: center;
+  gap: 0.368rem; /* ~7px */
+}
+
+.connect-title {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 1.579rem; /* 30px / 19 */
+  line-height: 1;
+  color: #060606;
+}
+
+.connect-arrow {
+  display: flex;
+  align-items: center;
+}
+
+/* Cards row */
+.connect-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.895rem; /* ~17px / 19 */
+}
+
+.connect-card {
+  background-color: #f5fcff;
+  border: 0.053rem solid #cbcbcb;
+  height: 7.368rem; /* 140px / 19 */
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 0 2.105rem;
+  gap: 1.421rem; /* ~27px */
+  transition: box-shadow 0.25s ease;
+}
+
+.connect-card:hover {
+  box-shadow: 0 4px 16px rgba(8, 75, 129, 0.08);
+}
+
+.connect-card-icon {
+  width: 2.368rem; /* 45px / 19 */
+  height: 2.368rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.connect-card-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.connect-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.263rem; /* 5px */
+}
+
+.connect-card-label {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem; /* 19px / 19 */
+  line-height: 1.526rem; /* 29px / 19 */
+  color: var(--base-dark);
+}
+
+.connect-card-value {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 1.158rem; /* 22px / 19 */
+  line-height: 1.4;
+  color: var(--base-dark);
+}
+
+
+/* ─────────────────────────────────────────────
+   5. Responsive
+───────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .connect-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .career-hero {
+    padding-top: 7.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .career-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .job-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.579rem;
+    min-height: unset;
+    gap: 1.263rem;
+  }
+
+  .job-card-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .connect-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .career-cta-heading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .career-hero-title {
+    font-size: 2rem;
+  }
+
+  .job-meta {
+    flex-wrap: wrap;
+    gap: 0.421rem;
+  }
+
+  .job-card-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.789rem;
+  }
+
+  .job-apply-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .career-cta-heading {
+    font-size: 1.7rem;
+  }
+}

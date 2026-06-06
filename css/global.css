@@ -644,6 +644,140 @@ ul {
   color: #c0392b;
 }
 
+/* =============================================================
+   GLOBAL CTA SECTION
+============================================================= */
+
+.cta-section {
+  position: relative;
+  overflow: hidden;
+  background-color: #0a1628;
+}
+
+.cta-inner {
+  position: relative;
+  min-height: 22.947rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Glow */
+.cta-glow {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  width: 48.8rem;
+  height: 44.421rem;
+  border-radius: 48.875rem;
+  filter: blur(164.5px);
+  pointer-events: none;
+}
+
+/* Stars */
+.cta-stars-left,
+.cta-stars-right {
+  position: absolute;
+  width: 40.5625rem;
+  height: 38.25rem;
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cta-stars-left {
+  left: -5rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.cta-stars-right {
+  right: -5rem;
+  top: 10%;
+  transform: translateY(-10%);
+}
+
+/* Content */
+.cta-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.368rem;
+  max-width: 55rem;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.cta-heading {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 2.895rem;
+  line-height: 1.182;
+  color: var(--bg-white);
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.632rem;
+  background-color: var(--bg-white);
+  color: var(--base-dark);
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 0.842rem;
+  padding: 0.684rem 1.579rem;
+  border-radius: 1.579rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.cta-btn:hover {
+  background-color: #f0f7ff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.cta-btn svg {
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cta-heading {
+    font-size: 2rem;
+  }
+
+  .cta-stars-left,
+  .cta-stars-right {
+    width: 24rem;
+    height: auto;
+    opacity: 0.3;
+  }
+
+  .cta-stars-left {
+    left: -8rem;
+  }
+
+  .cta-stars-right {
+    right: -8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-heading {
+    font-size: 1.7rem;
+  }
+
+  .cta-content {
+    padding: 4rem 1.5rem;
+  }
+}
+
 @media (max-width: 1024px) {
   .contact-row {
     grid-template-columns: 1fr;
