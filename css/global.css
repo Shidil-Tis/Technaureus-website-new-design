@@ -663,13 +663,25 @@ ul {
   overflow: hidden;
 }
 
+.bg-cta-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  width: 48.158rem; /* ~782px / 19 */
+  height: 44.421rem; /* ~711px / 19 */
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(8, 75, 129, 0.55) 0%, transparent 70%);
+  pointer-events: none;
+}
+
 /* Glow */
 .cta-glow {
   position: absolute;
   top: 0;
   left: 50%;
   transform: translate(-50%, -55%);
-  width: 48.8rem;
+  width: 58.8rem;
   height: 44.421rem;
   border-radius: 48.875rem;
   filter: blur(164.5px);
@@ -718,6 +730,10 @@ ul {
   font-size: 2.895rem;
   line-height: 1.182;
   color: var(--bg-white);
+  background: linear-gradient(180deg, #FFF 47.5%, rgba(255, 255, 255, 0.56) 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .cta-btn {

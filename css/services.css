@@ -1,0 +1,535 @@
+/* =============================================================
+   services.css — All Services page
+   Exact implementation of Figma node 1896-9818
+   Base: 19px → scaled via global.css media queries
+   ============================================================= */
+
+/* ─────────────────────────────────────────────
+   1. Hero Section
+   Figma: Sofia Pro Medium 69px, light subtitle 19px
+───────────────────────────────────────────── */
+.svc-hero {
+  padding-top: 10.526rem;   /* navbar offset ~200px */
+  padding-bottom: 4.211rem;
+  background-color: var(--bg-white);
+  text-align: center;
+}
+
+.svc-hero-inner {
+  max-width: 75.47rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.263rem; /* 5px — matches Figma gap-[5px] */
+}
+
+.svc-hero-title {
+  font-family: var(--font-primary); /* Sofia Pro / Outfit */
+  font-weight: 500;
+  font-size: 3.632rem; /* ~69px / 19 */
+  line-height: 1.15;
+  color: var(--base-dark);
+  letter-spacing: -0.02em;
+}
+
+.svc-hero-subtitle {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem; /* 19px */
+  line-height: 1.895rem; /* 36px */
+  color: var(--base-dark);
+  max-width: 56rem;
+}
+
+/* ─────────────────────────────────────────────
+   2. Services Cards Section
+   Figma: cards 454×351px, border #f3f4f6, radius 16px
+   shadow: 0 4px 30px rgba(0,0,0,0.02), 4px blue left accent
+───────────────────────────────────────────── */
+.svc-cards-section {
+  padding-top: 0;
+  padding-bottom: 5.263rem;
+  background-color: var(--bg-white);
+}
+
+.svc-cards-container {
+  max-width: 85.47rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.632rem; /* ~31px */
+}
+
+.svc-card-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.895rem; /* ~36px */
+}
+
+/* ── Individual Card ── */
+.svc-card {
+  position: relative;
+  background-color: var(--bg-white);
+  border: 0.053rem solid #f3f4f6;
+  border-radius: 0.842rem; /* 16px */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 18.474rem; /* ~351px / 19 */
+  padding: 2.105rem 2.105rem 1.895rem; /* 40px */
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.svc-card:hover {
+  box-shadow: 0 1rem 1.5rem rgba(0, 108, 194, 0.3);
+  transform: translateY(-2px);
+  border-color: #e5e7eb;
+}
+
+/* Blue 4px left-side accent bar — from Figma (bg-[#1447e6] h-0 w-[4px] top-0 left-0) */
+/* In Figma it's a vertical bar on the left edge */
+.svc-card-border-accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0.211rem; /* 4px */
+  background-color: #006CC2;
+  border-radius: 0 0.211rem 0.211rem 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.svc-card:hover .svc-card-border-accent {
+  opacity: 1;
+}
+
+/* Icon wrapper — bg-[#f9fafb] rounded-[14px] size-[64px] */
+.svc-card-icon-wrap {
+  width: 3.368rem;  /* 64px / 19 */
+  height: 3.368rem;
+  background-color: #f9fafb;
+  border-radius: 0.737rem; /* 14px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: 1.684rem; /* 32px — gap between icon and content */
+}
+
+.svc-card-icon-img {
+  width: 1.684rem; /* 32px */
+  height: 1.684rem;
+  object-fit: contain;
+  display: block;
+}
+
+/* Card body — flex-col with title + desc, gap 16px */
+.svc-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.842rem; /* 16px */
+  flex: 1;
+  margin-bottom: 1.789rem; /* 34px before link */
+}
+
+/* Card title — Sofia Pro Bold 20px tracking -0.5px */
+.svc-card-title {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 1.053rem; /* 20px / 19 */
+  line-height: 1.474rem; /* 28px */
+  color: #101828;
+  letter-spacing: -0.026em;
+  margin: 0;
+}
+
+/* Card description — Plus Jakarta Sans Medium 15px */
+.svc-card-desc {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 0.789rem; /* 15px / 19 */
+  line-height: 1.284rem; /* 24.375px */
+  color: #464646;
+  margin: 0;
+}
+
+/* Learn More link — Sofia Pro Medium 14px with arrow */
+.svc-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.316rem; /* 6px */
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 0.737rem; /* 14px / 19 */
+  line-height: 1.053rem; /* 20px */
+  color: #101828;
+  margin-top: auto;
+  transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.svc-card-link svg {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.svc-card-link:hover {
+  gap: 0.526rem;
+  color: var(--primary-blue);
+}
+
+.svc-card-link:hover svg {
+  transform: translateX(3px);
+}
+
+/* ─────────────────────────────────────────────
+   3. Our Expertise Section
+   Figma: Plus Jakarta Sans ExtraBold 53.7px title
+   3 stat cards: border #e5e5e5, shadow, radius 17.9px
+───────────────────────────────────────────── */
+.svc-expertise-section {
+  padding-top: 4.737rem;
+  padding-bottom: 3.158rem;
+  background-color: var(--bg-white);
+}
+
+.svc-expertise-container {
+  max-width: 85.47rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.842rem; /* ~54px */
+}
+
+.svc-expertise-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.053rem; /* ~20px */
+  max-width: 72.68rem; /* ~1378px */
+}
+
+.svc-expertise-title {
+  font-family: var(--font-secondary); /* Plus Jakarta Sans */
+  font-weight: 800;
+  font-size: 2.826rem; /* ~53.7px / 19 */
+  line-height: 1;
+  color: #111827;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.svc-expertise-desc {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 1.053rem; /* 20px / 19 */
+  line-height: 1.722rem; /* 32.7px */
+  color: #4b5563;
+  max-width: 42.69rem; /* ~811px */
+  margin: 0;
+}
+
+/* Stats grid: 3 equal cards */
+.svc-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.316rem; /* ~25px */
+}
+
+.svc-stat-card {
+  border: 0.059rem solid #e5e5e5;
+  border-radius: 0.942rem; /* ~17.9px */
+  box-shadow: 0 4.475px 22.376px rgba(0, 0, 0, 0.05);
+  padding: 2.684rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-height: 18.298rem; /* ~347.7px / 19 */
+  position: relative;
+  transition: box-shadow 0.3s ease;
+}
+
+.svc-stat-card:hover{
+  box-shadow: 0 1rem 1.5rem rgba(0, 108, 194, 0.3);
+  transform: translateY(-2px);
+  border-color: #e5e7eb;
+}
+
+.svc-stat-card:hover .svc-stat-icon {
+  background-color: rgba(146, 182, 212, 0.45);
+}
+
+.svc-stat-icon {
+  width: 3.421rem; /* ~65px */
+  height: 3.421rem;
+  background-color: #f9fafb;
+  border-radius: 1.105rem; /* ~21px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.105rem; /* ~40px gap to number */
+}
+
+.svc-stat-number {
+  font-family: var(--font-primary);
+  font-weight: 900;
+  font-size: 2.826rem; /* ~53.7px */
+  line-height: 1;
+  color: #111827;
+  letter-spacing: -0.05em;
+  margin-bottom: 0.632rem; /* ~12px */
+}
+
+.svc-stat-label {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 0.842rem; /* ~16px */
+  line-height: 1.064rem; /* ~20.2px */
+  color: #111827;
+  letter-spacing: 0.097em;
+  text-transform: uppercase;
+  margin-bottom: 1.053rem;
+}
+
+.svc-stat-desc {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 0.789rem; /* 15px / 19 */
+  line-height: 1.284rem;
+  color: #464646;
+  text-align: center;
+  max-width: 11.895rem; /* ~226px */
+  margin: 0;
+}
+
+/* Bottom pill indicator */
+.svc-stat-card::after {
+  content: '';
+  position: absolute;
+  bottom: 1.158rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2.826rem; /* ~53.7px */
+  height: 0.236rem; /* ~4.5px */
+  background-color: #e5e7eb;
+  border-radius: 99rem;
+}
+
+/* Expertise CTA */
+.svc-expertise-cta {
+  display: flex;
+  justify-content: center;
+}
+
+.svc-know-more-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.042rem solid #000000;
+  border-radius: 1.579rem; /* 30px */
+  height: 2.632rem; /* 50px */
+  padding: 0 1.105rem; /* ~21px */
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 0.842rem; /* 16px */
+  color: #000000;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.svc-know-more-btn:hover {
+  background-color: var(--primary-blue);
+  border-color: var(--primary-blue);
+  color: var(--bg-white);
+  transform: translateY(-2px);
+}
+
+/* ─────────────────────────────────────────────
+   4. Our Delivery Framework
+   Figma: Plus Jakarta Sans ExtraBold 48px title
+   4-col steps with 80×80 icon boxes
+───────────────────────────────────────────── */
+.svc-process-section {
+  padding-top: 4.211rem;
+  padding-bottom: 5.263rem;
+  background-color: var(--bg-white);
+  border-top: 0.053rem solid #f3f4f6;
+}
+
+.svc-process-container {
+  max-width: 85.47rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.421rem; /* ~46px */
+  align-items: flex-end;
+}
+
+.svc-process-header {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.svc-process-title {
+  font-family: var(--font-secondary);
+  font-weight: 800;
+  font-size: 2.526rem; /* ~48px / 19 */
+  line-height: 1;
+  color: #101828;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.842rem 0;
+}
+
+.svc-process-desc {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 0.947rem; /* ~18px */
+  line-height: 1.539rem; /* 29.25px */
+  color: #6a7282;
+  max-width: 30.316rem; /* ~576px */
+  margin: 0;
+}
+
+/* 4-column step layout */
+.svc-process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3.526rem; /* ~67px col gap */
+  width: 100%;
+}
+
+.svc-process-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Step icon box — 80×80 white bordered rounded square */
+.svc-step-icon-wrap {
+  width: 4.211rem;  /* 80px / 19 */
+  height: 4.211rem;
+  background-color: var(--bg-white);
+  border: 0.053rem solid #f3f4f6;
+  border-radius: 0.842rem; /* 16px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: 2.105rem; /* step icon to title gap ~40px */
+  box-shadow: 0 1px 1.5px rgba(0,0,0,0.1), 0 1px 1px rgba(0,0,0,0.1);
+  transition: box-shadow 0.25s ease;
+}
+
+.svc-process-step:hover .svc-step-icon-wrap {
+  box-shadow: 0 4px 12px rgba(8, 75, 129, 0.12);
+}
+
+/* Step title — Sofia Pro SemiBold 24px */
+.svc-step-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 1.263rem; /* 24px / 19 */
+  line-height: 1.684rem; /* 32px */
+  color: #101828;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.632rem 0;
+}
+
+/* Step description — Sofia Pro Regular 15px */
+.svc-step-desc {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 0.789rem; /* 15px / 19 */
+  line-height: 1.368rem; /* 26px */
+  color: #464646;
+  margin: 0;
+  max-width: 13.684rem; /* ~260px */
+}
+
+/* Connector line between steps */
+.svc-process-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 2.105rem; /* center of icon */
+  left: 4.737rem; /* right of icon */
+  right: -2.526rem;
+  height: 0.053rem;
+  background: linear-gradient(90deg, #e5e7eb 0%, transparent 100%);
+  pointer-events: none;
+}
+
+/* ─────────────────────────────────────────────
+   5. Responsive
+───────────────────────────────────────────── */
+@media (max-width: 1200px) {
+  .svc-card-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.053rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .svc-card-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .svc-stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .svc-process-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.105rem;
+  }
+
+  .svc-process-step::after {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .svc-hero {
+    padding-top: 7.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .svc-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .svc-card-row {
+    grid-template-columns: 1fr;
+  }
+
+  .svc-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 1.053rem;
+  }
+
+  .svc-expertise-title {
+    font-size: 2rem;
+  }
+
+  .svc-process-title {
+    font-size: 1.895rem;
+  }
+
+  .svc-process-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 575px) {
+  .svc-hero-title {
+    font-size: 2rem;
+  }
+
+  .svc-card-row {
+    gap: 0.789rem;
+  }
+
+  .svc-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
