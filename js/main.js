@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // 1. Mount navbar and footer reusable components
   await Promise.all([
     loadComponent('navbar-container', './components/navbar.html'),
+    loadComponent('navbar2-container', './components/navbar2.html'),
     loadComponent('footer-container', './components/footer.html'),
     loadComponent('contact-container', './components/contact.html'),
   ]);

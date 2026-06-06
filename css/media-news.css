@@ -1,0 +1,491 @@
+/* =============================================================
+   media-news.css — Media News & Press Releases page styles
+   Base: 19px → scaled via global.css media queries
+   ============================================================= */
+
+/* ============================================================
+   1. HERO SECTION
+   ============================================================ */
+
+
+.mn-hero-content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 23rem;
+  max-width: 85.47rem;
+}
+
+.mn-hero-title {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 3.368rem; /* 64px / 19 */
+  line-height: 1.266; /* ~81px */
+  color: #ffffff;
+  margin-bottom: 1.053rem;
+  max-width: 56.158rem; /* ~1067px cap */
+}
+
+.mn-hero-desc {
+  font-family: var(--font-secondary);
+  font-weight: 300;
+  font-size: 1rem; /* 19px / 19 */
+  line-height: 1.632rem; /* 31px / 19 */
+  color: #ffffff;
+  max-width: 56.158rem;
+}
+
+/* ============================================================
+   2. SHARED CONTAINER
+   ============================================================ */
+.mn-container {
+  max-width: 85.47rem;
+}
+
+/* ============================================================
+   3. PRESS CARDS SECTION — 4-column grid
+   ============================================================ */
+.mn-cards-section {
+  padding-top: 4.737rem; /* ~90px / 19 */
+  padding-bottom: 4.211rem;
+  background-color: var(--bg-white);
+}
+
+.mn-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.579rem; /* 30px / 19 */
+}
+
+/* Individual press card */
+.mn-press-card {
+  background-color: var(--bg-white);
+  border-radius: 0.568rem; /* ~10.787px / 19 */
+  box-shadow: 0 0 1.514rem rgba(0, 0, 0, 0.07); /* 28.764px / 19 */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 0.474rem; /* ~9px / 19 */
+}
+
+.mn-press-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.mn-press-card-img-wrapper {
+  width: 100%;
+  height: 12.395rem; /* ~235.5px / 19 */
+  overflow: hidden;
+  border-radius: 0.568rem;
+  background-color: #d9d9d9;
+  flex-shrink: 0;
+}
+
+.mn-press-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.mn-press-card:hover .mn-press-card-img {
+  transform: scale(1.05);
+}
+
+.mn-press-card-body {
+  padding: 0.757rem 0.757rem 0.757rem 0.284rem; /* ~14.382px scaled */
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.421rem;
+}
+
+.mn-press-card-title {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 0.663rem; /* ~12.584px / 19 */
+  color: #3e3232;
+  line-height: normal;
+  text-transform: capitalize;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mn-press-card-excerpt {
+  font-family: 'Roboto', var(--font-secondary);
+  font-weight: 400;
+  font-size: 0.663rem;
+  color: rgba(62, 50, 50, 0.75);
+  line-height: 0.946rem; /* ~17.978px / 19 */
+  text-transform: capitalize;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.mn-press-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f5f5f5;
+  border-radius: 0.568rem;
+  padding: 0.615rem 0.757rem; /* ~11.686px 14.382px / 19 */
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.mn-press-card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.189rem; /* ~3.596px / 19 */
+}
+
+.mn-press-card-source {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-size: 0.615rem; /* ~11.686px / 19 */
+  color: #3e3232;
+  letter-spacing: 0.005rem;
+  line-height: 1.041rem;
+}
+
+.mn-press-card-date {
+  font-family: 'Roboto', var(--font-secondary);
+  font-weight: 400;
+  font-size: 0.568rem; /* ~10.787px / 19 */
+  color: rgba(62, 50, 50, 0.75);
+  letter-spacing: 0.012rem;
+  line-height: 0.852rem;
+}
+
+.mn-press-card-bookmark {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.211rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+  flex-shrink: 0;
+}
+
+.mn-press-card-bookmark:hover {
+  opacity: 0.7;
+}
+
+.mn-press-card-bookmark svg path {
+  transition: stroke 0.2s ease;
+}
+
+.mn-press-card-bookmark:hover svg path,
+.mn-press-card-bookmark.bookmarked svg path {
+  stroke: var(--primary-blue);
+  fill: var(--primary-blue);
+}
+
+/* ============================================================
+   4. FEATURED ARTICLE + SIDEBAR
+   ============================================================ */
+.mn-feature-section {
+  padding-top: 4.211rem;
+  padding-bottom: 5.263rem;
+  background-color: var(--bg-white);
+}
+
+.mn-feature-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.579rem;
+  align-items: start;
+}
+
+/* ---- Featured main image + carousel ---- */
+.mn-feature-main {
+  position: relative;
+}
+
+.mn-feature-img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 29.368rem; /* ~558px / 19 */
+  overflow: hidden;
+  background-color: #d9d9d9;
+}
+
+.mn-feature-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease;
+}
+
+.mn-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 3.579rem; /* ~68px / 19 */
+  height: 3.579rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+  z-index: 2;
+}
+
+.mn-carousel-btn:hover {
+  opacity: 0.75;
+}
+
+.mn-carousel-prev {
+  left: 0.789rem; /* ~15px / 19 */
+}
+
+.mn-carousel-next {
+  right: 0.789rem; /* ~15px / 19 */
+}
+
+.mn-carousel-icon {
+  width: 3.579rem;
+  height: 3.579rem;
+  object-fit: contain;
+}
+
+/* ---- Sidebar post list ---- */
+.mn-feature-sidebar {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  width: 27.526rem; /* right column ~523px total */
+  position: relative;
+}
+
+/* Custom scrollbar track (decorative, Figma-style) */
+.mn-sidebar-track {
+  width: 1.316rem; /* ~25px / 19 */
+  height: 30.684rem; /* ~583px / 19 */
+  background-color: var(--bg-white);
+  box-shadow: inset 0 0 0.474rem rgba(0, 0, 0, 0.21);
+  border-radius: 0.263rem;
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 2.211rem; /* ~42px / 19 — top offset for thumb */
+}
+
+.mn-sidebar-thumb {
+  width: 0.895rem; /* ~17px / 19 */
+  height: 2.421rem; /* ~46px / 19 */
+  background-color: #c4c4c4;
+  border-radius: 0.211rem;
+  position: absolute;
+  top: 2.211rem;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: pointer;
+  transition: top 0.2s ease;
+}
+
+/* Scroll arrows (top/bottom) */
+.mn-sidebar-track::before,
+.mn-sidebar-track::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 0.316rem solid transparent;
+  border-right: 0.316rem solid transparent;
+}
+
+.mn-sidebar-track::before {
+  top: 0.316rem;
+  border-bottom: 0.474rem solid #555;
+}
+
+.mn-sidebar-track::after {
+  bottom: 0.316rem;
+  border-top: 0.474rem solid #555;
+}
+
+/* Scrollable post list */
+.mn-sidebar-list {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 29.368rem; /* matches featured image height */
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  /* hide native scrollbar — using custom track */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.mn-sidebar-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Individual sidebar post */
+.mn-sidebar-post {
+  display: flex;
+  flex-direction: row;
+  gap: 0.842rem; /* ~16px / 19 */
+  padding: 1.053rem 0.842rem;
+  border-bottom: 0.053rem solid #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  align-items: flex-start;
+}
+
+.mn-sidebar-post:last-child {
+  border-bottom: none;
+}
+
+.mn-sidebar-post:hover {
+  background-color: rgba(8, 75, 129, 0.03);
+}
+
+.mn-sidebar-post-img-wrapper {
+  width: 6.32rem; /* ~120px / 19 */
+  height: 4.921rem; /* ~93.4px / 19 */
+  overflow: hidden;
+  border-radius: 0.263rem;
+  flex-shrink: 0;
+  background-color: #d9d9d9;
+}
+
+.mn-sidebar-post-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.mn-sidebar-post:hover .mn-sidebar-post-img {
+  transform: scale(1.05);
+}
+
+.mn-sidebar-post-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.421rem;
+  padding-top: 0.105rem;
+}
+
+.mn-sidebar-post-meta {
+  font-family: var(--font-secondary);
+  font-weight: 400;
+  font-size: 0.703rem; /* ~13.342px / 19 */
+  line-height: 1.009;
+  margin: 0;
+}
+
+.mn-post-source {
+  color: #393939;
+}
+
+.mn-post-date {
+  color: rgba(57, 57, 57, 0.6);
+}
+
+.mn-sidebar-post-title {
+  font-family: var(--font-secondary);
+  font-weight: 400;
+  font-size: 0.842rem; /* ~16px / 19 */
+  color: #393939;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ============================================================
+   5. RESPONSIVE
+   ============================================================ */
+@media (max-width: 1199px) {
+  .mn-hero-title {
+    font-size: 2.8rem;
+  }
+
+  .mn-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mn-feature-sidebar {
+    width: 22rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .mn-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mn-feature-row {
+    grid-template-columns: 1fr;
+  }
+
+  .mn-feature-sidebar {
+    width: 100%;
+  }
+
+  .mn-sidebar-list {
+    max-height: none;
+    overflow-y: visible;
+  }
+
+  .mn-sidebar-track {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .mn-hero {
+    height: 38rem;
+  }
+
+  .mn-hero-title {
+    font-size: 2rem;
+  }
+
+  .mn-hero-desc {
+    font-size: 0.895rem;
+  }
+
+  .mn-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.053rem;
+  }
+
+  .mn-feature-img-wrapper {
+    height: 18rem;
+  }
+  .mn-hero-content {
+    position: absolute;
+    top: 40%;
+  }
+}
+
+@media (max-width: 575px) {
+  .mn-hero-title {
+    font-size: 1.6rem;
+  }
+
+  .mn-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}

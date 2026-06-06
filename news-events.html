@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News & Events | Technaureus - Strategic IT & Business Partner</title>
+  <meta name="description" content="Stay updated with Technaureus news, upcoming events, and key milestones. Explore our latest events and industry news.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar2.css">
+  <link rel="stylesheet" href="css/news-events.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- Dynamic Header Navigation Mount -->
+  <div id="navbar2-container"></div>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="gl-hero">
+      <div class="gl-hero-overlay"></div>
+      <img
+        src="https://www.figma.com/api/mcp/asset/6f8d65bb-0979-4f9b-8efd-ed9dc5c45b18"
+        alt="News and Events hero"
+        class="gl-hero-bg"
+      >
+      <div class="ne-hero-content container">
+        <p class="ne-hero-label">Upcoming Event</p>
+        <h1 class="ne-hero-title">LEAP 2025: Empowering Innovation,<br>Shaping the Future</h1>
+        <a href="#" class="ne-hero-link">
+          Know More
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="13" viewBox="0 0 40 13" fill="none">
+            <path d="M1 6.5H39M39 6.5L33.5 1M39 6.5L33.5 12" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+         <div class="ne-hero-badge">
+        <span>News and<br>events</span>
+      </div>
+      </div>
+     
+    </section>
+
+    <!-- ===== UPCOMING EVENTS SECTION ===== -->
+    <section class="section ne-events-section">
+      <div class="container ne-container">
+        <h2 class="ne-section-title">Discover Our Next Unmissable Events</h2>
+
+        <!-- Featured large event card -->
+        <div class="ne-featured-event">
+          <div class="ne-featured-img-wrapper">
+            <img src="https://www.figma.com/api/mcp/asset/5e361e70-0ee5-428c-aab5-f8c08e86110b" alt="LEAP 2025 Event" class="ne-featured-img">
+          </div>
+          <div class="ne-featured-content">
+            <h3 class="ne-featured-name">Leap 2025</h3>
+            <p class="ne-featured-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi a. Praesent est mauris</p>
+            <p class="ne-featured-date">Event - 00/00/0000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWS SECTION ===== -->
+    <section class="section ne-news-section">
+      <div class="container ne-container">
+
+        <!-- Header row -->
+        <div class="ne-news-header">
+          <h2 class="ne-section-title">Check out the News Galaxy of Technaureus</h2>
+
+          <!-- Year Dropdown -->
+          <div class="dropdown-wrapper" id="year-dropdown-wrapper">
+            <button class="dropdown-toggle" id="year-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+              <span id="selected-year">Year</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="dropdown-arrow">
+                <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="year-dropdown-menu" role="menu">
+              <li class="dropdown-item active" data-value="all" role="menuitem">All Years</li>
+              <li class="dropdown-item" data-value="2025" role="menuitem">2025</li>
+              <li class="dropdown-item" data-value="2024" role="menuitem">2024</li>
+              <li class="dropdown-item" data-value="2023" role="menuitem">2023</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- News Grid — row 1 -->
+        <div class="ne-news-grid" id="news-grid">
+
+          <!-- News Card 1 — Event -->
+          <div class="ne-news-card" data-year="2025" data-type="event">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/a1f3869e-8010-4730-92d8-4dee4e3341e1" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-event">Event - 00/00/0000</p>
+            </div>
+          </div>
+
+          <!-- News Card 2 — News -->
+          <div class="ne-news-card" data-year="2025" data-type="news">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/feb88d55-6fdb-4691-be11-37b4ebf3372c" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-news">News - 00/00/0000</p>
+            </div>
+          </div>
+
+          <!-- News Card 3 — News -->
+          <div class="ne-news-card" data-year="2024" data-type="news">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/47b4449e-071b-4638-96f8-25c4427f0337" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-news">News - 00/00/0000</p>
+            </div>
+          </div>
+
+          <!-- News Card 4 — Event -->
+          <div class="ne-news-card" data-year="2024" data-type="event">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/a68340fc-5e34-4828-afba-df4a42a669a4" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-event">Event - 00/00/0000</p>
+            </div>
+          </div>
+
+          <!-- Row 2 duplicates -->
+          <div class="ne-news-card" data-year="2023" data-type="event">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/a1f3869e-8010-4730-92d8-4dee4e3341e1" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-event">Event - 00/00/0000</p>
+            </div>
+          </div>
+
+          <div class="ne-news-card" data-year="2025" data-type="news">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/feb88d55-6fdb-4691-be11-37b4ebf3372c" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-news">News - 00/00/0000</p>
+            </div>
+          </div>
+
+          <div class="ne-news-card" data-year="2024" data-type="news">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/47b4449e-071b-4638-96f8-25c4427f0337" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-news">News - 00/00/0000</p>
+            </div>
+          </div>
+
+          <div class="ne-news-card" data-year="2023" data-type="event">
+            <div class="ne-news-img-wrapper">
+              <img src="https://www.figma.com/api/mcp/asset/a68340fc-5e34-4828-afba-df4a42a669a4" alt="Leap 2025" class="ne-news-img">
+            </div>
+            <div class="ne-news-content">
+              <h3 class="ne-news-name">Leap 2025</h3>
+              <p class="ne-news-desc">Lorem ipsum dolor sit amet consectetur. Sit mi imperdiet velit dui velit elit netus morbi</p>
+              <p class="ne-news-date ne-type-event">Event - 00/00/0000</p>
+            </div>
+          </div>
+
+        </div><!-- /news-grid -->
+
+        <!-- View All Button -->
+        <div class="ne-view-all-wrapper">
+          <button class="ne-view-all-btn">View All</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Dynamic Contact Form Component Mount -->
+    <div id="contact-container"></div>
+
+  </main>
+
+  <!-- Dynamic Footer Component Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script defer src="js/news-events.js"></script>
+</body>
+</html>

@@ -762,6 +762,37 @@ ul {
   flex-shrink: 0;
 }
 
+.gl-hero {
+  position: relative;
+  width: 100%;
+  height: 54.895rem; /* ~1043px / 19 */
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.gl-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  pointer-events: none;
+}
+
+.gl-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(175.79deg, rgba(0, 0, 0, 0.7) 72.3%, rgba(0, 0, 0, 0.28) 109.69%);
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  .gl-hero {
+    height: 38rem;
+  }
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .cta-heading {
