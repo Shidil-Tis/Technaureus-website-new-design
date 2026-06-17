@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Pages | Technaureus - Your Reading List</title>
+  <meta name="description" content="Quickly find the blogs, case studies, and pages you've bookmarked on Technaureus, all in one place.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <!-- Reusing .blog-card / .blog-card-badge / badge-mobile / badge-cloud from the Blogs page -->
+  <link rel="stylesheet" href="css/blogs.css">
+  <link rel="stylesheet" href="css/saved-pages.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- Dynamic Navbar Mount -->
+  <div id="navbar-container"></div>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1: Saved Pages listing
+    ============================================================ -->
+    <section class="section sp-section">
+      <div class="container">
+
+        <!-- Reusing .blogs-title (same 60px Sofia Pro SemiBold treatment as the Blogs page) -->
+        <div class="sp-header">
+          <h1 class="gl-hero-title">Saved Pages</h1>
+          <p class="sp-subtitle">Your Reading List, Anytime</p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="sp-tabs" id="sp-tabs">
+          <button class="dropdown-toggle sp-tab" data-filter="case-studies">Case studies</button>
+          <button class="dropdown-toggle sp-tab active" data-filter="blogs">
+            Blogs
+            <span class="sp-tab-count">1</span>
+          </button>
+          <button class="dropdown-toggle sp-tab" data-filter="others">Others</button>
+        </div>
+
+        <!-- Reusing .blogs-grid (3-column grid) for the saved cards -->
+        <div class="blogs-grid" id="sp-grid">
+
+          <!-- Saved card (matches the one example item from the Figma file) -->
+          <div class="blog-card sp-card" data-filter-group="blogs">
+            <div class="blog-card-image-wrapper">
+              <img src="img/saved-catchweight.jpg" alt="Warehouse inventory management" class="blog-card-image">
+              <button class="sp-card-bookmark" aria-label="Remove from saved pages" title="Remove from saved pages">
+                <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6 2C4.89543 2 4 2.89543 4 4V22L12 18L20 22V4C20 2.89543 19.1046 2 18 2H6Z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="blog-card-content">
+              <div class="sp-badges">
+                <span class="blog-card-badge badge-neutral">UAE</span>
+                <span class="blog-card-badge badge-mobile">Seafood</span>
+                <span class="blog-card-badge badge-cloud">Dairy</span>
+                <span class="blog-card-badge badge-green">Fruits &amp; Vegetables</span>
+                <span class="sp-badge-more">+</span>
+              </div>
+              <h3 class="blog-card-title"><a href="#">A Multinational Wholesaler Optimizes Operations with CatchW8</a></h3>
+            </div>
+          </div>
+
+          
+
+        </div>
+        <!-- Empty state: shown when the "Case studies" tab has no saved items -->
+          <div class="sp-empty" data-filter-group="case-studies">
+            <span class="sp-empty-title">You haven't saved any case studies yet.</span>
+            <div class="sp-empty-des">
+                <span class="sp-empty-desc">Find something interesting? Just hit the Save button and it’ll show up here for you to read later!</span>
+            </div>
+          </div>
+
+          <!-- Empty state: shown when the "Others" tab has no saved items -->
+          <div class="sp-empty" data-filter-group="others">
+            <span class="sp-empty-title">You haven't saved any pages here yet.</span>
+            <span class="sp-empty-desc">Find something interesting? Just hit the Save button and it’ll show up here for you to read later!</span>
+          </div>
+
+      </div>
+    </section>
+
+    <!-- Dynamic Contact Form Component Mount (reused as-is, styled from global.css) -->
+    <div id="contact-container"></div>
+  </main>
+
+  <!-- Dynamic Footer Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script defer src="js/saved-pages.js"></script>
+</body>
+</html>
