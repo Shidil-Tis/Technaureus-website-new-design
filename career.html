@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Careers | Technaureus - Strategic IT & Business Partner</title>
-  <meta name="description" content="Explore open positions at Technaureus. We're looking for talented individuals to join our mission in Odoo ERP, Cloud, DevOps, and more.">
+  <title>Careers | Technaureus - Build Your Career With Us</title>
+  <meta name="description" content="Join Technaureus — explore open roles, internship programs, and career opportunities in Odoo ERP, cloud infrastructure, and custom app development.">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/global.css">
@@ -14,122 +14,221 @@
 </head>
 <body>
 
-  <!-- Dynamic Header Navigation Mount -->
+  <!-- Dynamic Navbar Mount -->
   <div id="navbar-container"></div>
 
   <main>
 
-    <!-- ═══════════════════════════════════════
-         HERO SECTION
-    ═══════════════════════════════════════ -->
-    <section class="career-hero">
-      <div class="container career-hero-inner">
-        <h1 class="career-hero-title">Explore Open Positions</h1>
-        <p class="career-hero-subtitle">We're always looking for talented and passionate individuals to join our mission. Find your perfect role below.</p>
+    <!-- ============================================================
+         SECTION 1: Hero
+    ============================================================ -->
+    <section class="ca-hero">
+      <div class="ca-hero-bg-svg">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="834" viewBox="0 0 1920 834" fill="none" preserveAspectRatio="xMidYMid slice">
+      <g filter="url(#filter0_f_2570_10660)">
+        <path d="M396.907 306.703C784.526 -323.424 1845.65 853.836 1894.93 -77.3587C2213.67 -186.277 1120.05 -773.692 822.519 -869.64C474.139 -1077.97 186.328 -579.863 69.3125 -325.221C-47.7034 -70.5791 -250.824 1120.09 396.907 306.703Z" fill="url(#paint0_linear_2570_10660)" fill-opacity="0.5"/>
+      </g>
+      <defs>
+        <filter id="filter0_f_2570_10660" x="-301.859" y="-1165.55" width="2500.65" height="1998.71" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+          <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+          <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+          <feGaussianBlur stdDeviation="123.111" result="effect1_foregroundBlur_2570_10660"/>
+        </filter>
+        <linearGradient id="paint0_linear_2570_10660" x1="1403.79" y1="1987.6" x2="549.357" y2="-301.854" gradientUnits="userSpaceOnUse">
+          <stop offset="0.695616" stop-color="#82D9FF"/>
+          <stop offset="0.751423" stop-color="#0040D8"/>
+          <stop offset="0.927083" stop-color="#294DFE"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+      <div class="container ca-hero-inner">
+        
+        <h1 class="ca-hero-title">Build Your Career With Us</h1>
+        <p class="ca-hero-subtitle">We're always looking for talented and passionate individuals to join our mission. Find your perfect role below.</p>
+
+        <!-- Search + Tabs card -->
+        <div class="ca-search-card">
+          <div class="ca-search-row">
+            <div class="ca-search-input-wrap">
+              <img src="img/icon-search-figma.svg" class="ca-search-icon" alt="Search">
+              <input type="text" class="ca-search-input" placeholder="Job title, keywords...">
+            </div>
+            <div class="ca-dept-select">
+              <select class="ca-dept-dropdown">
+                <option>Department</option>
+                <option>Engineering</option>
+                <option>Design</option>
+                <option>Sales</option>
+                <option>HR</option>
+              </select>
+              <img src="img/icon-chevron-figma.svg" class="ca-chevron" alt="Chevron">
+            </div>
+          </div>
+          <div class="ca-tabs">
+            <button class="ca-tab ca-tab--active" data-tab="roles">Explore Open Roles</button>
+            <button class="ca-tab" data-tab="internship">Internship Programs</button>
+          </div>
+        </div>
+
+        <!-- Stats bar -->
+        <div class="ca-stats-bar">
+          <div class="ca-stat-item">
+            <div class="ca-stat-icon ca-stat-icon--blue">
+              <img src="img/icon-team-figma.svg" alt="Team Members" width="39" height="39">
+            </div>
+            <div class="ca-stat-text">
+              <span class="ca-stat-num">50+</span>
+              <span class="ca-stat-label">Team Members</span>
+            </div>
+          </div>
+          <div class="ca-stat-item">
+            <div class="ca-stat-icon ca-stat-icon--yellow">
+              <img src="img/icon-roles-figma.svg" alt="Open roles" width="39" height="39">
+            </div>
+            <div class="ca-stat-text">
+              <span class="ca-stat-num">15+</span>
+              <span class="ca-stat-label">Open roles</span>
+            </div>
+          </div>
+          <div class="ca-stat-item">
+            <div class="ca-stat-icon ca-stat-icon--purple">
+              <img src="img/icon-graduation-figma.svg" alt="Interns Trained" width="39" height="39">
+            </div>
+            <div class="ca-stat-text">
+              <span class="ca-stat-num">100+</span>
+              <span class="ca-stat-label">Interns Trained</span>
+            </div>
+          </div>
+          <div class="ca-stat-item">
+            <div class="ca-stat-icon ca-stat-icon--red">
+              <img src="img/icon-shield-figma.svg" alt="Retention Rate" width="39" height="39">
+            </div>
+            <div class="ca-stat-text">
+              <span class="ca-stat-num">95%</span>
+              <span class="ca-stat-label">Retention Rate</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ═══════════════════════════════════════
-         JOB LISTINGS SECTION
-    ═══════════════════════════════════════ -->
-    <section class="section career-listings-section">
-      <div class="container career-listings-sec">
+    <!-- ============================================================
+         SECTION 2: Current Opportunities
+    ============================================================ -->
+    <section class="section ca-jobs-section" id="ca-roles-section">
+      <div class="container">
+        <h2 class="ca-section-title">Current Opportunities</h2>
+        <div class="ca-jobs-list">
 
-        <div class="job-list" id="job-list">
-
-          <!-- Job Card 1 -->
-          <div class="job-card">
-            <div class="job-card-left">
-              <div class="job-meta">
-                <span class="job-dept-badge">ERP Development</span>
-                <span class="job-location">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                  Kozhikode, India
-                </span>
-                <span class="job-vacancies">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                  3 Vacancies
+          <!-- Job Card 1 - Urgent -->
+          <div class="ca-job-card">
+            <div class="ca-job-left">
+              <div class="ca-job-top">
+                <span class="ca-badge ca-badge--urgent">
+                  <svg width="9" height="9" viewBox="0 0 10 10" fill="#dc2626"><circle cx="5" cy="5" r="5"/></svg>
+                  Urgent Hiring
                 </span>
               </div>
-              <h3 class="job-title">Odoo Developer</h3>
-              <p class="job-excerpt">We are looking for an experienced Odoo Developer to join our core ERP implementation team.</p>
+              <h3 class="ca-job-title">Senior Python Developer</h3>
+              <div class="ca-job-meta">
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 8.5A2.25 2.25 0 1 0 8 4a2.25 2.25 0 0 0 0 4.5Z" stroke="#6b7280" stroke-width="1.3"/><path d="M13.5 7c0 4.667-5.5 8.5-5.5 8.5S2.5 11.667 2.5 7a5.5 5.5 0 0 1 11 0Z" stroke="#6b7280" stroke-width="1.3"/></svg>
+                  Kozhikode, India
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.5" stroke="#6b7280" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="#6b7280" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  2–5 Years
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="1.5" stroke="#6b7280" stroke-width="1.3"/><path d="M5 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1" stroke="#6b7280" stroke-width="1.3"/></svg>
+                  Full-time
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#6b7280" stroke-width="1.3"/><path d="M5 8h6M5 5h6M5 11h4" stroke="#6b7280" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Engineering
+                </span>
+              </div>
+              <div class="ca-job-tags">
+                <span class="ca-tag ca-tag--indigo">Python</span>
+                <span class="ca-tag ca-tag--green">Django</span>
+                <span class="ca-tag ca-tag--blue">PostgreSQL</span>
+                <span class="ca-tag ca-tag--orange">AWS</span>
+              </div>
             </div>
-            <div class="job-card-right">
-              <span class="job-type">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                Full-Time
-              </span>
-              <a href="#contact-container" class="job-apply-btn">Apply Now</a>
+            <div class="ca-job-actions">
+              <button class="ca-btn-apply">Apply Now <svg width="13" height="13" viewBox="0 0 16 16" fill="white"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+              <button class="ca-btn-details">View Details</button>
             </div>
           </div>
 
           <!-- Job Card 2 -->
-          <div class="job-card">
-            <div class="job-card-left">
-              <div class="job-meta">
-                <span class="job-dept-badge">Backend Engineering</span>
-                <span class="job-location">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div class="ca-job-card">
+            <div class="ca-job-left">
+              <h3 class="ca-job-title">Odoo ERP Developer</h3>
+              <div class="ca-job-meta">
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 8.5A2.25 2.25 0 1 0 8 4a2.25 2.25 0 0 0 0 4.5Z" stroke="#6b7280" stroke-width="1.3"/><path d="M13.5 7c0 4.667-5.5 8.5-5.5 8.5S2.5 11.667 2.5 7a5.5 5.5 0 0 1 11 0Z" stroke="#6b7280" stroke-width="1.3"/></svg>
                   Kozhikode, India
                 </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.5" stroke="#6b7280" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="#6b7280" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  1–3 Years
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="1.5" stroke="#6b7280" stroke-width="1.3"/><path d="M5 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1" stroke="#6b7280" stroke-width="1.3"/></svg>
+                  Full-time
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#6b7280" stroke-width="1.3"/><path d="M5 8h6M5 5h6M5 11h4" stroke="#6b7280" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Engineering
+                </span>
               </div>
-              <h3 class="job-title">Python Developer</h3>
-              <p class="job-excerpt">Join us in building scalable backends and complex digital solutions using Python and modern frameworks.</p>
+              <div class="ca-job-tags">
+                <span class="ca-tag ca-tag--indigo">Odoo</span>
+                <span class="ca-tag ca-tag--green">Python</span>
+                <span class="ca-tag ca-tag--blue">PostgreSQL</span>
+                <span class="ca-tag ca-tag--orange">XML</span>
+              </div>
             </div>
-            <div class="job-card-right">
-              <span class="job-type">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                Full-Time
-              </span>
-              <a href="#contact-container" class="job-apply-btn">Apply Now</a>
+            <div class="ca-job-actions">
+              <button class="ca-btn-apply">Apply Now <svg width="13" height="13" viewBox="0 0 16 16" fill="white"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+              <button class="ca-btn-details">View Details</button>
             </div>
           </div>
 
           <!-- Job Card 3 -->
-          <div class="job-card">
-            <div class="job-card-left">
-              <div class="job-meta">
-                <span class="job-dept-badge">Infrastructure</span>
-                <span class="job-location">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                  Kozhikode, India
+          <div class="ca-job-card">
+            <div class="ca-job-left">
+              <h3 class="ca-job-title">React Native Mobile Developer</h3>
+              <div class="ca-job-meta">
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 8.5A2.25 2.25 0 1 0 8 4a2.25 2.25 0 0 0 0 4.5Z" stroke="#6b7280" stroke-width="1.3"/><path d="M13.5 7c0 4.667-5.5 8.5-5.5 8.5S2.5 11.667 2.5 7a5.5 5.5 0 0 1 11 0Z" stroke="#6b7280" stroke-width="1.3"/></svg>
+                  Remote
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.5" stroke="#6b7280" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="#6b7280" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  2–4 Years
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="1.5" stroke="#6b7280" stroke-width="1.3"/><path d="M5 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1" stroke="#6b7280" stroke-width="1.3"/></svg>
+                  Full-time
+                </span>
+                <span class="ca-job-meta-item">
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#6b7280" stroke-width="1.3"/><path d="M5 8h6M5 5h6M5 11h4" stroke="#6b7280" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Mobile Dev
                 </span>
               </div>
-              <h3 class="job-title">DevOps Engineer</h3>
-              <p class="job-excerpt">Help us manage our cloud infrastructure and streamline our CI/CD pipelines for faster and more reliable deployment.</p>
-            </div>
-            <div class="job-card-right">
-              <span class="job-type">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                Full-Time
-              </span>
-              <a href="#contact-container" class="job-apply-btn">Apply Now</a>
-            </div>
-          </div>
-
-          <!-- Job Card 4 -->
-          <div class="job-card">
-            <div class="job-card-left">
-              <div class="job-meta">
-                <span class="job-dept-badge">Mobile Development</span>
-                <span class="job-location">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                  Kozhikode, India
-                </span>
-                <span class="job-vacancies">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                  2 Vacancies
-                </span>
+              <div class="ca-job-tags">
+                <span class="ca-tag ca-tag--indigo">React Native</span>
+                <span class="ca-tag ca-tag--green">TypeScript</span>
+                <span class="ca-tag ca-tag--blue">Redux</span>
+                <span class="ca-tag ca-tag--orange">Firebase</span>
               </div>
-              <h3 class="job-title">React Native Developer</h3>
-              <p class="job-excerpt">Build cross-platform mobile applications that deliver seamless user experiences for our growing client base.</p>
             </div>
-            <div class="job-card-right">
-              <span class="job-type">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                Full-Time
-              </span>
-              <a href="#contact-container" class="job-apply-btn">Apply Now</a>
+            <div class="ca-job-actions">
+              <button class="ca-btn-apply">Apply Now <svg width="13" height="13" viewBox="0 0 16 16" fill="white"><path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+              <button class="ca-btn-details">View Details</button>
             </div>
           </div>
 
@@ -137,96 +236,402 @@
       </div>
     </section>
 
-    <!-- ═══════════════════════════════════════
-         CONNECT US / CONTACT INFO STRIP
-    ═══════════════════════════════════════ -->
-    <section class="section career-connect-section">
-      <div class="container career-connect-sec">
-
-        <div class="connect-header">
-          <span class="connect-title">Connect us</span>
-          <span class="connect-arrow" aria-hidden="true">
-            <svg xmlns="http://www.w3.org/2000/svg" width="41" height="12" viewBox="0 0 41 12" fill="none">
-              <line x1="0" y1="6" x2="27" y2="6" stroke="#060606" stroke-width="1.5"/>
-              <path d="M35 6L28 1M35 6L28 11" stroke="#060606" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-          </span>
+    <!-- ============================================================
+         SECTION 3: Why Join Our Team (Benefits cards reusing .ct-step-card)
+    ============================================================ -->
+    <section class="section ca-why-section" id="ca-internship-section">
+      <div class="container">
+        <div class="ca-why-header">
+          <h2 class="ca-section-title">Why Join Our Team</h2>
+          <p class="ca-section-sub">We're committed to creating an environment where talented people can learn, innovate, and thrive. Join a team that values collaboration, continuous growth, and meaningful work.</p>
         </div>
-
-        <div class="connect-cards">
-          <div class="connect-card">
-            <div class="connect-card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <div class="connect-card-info">
-              <span class="connect-card-label">Call</span>
-              <span class="connect-card-value">+91 0000 000 000</span>
-            </div>
+        <div class="ju-benefits-grid">
+          <div class="ct-step-card">
+            <div class="ct-step-number">01</div>
+            <h3 class="ct-step-title">Competitive Salary and Performance<br>Bonuses</h3>
+            <p class="ct-step-desc">We offer a competitive salary structure that is aligned with your skills and experience. Your hard work and dedication are rewarded with performance-based bonuses, which reflect your individual contributions and company success.</p>
           </div>
-
-          <div class="connect-card">
-            <div class="connect-card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div class="connect-card-info">
-              <span class="connect-card-label">Mail</span>
-              <span class="connect-card-value">info@technaureus.com</span>
-            </div>
+          <div class="ct-step-card">
+            <img src="img/bg-ellipse-why-join.svg" class="ct-step-bg-ellipse" alt="">
+            <div class="ct-step-number">02</div>
+            <h3 class="ct-step-title">Health and Wellness Benefits</h3>
+            <p class="ct-step-desc">Your health and well-being matter to us. Our employees have access to resources that support both physical and mental health, including wellness programs and stress management initiatives.</p>
           </div>
-
-          <div class="connect-card">
-            <div class="connect-card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div class="connect-card-info">
-              <span class="connect-card-label">Address</span>
-              <span class="connect-card-value">6073, Special Economic Zone, Kozhikode, Kerala</span>
-            </div>
+          <div class="ct-step-card">
+            <div class="ct-step-number">03</div>
+            <h3 class="ct-step-title">Flexible Work Environment</h3>
+            <p class="ct-step-desc">We know that life isn't one-size-fits-all, and work shouldn't be either. We ensure you have the freedom to balance your career and personal commitments effectively. Whether you're in the office or working from home, we want you to feel comfortable and empowered to perform at your best.</p>
+          </div>
+          <div class="ct-step-card">
+            <div class="ct-step-number">04</div>
+            <h3 class="ct-step-title">Paid Time Off (PTO)</h3>
+            <p class="ct-step-desc">Take the time you need to recharge. Our paid time off (PTO) policy includes sick leave and personal days, giving you the flexibility to maintain a healthy work-life balance.</p>
           </div>
         </div>
-
+        <div class="ca-view-all-wrap">
+          <a href="join-us.html" class="ca-view-all-btn">
+            View All
+            <img src="img/icon-arrow-why-join.svg" alt="" class="ca-view-all-arrow">
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- ═══════════════════════════════════════
-         CTA BANNER — Transform Your Business
-    ═══════════════════════════════════════ -->
-    
-    <section class="cta-section">
-        <div class="cta-inner">
-            <div class="bg-cta-glow" aria-hidden="true"></div>
-            <img src="img/cta_glow.svg" alt="" class="cta-glow">
+    <!-- ============================================================
+         SECTION 4: Choose Your Career Path (2 coloured CTA cards)
+    ============================================================ -->
+    <section class="section ca-path-section">
+      <div class="container">
+        <h2 class="ca-section-title ca-section-title--left">Choose Your Career Path</h2>
+        <div class="ca-path-grid">
 
-            <img src="img/cta_stars_left.svg" alt="" class="cta-stars-left">
-
-            <div class="cta-content">
-            <p class="cta-heading">
-                Ready to transform your business into a structured IT solution?
-            </p>
-
-            <a href="#contact-container" class="cta-btn">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M3 11H6C6.53043 11 7.03914 11.2107 7.41421 11.5858C7.78929 11.9609 8 12.4696 8 13V16C8 16.5304 7.78929 17.0391 7.41421 17.4142C7.03914 17.7893 6.53043 18 6 18H5C4.46957 18 3.96086 17.7893 3.58579 17.4142C3.21071 17.0391 3 16.5304 3 16V11ZM3 11C3 9.8181 3.23279 8.64778 3.68508 7.55585C4.13738 6.46392 4.80031 5.47177 5.63604 4.63604C6.47177 3.80031 7.46392 3.13738 8.55585 2.68508C9.64778 2.23279 10.8181 2 12 2C13.1819 2 14.3522 2.23279 15.4442 2.68508C16.5361 3.13738 17.5282 3.80031 18.364 4.63604C19.1997 5.47177 19.8626 6.46392 20.3149 7.55585C20.7672 8.64778 21 9.8181 21 11M21 11V16C21 16.5304 20.7893 17.0391 20.4142 17.4142C20.0391 17.7893 19.5304 18 19 18H18C17.4696 18 16.9609 17.7893 16.5858 17.4142C16.2107 17.0391 16 16.5304 16 16V13C16 12.4696 16.2107 11.9609 16.5858 11.5858C16.9609 11.2107 17.4696 11 18 11H21Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M21 16V18C21 19.0609 20.5786 20.0783 19.8284 20.8284C19.0783 21.5786 18.0609 22 17 22H12" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                Connect us
-            </a>
+          <!-- Blue card — HR -->
+          <div class="ca-path-card ca-path-card--blue">
+            <div class="ca-path-card-top">
+              <div class="ca-path-content-left">
+                <span class="ca-path-badge">
+                  Career Support
+                  <img src="img/icon-path-badge.svg" alt="" class="ca-path-badge-icon" width="14" height="14">
+                </span>
+                <h3 class="ca-path-title">Talk to Our<br>HR Team</h3>
+                <p class="ca-path-desc">Questions about open positions, hiring process, work culture, or benefits? Our HR team is here to help you.</p>
+              </div>
+              <div class="ca-path-img-circle">
+                <img src="img/career-person.png" alt="HR Team">
+              </div>
             </div>
+            <div class="ca-path-card-bottom">
+              <div class="ca-path-features">
+                <div class="ca-path-features-row">
+                  <span class="ca-path-feat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+                      <g clip-path="url(#clip0_2599_13474)">
+                        <path d="M19.0203 8.72486C19.4187 10.6804 19.1348 12.7134 18.2157 14.4849C17.2967 16.2564 15.7981 17.6592 13.9699 18.4595C12.1417 19.2598 10.0944 19.4092 8.16935 18.8827C6.24434 18.3563 4.55801 17.1858 3.39156 15.5664C2.22511 13.9471 1.64906 11.9768 1.75946 9.9842C1.86987 7.99156 2.66006 6.09699 3.99827 4.61644C5.33647 3.13589 7.1418 2.15885 9.11318 1.84827C11.0846 1.53768 13.1028 1.91231 14.8314 2.90969" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M7.85156 9.59744L10.469 12.2149L19.194 3.48999" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2599_13474">
+                          <rect width="20.9398" height="20.9398" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    Hiring guidance
+                  </span>
+                  <span class="ca-path-feat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+                      <g clip-path="url(#clip0_2599_13474)">
+                        <path d="M19.0203 8.72486C19.4187 10.6804 19.1348 12.7134 18.2157 14.4849C17.2967 16.2564 15.7981 17.6592 13.9699 18.4595C12.1417 19.2598 10.0944 19.4092 8.16935 18.8827C6.24434 18.3563 4.55801 17.1858 3.39156 15.5664C2.22511 13.9471 1.64906 11.9768 1.75946 9.9842C1.86987 7.99156 2.66006 6.09699 3.99827 4.61644C5.33647 3.13589 7.1418 2.15885 9.11318 1.84827C11.0846 1.53768 13.1028 1.91231 14.8314 2.90969" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M7.85156 9.59744L10.469 12.2149L19.194 3.48999" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2599_13474">
+                          <rect width="20.9398" height="20.9398" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    Culture &amp; benefits
+                  </span>
+                  <span class="ca-path-feat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+                      <g clip-path="url(#clip0_2599_13474)">
+                        <path d="M19.0203 8.72486C19.4187 10.6804 19.1348 12.7134 18.2157 14.4849C17.2967 16.2564 15.7981 17.6592 13.9699 18.4595C12.1417 19.2598 10.0944 19.4092 8.16935 18.8827C6.24434 18.3563 4.55801 17.1858 3.39156 15.5664C2.22511 13.9471 1.64906 11.9768 1.75946 9.9842C1.86987 7.99156 2.66006 6.09699 3.99827 4.61644C5.33647 3.13589 7.1418 2.15885 9.11318 1.84827C11.0846 1.53768 13.1028 1.91231 14.8314 2.90969" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M7.85156 9.59744L10.469 12.2149L19.194 3.48999" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2599_13474">
+                          <rect width="20.9398" height="20.9398" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    Interview process
+                  </span>
+                </div>
+                <div class="ca-path-divider"></div>
+                <div class="ca-path-reply">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                    <path d="M9.07332 16.6354C13.2495 16.6354 16.6349 13.25 16.6349 9.07381C16.6349 4.89765 13.2495 1.51221 9.07332 1.51221C4.89716 1.51221 1.51172 4.89765 1.51172 9.07381C1.51172 13.25 4.89716 16.6354 9.07332 16.6354Z" stroke="white" stroke-width="1.51232" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M9.07812 4.53687V9.07383L12.1028 10.5861" stroke="white" stroke-width="1.51232" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Usually replies within <strong>&nbsp;24 hours</strong>
+                </div>
+              </div>
+              <div class="ca-path-btns">
+                <a href="https://wa.me/918130606554" class="ca-path-btn ca-path-btn--dark" target="_blank" rel="noopener">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M20.406 3.488C18.16 1.24 15.174 0.001 11.993 0C5.438 0 0.103 5.334 0.1 11.892C0.099 13.988 0.647 16.034 1.688 17.838L0 24L6.304 22.346C8.041 23.294 9.997 23.793 11.987 23.794H11.992C18.546 23.794 23.882 18.459 23.885 11.901C23.887 8.724 22.651 5.735 20.406 3.488ZM11.993 21.785H11.989C10.215 21.785 8.476 21.308 6.958 20.407L6.597 20.193L2.856 21.174L3.855 17.526L3.62 17.152C2.63 15.578 2.108 13.759 2.109 11.892C2.111 6.442 6.546 2.008 11.998 2.008C14.638 2.008 17.12 3.038 18.986 4.906C20.852 6.775 21.879 9.258 21.878 11.899C21.875 17.351 17.441 21.785 11.993 21.785ZM17.415 14.382C17.118 14.233 15.657 13.514 15.384 13.415C15.112 13.316 14.914 13.266 14.715 13.563C14.516 13.86 13.948 14.53 13.774 14.729C13.601 14.927 13.427 14.952 13.13 14.803C12.833 14.654 11.875 14.341 10.74 13.328C9.857 12.54 9.26 11.567 9.087 11.269C8.914 10.971 9.069 10.811 9.217 10.663C9.351 10.53 9.514 10.316 9.663 10.142C9.813 9.97 9.862 9.846 9.962 9.647C10.061 9.449 10.012 9.275 9.937 9.126C9.862 8.978 9.268 7.515 9.021 6.92C8.78 6.34 8.535 6.419 8.352 6.41C8.179 6.401 7.981 6.4 7.782 6.4C7.584 6.4 7.262 6.474 6.99 6.772C6.718 7.07 5.95 7.789 5.95 9.251C5.95 10.714 7.015 12.127 7.163 12.325C7.311 12.523 9.258 15.525 12.239 16.812C12.948 17.118 13.502 17.301 13.933 17.438C14.645 17.664 15.293 17.632 15.805 17.556C16.376 17.471 17.563 16.837 17.811 16.143C18.059 15.449 18.059 14.853 17.984 14.73C17.91 14.605 17.712 14.531 17.415 14.382Z" fill="white"/>
+                  </svg>
+                  Talk to HR
+                </a>
+                <a href="tel:+918130606554" class="ca-path-btn ca-path-btn--outline">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M13.832 16.568C14.0385 16.6628 14.2712 16.6845 14.4917 16.6294C14.7122 16.5744 14.9073 16.4458 15.045 16.265L15.4 15.8C15.5863 15.5516 15.8279 15.35 16.1056 15.2111C16.3833 15.0723 16.6895 15 17 15H20C20.5304 15 21.0391 15.2107 21.4142 15.5858C21.7893 15.9609 22 16.4696 22 17V20C22 20.5304 21.7893 21.0391 21.4142 21.4142C21.0391 21.7893 20.5304 22 20 22C15.2261 22 10.6477 20.1036 7.27208 16.7279C3.89642 13.3523 2 8.7739 2 4C2 3.46957 2.21071 2.96086 2.58579 2.58579C2.96086 2.21071 3.46957 2 4 2H7C7.53043 2 8.03914 2.21071 8.41421 2.58579C8.78929 2.96086 9 3.46957 9 4V7C9 7.31049 8.92771 7.61672 8.78885 7.89443C8.65 8.17214 8.44839 8.41371 8.2 8.6L7.732 8.951C7.54842 9.09118 7.41902 9.29059 7.36579 9.51535C7.31256 9.74012 7.33878 9.97638 7.44 10.184C8.80668 12.9599 11.0544 15.2048 13.832 16.568Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Call Now
+                </a>
+              </div>
+            </div>
+          </div>
 
-            <img src="img/cta_stars_right.svg" alt="" class="cta-stars-right">
+          <!-- Purple card — Academic -->
+          <div class="ca-path-card ca-path-card--purple">
+            <div class="ca-path-card-top">
+              <div class="ca-path-content-left">
+                <span class="ca-path-badge">
+                  Academic Division
+                  <img src="img/icon-path-badge.svg" alt="" class="ca-path-badge-icon" width="14" height="14">
+                </span>
+                <h3 class="ca-path-title">Start Your Career<br>Journey</h3>
+                <p class="ca-path-desc">Not enough experience yet? Connect with our Academic Counselor to explore internships, training programs and career guidance.</p>
+              </div>
+              <div class="ca-path-img-circle">
+                <img src="img/career-person.png" alt="Academic Team">
+              </div>
+            </div>
+            <div class="ca-path-card-bottom">
+              <div class="ca-path-features">
+                <div class="ca-path-features-row">
+                  <span class="ca-path-feat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+                      <g clip-path="url(#clip0_2599_13474)">
+                        <path d="M19.0203 8.72486C19.4187 10.6804 19.1348 12.7134 18.2157 14.4849C17.2967 16.2564 15.7981 17.6592 13.9699 18.4595C12.1417 19.2598 10.0944 19.4092 8.16935 18.8827C6.24434 18.3563 4.55801 17.1858 3.39156 15.5664C2.22511 13.9471 1.64906 11.9768 1.75946 9.9842C1.86987 7.99156 2.66006 6.09699 3.99827 4.61644C5.33647 3.13589 7.1418 2.15885 9.11318 1.84827C11.0846 1.53768 13.1028 1.91231 14.8314 2.90969" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M7.85156 9.59744L10.469 12.2149L19.194 3.48999" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2599_13474">
+                          <rect width="20.9398" height="20.9398" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    Internships
+                  </span>
+                  <span class="ca-path-feat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+                      <g clip-path="url(#clip0_2599_13474)">
+                        <path d="M19.0203 8.72486C19.4187 10.6804 19.1348 12.7134 18.2157 14.4849C17.2967 16.2564 15.7981 17.6592 13.9699 18.4595C12.1417 19.2598 10.0944 19.4092 8.16935 18.8827C6.24434 18.3563 4.55801 17.1858 3.39156 15.5664C2.22511 13.9471 1.64906 11.9768 1.75946 9.9842C1.86987 7.99156 2.66006 6.09699 3.99827 4.61644C5.33647 3.13589 7.1418 2.15885 9.11318 1.84827C11.0846 1.53768 13.1028 1.91231 14.8314 2.90969" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M7.85156 9.59744L10.469 12.2149L19.194 3.48999" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2599_13474">
+                          <rect width="20.9398" height="20.9398" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    Mentorship
+                  </span>
+                  <span class="ca-path-feat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+                      <g clip-path="url(#clip0_2599_13474)">
+                        <path d="M19.0203 8.72486C19.4187 10.6804 19.1348 12.7134 18.2157 14.4849C17.2967 16.2564 15.7981 17.6592 13.9699 18.4595C12.1417 19.2598 10.0944 19.4092 8.16935 18.8827C6.24434 18.3563 4.55801 17.1858 3.39156 15.5664C2.22511 13.9471 1.64906 11.9768 1.75946 9.9842C1.86987 7.99156 2.66006 6.09699 3.99827 4.61644C5.33647 3.13589 7.1418 2.15885 9.11318 1.84827C11.0846 1.53768 13.1028 1.91231 14.8314 2.90969" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M7.85156 9.59744L10.469 12.2149L19.194 3.48999" stroke="white" stroke-width="1.74499" stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2599_13474">
+                          <rect width="20.9398" height="20.9398" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    Skill development
+                  </span>
+                </div>
+                <div class="ca-path-divider"></div>
+                <div class="ca-path-reply">
+                  <img src="img/icon-star-white.svg" alt="" width="16" height="16" style="margin-right: 8px;">
+                  Guidance &amp; support from experts
+                </div>
+              </div>
+              <div class="ca-path-btns">
+                <a href="https://wa.me/918130606554" class="ca-path-btn ca-path-btn--dark" target="_blank" rel="noopener">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M20.406 3.488C18.16 1.24 15.174 0.001 11.993 0C5.438 0 0.103 5.334 0.1 11.892C0.099 13.988 0.647 16.034 1.688 17.838L0 24L6.304 22.346C8.041 23.294 9.997 23.793 11.987 23.794H11.992C18.546 23.794 23.882 18.459 23.885 11.901C23.887 8.724 22.651 5.735 20.406 3.488ZM11.993 21.785H11.989C10.215 21.785 8.476 21.308 6.958 20.407L6.597 20.193L2.856 21.174L3.855 17.526L3.62 17.152C2.63 15.578 2.108 13.759 2.109 11.892C2.111 6.442 6.546 2.008 11.998 2.008C14.638 2.008 17.12 3.038 18.986 4.906C20.852 6.775 21.879 9.258 21.878 11.899C21.875 17.351 17.441 21.785 11.993 21.785ZM17.415 14.382C17.118 14.233 15.657 13.514 15.384 13.415C15.112 13.316 14.914 13.266 14.715 13.563C14.516 13.86 13.948 14.53 13.774 14.729C13.601 14.927 13.427 14.952 13.13 14.803C12.833 14.654 11.875 14.341 10.74 13.328C9.857 12.54 9.26 11.567 9.087 11.269C8.914 10.971 9.069 10.811 9.217 10.663C9.351 10.53 9.514 10.316 9.663 10.142C9.813 9.97 9.862 9.846 9.962 9.647C10.061 9.449 10.012 9.275 9.937 9.126C9.862 8.978 9.268 7.515 9.021 6.92C8.78 6.34 8.535 6.419 8.352 6.41C8.179 6.401 7.981 6.4 7.782 6.4C7.584 6.4 7.262 6.474 6.99 6.772C6.718 7.07 5.95 7.789 5.95 9.251C5.95 10.714 7.015 12.127 7.163 12.325C7.311 12.523 9.258 15.525 12.239 16.812C12.948 17.118 13.502 17.301 13.933 17.438C14.645 17.664 15.293 17.632 15.805 17.556C16.376 17.471 17.563 16.837 17.811 16.143C18.059 15.449 18.059 14.853 17.984 14.73C17.91 14.605 17.712 14.531 17.415 14.382Z" fill="white"/>
+                  </svg>
+                  Talk to a Counselor
+                </a>
+                <a href="join-us.html" class="ca-path-btn ca-path-btn--outline">
+                  Explore programs
+                  <img src="img/icon-arrow-right-white.svg" alt="" width="18" height="18" style="margin-left: 4px;">
+                </a>
+              </div>
+            </div>
+          </div>
 
         </div>
+      </div>
     </section>
 
-    <!-- Dynamic Contact Form Component Mount -->
-    <div id="contact-container"></div>
+    <!-- ============================================================
+         SECTION 5: Training Programs (image cards)
+    ============================================================ -->
+    <section class="section ca-programs-section">
+      <div class="container">
+        <div class="ca-programs-header">
+          <h2 class="ca-section-title ca-section-title--left">Learn. Build. Get Hired.</h2>
+          <p class="ca-section-sub">Designed for students, fresh graduates, and aspiring professionals looking to gain hands-on experience.</p>
+        </div>
+        <div class="ca-programs-grid">
+          <div class="ca-program-card ca-program-card--blue">
+            <div class="ca-program-overlay"></div>
+            <div class="ca-program-content">
+              <h3 class="ca-program-title">Enterprise Systems Program</h3>
+              <p class="ca-program-desc">12-week immersive program working on real client projects with dedicated senior mentors.</p>
+              <div class="ca-program-actions">
+                <button class="ca-prog-btn ca-prog-btn--white">Apply Now</button>
+                <button class="ca-prog-btn ca-prog-btn--outline">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <div class="ca-program-card ca-program-card--orange">
+            <div class="ca-program-overlay"></div>
+            <div class="ca-program-content">
+              <h3 class="ca-program-title">Digital Product Engineering Program</h3>
+              <p class="ca-program-desc">Partner with our specialists on deep-tech research papers and enterprise innovation cycles.</p>
+              <div class="ca-program-actions">
+                <button class="ca-prog-btn ca-prog-btn--white">Apply Now</button>
+                <button class="ca-prog-btn ca-prog-btn--outline">Learn More</button>
+              </div>
+            </div>
+          </div>
+          <div class="ca-program-card ca-program-card--blue">
+            <div class="ca-program-overlay"></div>
+            <div class="ca-program-content">
+              <h3 class="ca-program-title">Focused CAP Tracks</h3>
+              <p class="ca-program-desc">12-week immersive program working on real client projects with dedicated senior mentors.</p>
+              <div class="ca-program-actions">
+                <button class="ca-prog-btn ca-prog-btn--white">Apply Now</button>
+                <button class="ca-prog-btn ca-prog-btn--outline">Learn More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5.5: Life @ TIS
+    ============================================================ -->
+    <section class="section ca-life-section">
+      <div class="container ca-life-inner">
+        <h2 class="ca-section-title ca-section-title--left">Life @ TIS</h2>
+        <div class="ca-life-grid">
+          <!-- Left Column (Single Tall Image) -->
+          <div class="ca-life-col ca-life-col--left">
+            <div class="ca-life-img-wrap ca-life-img-wrap--tall">
+              <img src="img/life-1.png" alt="Life at TIS 1">
+            </div>
+          </div>
+          <!-- Right Column (2 Rows) -->
+          <div class="ca-life-col ca-life-col--right">
+            <!-- Row 1 -->
+            <div class="ca-life-row ca-life-row--top">
+              <div class="ca-life-img-wrap ca-life-img-wrap--medium">
+                <img src="img/life-2.png" alt="Life at TIS 2">
+              </div>
+              <div class="ca-life-img-wrap ca-life-img-wrap--wide">
+                <img src="img/life-3.png" alt="Life at TIS 3">
+              </div>
+            </div>
+            <!-- Row 2 -->
+            <div class="ca-life-row ca-life-row--bottom">
+              <div class="ca-life-img-wrap ca-life-img-wrap--square1">
+                <img src="img/life-4.png" alt="Life at TIS 4">
+              </div>
+              <div class="ca-life-img-wrap ca-life-img-wrap--square2">
+                <img src="img/life-5.png" alt="Life at TIS 5">
+              </div>
+              <div class="ca-life-img-wrap ca-life-img-wrap--more">
+                <img src="img/life-6.png" alt="Life at TIS 6">
+                <div class="ca-life-overlay"></div>
+                <a href="life-at-tis.html" class="ca-life-more-content">
+                  <div class="ca-life-more-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="24" cy="24" r="23" stroke="white" stroke-width="2"/>
+                      <circle cx="17" cy="24" r="2" fill="white"/>
+                      <circle cx="24" cy="24" r="2" fill="white"/>
+                      <circle cx="31" cy="24" r="2" fill="white"/>
+                    </svg>
+                  </div>
+                  <span class="ca-life-more-text">view More</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: Connect HR (Apply Now)
+    ============================================================ -->
+    <section class="section ca-connect-section">
+      <div class="container">
+        <div class="ca-connect-header">
+          <h3 class="ca-connect-title">Connect HR</h3>
+          <img src="img/icon-arrow-figma.svg" class="ca-connect-arrow" alt="Arrow">
+        </div>
+        <div class="ca-connect-cards">
+          <!-- Call -->
+          <div class="ca-connect-card">
+            <div class="ca-connect-card-icon">
+              <img src="img/icon-call-figma.svg" alt="Call icon" width="45" height="45">
+            </div>
+            <div class="ca-connect-card-body">
+              <h4 class="ca-connect-card-title">Call</h4>
+              <p class="ca-connect-card-value">+91 81306 06 554</p>
+            </div>
+          </div>
+
+          <!-- Mail -->
+          <div class="ca-connect-card">
+            <div class="ca-connect-card-icon">
+              <img src="img/icon-mail-figma.svg" alt="Mail icon" width="45" height="45">
+            </div>
+            <div class="ca-connect-card-body">
+              <h4 class="ca-connect-card-title">Mail</h4>
+              <p class="ca-connect-card-value">info@technaureus.com</p>
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div class="ca-connect-card">
+            <div class="ca-connect-card-icon">
+              <img src="img/icon-address-figma.svg" alt="Address icon" width="45" height="45">
+            </div>
+            <div class="ca-connect-card-body">
+              <h4 class="ca-connect-card-title">Address</h4>
+              <p class="ca-connect-card-value">Govt. Cyberpark, Kozhikode</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
   </main>
 
-  <!-- Dynamic Footer Component Mount -->
+  <!-- Dynamic Footer Mount -->
   <div id="footer-container"></div>
 
   <!-- Scripts -->
   <script type="module" src="js/main.js"></script>
+  <script>
+    // Tab switching
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabs = document.querySelectorAll('.ca-tab');
+      const rolesSec = document.getElementById('ca-roles-section');
+      const internSec = document.getElementById('ca-internship-section');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('ca-tab--active'));
+          tab.classList.add('ca-tab--active');
+          if (tab.dataset.tab === 'roles') {
+            rolesSec.style.display = '';
+            internSec.style.display = 'none';
+          } else {
+            rolesSec.style.display = 'none';
+            internSec.style.display = '';
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
