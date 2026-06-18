@@ -1,99 +1,257 @@
-<header class="navbar-header">
+<header class="navbar-header" id="navbar-header">
   <div class="navbar-inner">
+
     <!-- Logo -->
-    <a href="#" class="navbar-logo">
+    <a href="index.html" class="navbar-logo">
       <img src="img/Technaureus_logo.png" alt="Technaureus">
     </a>
 
-    <!-- Mobile Menu Toggle Button -->
-    <button class="mobile-toggle" aria-label="Toggle menu" id="mobile-menu-toggle">
-      <span class="bar"></span>
-      <span class="bar"></span>
-      <span class="bar"></span>
-    </button>
-
-    <!-- Navigation links -->
+    <!-- Nav Links -->
     <nav class="navbar-nav" id="navbar-links">
       <ul class="nav-list">
-        <li><a href="#" class="nav-link active">Home</a></li>
-        <li><a href="#" class="nav-link">What we do</a></li>
-        <li><a href="#" class="nav-link">Who we are</a></li>
-        <li><a href="#" class="nav-link">Join us</a></li>
+
+        <li class="nav-item">
+          <a href="index.html" class="nav-link active">Home</a>
+        </li>
+
+        <!-- What We Do — Mega Dropdown -->
+        <li class="nav-item nav-item--mega" id="nav-whatwedo">
+          <button class="nav-link nav-link--btn" aria-haspopup="true" aria-expanded="false">
+            What we do
+            <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega-dropdown" role="region">
+            <div class="mega-inner">
+              <!-- Left sidebar tabs -->
+              <div class="mega-sidebar">
+                <button class="mega-tab mega-tab--active" data-tab="services">
+                  <span>Services</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="mega-tab" data-tab="industry">
+                  <span>Industry Solutions</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="mega-tab" data-tab="products">
+                  <span>Products</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="mega-tab" data-tab="odoo">
+                  <span>Odoo</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <!-- Content panels -->
+              <div class="mega-content">
+                <div class="mega-panel mega-panel--active" data-panel="services">
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Odoo ERP Solutions</a>
+                    <a href="#" class="mega-link">Catchweight Solutions</a>
+                    <a href="#" class="mega-link">Cloud Infrastructure &amp; Managed Services</a>
+                    <a href="#" class="mega-link">Web &amp; Mobile App Development</a>
+                  </div>
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">IT Consulting Services</a>
+                    <a href="#" class="mega-link">BPO Services</a>
+                    <a href="#" class="mega-link">Digital Transformation</a>
+                    <a href="#" class="mega-link">Business Process Automation</a>
+                  </div>
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Data Analytics &amp; BI Solutions</a>
+                    <a href="#" class="mega-link">DevOps Solutions</a>
+                    <a href="#" class="mega-link">IT Staff Augmentation</a>
+                  </div>
+                </div>
+                <div class="mega-panel" data-panel="industry">
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Manufacturing</a>
+                    <a href="#" class="mega-link">Retail &amp; E-Commerce</a>
+                    <a href="#" class="mega-link">Healthcare</a>
+                    <a href="#" class="mega-link">Education</a>
+                  </div>
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Logistics &amp; Supply Chain</a>
+                    <a href="#" class="mega-link">Real Estate</a>
+                    <a href="#" class="mega-link">Hospitality</a>
+                  </div>
+                </div>
+                <div class="mega-panel" data-panel="products">
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Catchweight ERP</a>
+                    <a href="#" class="mega-link">Property Management</a>
+                    <a href="#" class="mega-link">Farm Management System</a>
+                    <a href="#" class="mega-link">Pet Management Software</a>
+                  </div>
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">CRM</a>
+                    <a href="#" class="mega-link">Spa &amp; Salon Management</a>
+                    <a href="#" class="mega-link">Venue Booking System</a>
+                    <a href="#" class="mega-link">XpressD – Odoo Delivery App</a>
+                  </div>
+                </div>
+                <div class="mega-panel" data-panel="odoo">
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Odoo Implementation</a>
+                    <a href="#" class="mega-link">Odoo Customization</a>
+                    <a href="#" class="mega-link">Odoo Migration</a>
+                    <a href="#" class="mega-link">Odoo Integration</a>
+                  </div>
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Odoo Support</a>
+                    <a href="#" class="mega-link">Hire an Odoo Developer</a>
+                    <a href="#" class="mega-link">Odoo Mobile App Development</a>
+                    <a href="#" class="mega-link">Odoo Licence</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Who We Are — Mega Dropdown -->
+        <li class="nav-item nav-item--mega" id="nav-whoweare">
+          <button class="nav-link nav-link--btn" aria-haspopup="true" aria-expanded="false">
+            Who we are
+            <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega-dropdown" role="region">
+            <div class="mega-inner">
+              <!-- Left sidebar -->
+              <div class="mega-sidebar">
+                <button class="mega-tab mega-tab--active" data-tab="overview-who">
+                  <span>Overview</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="mega-tab" data-tab="culture">
+                  <span>Culture &amp; Values</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <div class="mega-content">
+                <div class="mega-panel mega-panel--active" data-panel="overview-who">
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">About us</a>
+                    <a href="#" class="mega-link">Awards &amp; Certifications</a>
+                    <a href="#" class="mega-link">News &amp; Events</a>
+                    <a href="#" class="mega-link">Media &amp; Press Release</a>
+                  </div>
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Testimonials</a>
+                    <a href="#" class="mega-link">Privacy Policy</a>
+                    <a href="#" class="mega-link">Ebook</a>
+                    <a href="#" class="mega-link">Sitemap</a>
+                  </div>
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Portfolio</a>
+                    <a href="#" class="mega-link">Blog</a>
+                    <a href="#" class="mega-link">Case studies</a>
+                    <a href="#" class="mega-link">Gallery</a>
+                  </div>
+                </div>
+                <div class="mega-panel" data-panel="culture">
+                  <div class="mega-col">
+                    <a href="#" class="mega-link">Employee Benefits at Technaureus</a>
+                    <a href="#" class="mega-link">Our Culture &amp; Values</a>
+                    <a href="#" class="mega-link">Why Work with Us?</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Join Us — Mega Dropdown -->
+        <li class="nav-item nav-item--mega" id="nav-joinus">
+          <button class="nav-link nav-link--btn" aria-haspopup="true" aria-expanded="false">
+            Join us
+            <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega-dropdown" role="region">
+            <div class="mega-inner">
+              <div class="mega-sidebar">
+                <button class="mega-tab mega-tab--active" data-tab="joinus-main">
+                  <span>Join us</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <div class="mega-content">
+                <div class="mega-panel mega-panel--active" data-panel="joinus-main">
+                  <div class="mega-col">
+                    <a href="career.html" class="mega-link">Careers</a>
+                    <a href="#" class="mega-link">Internship Programs</a>
+                    <a href="#" class="mega-link">Life at TIS</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
       </ul>
     </nav>
 
-    <!-- Header Actions & Controls -->
+    <!-- Right Actions -->
     <div class="navbar-actions">
-      <!-- Language Selector -->
-      <button class="action-icon-btn" aria-label="Language">
+
+      <!-- Language -->
+      <button class="nav-icon-btn" aria-label="Language">
         <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
-          <g clip-path="url(#clip0_2158_5419)">
-            <path d="M3.95898 6.33334L8.70898 11.0833" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M3.16602 11.0833L7.91602 6.33334L9.49935 3.95834" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M1.58398 3.95834H11.084" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M5.54102 1.58334H6.33268" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M17.4167 17.4167L13.4583 9.5L9.5 17.4167" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <g clip-path="url(#clip-lang)">
+            <path d="M3.959 6.333L8.709 11.083" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3.166 11.083L7.916 6.333L9.499 3.958" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M1.584 3.958H11.084" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5.541 1.583H6.333" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17.417 17.417L13.458 9.5L9.5 17.417" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M11.084 14.25H15.834" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </g>
-          <defs>
-            <clipPath id="clip0_2158_5419">
-              <rect width="19" height="19" fill="white"/>
-            </clipPath>
-          </defs>
+          <defs><clipPath id="clip-lang"><rect width="19" height="19" fill="white"/></clipPath></defs>
         </svg>
       </button>
 
-      <!-- Theme Toggle -->
-      <button class="action-icon-btn theme-toggle-btn" aria-label="Theme" id="theme-toggle">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-          <g clip-path="url(#clip0_2158_5426)">
-            <path d="M10 14.1667C7.7 14.1667 5.83333 12.3 5.83333 10C5.83333 7.7 7.7 5.83333 10 5.83333C12.3 5.83333 14.1667 7.7 14.1667 10C14.1667 12.3 12.3 14.1667 10 14.1667ZM10.8333 3.33333V0.833333C10.8333 0.375 10.4583 0 10 0C9.54167 0 9.16667 0.375 9.16667 0.833333V3.33333C9.16667 3.79167 9.54167 4.16667 10 4.16667C10.4583 4.16667 10.8333 3.79167 10.8333 3.33333ZM10.8333 19.1667V16.6667C10.8333 16.2083 10.4583 15.8333 10 15.8333C9.54167 15.8333 9.16667 16.2083 9.16667 16.6667V19.1667C9.16667 19.625 9.54167 20 10 20C10.4583 20 10.8333 19.625 10.8333 19.1667ZM4.16667 10C4.16667 9.54167 3.79167 9.16667 3.33333 9.16667H0.833333C0.375 9.16667 0 9.54167 0 10C0 10.4583 0.375 10.8333 0.833333 10.8333H3.33333C3.79167 10.8333 4.16667 10.4583 4.16667 10ZM20 10C20 9.54167 19.625 9.16667 19.1667 9.16667H16.6667C16.2083 9.16667 15.8333 9.54167 15.8333 10C15.8333 10.4583 16.2083 10.8333 16.6667 10.8333H19.1667C19.625 10.8333 20 10.4583 20 10ZM5.59167 5.59167C5.91667 5.26667 5.91667 4.74167 5.59167 4.41667L3.925 2.75C3.6 2.425 3.075 2.425 2.75 2.75C2.425 3.075 2.425 3.6 2.75 3.925L4.41667 5.59167C4.58333 5.75833 4.79167 5.83333 5.00833 5.83333C5.225 5.83333 5.43333 5.75 5.6 5.59167H5.59167ZM17.2583 17.2583C17.5833 16.9333 17.5833 16.4083 17.2583 16.0833L15.5917 14.4167C15.2667 14.0917 14.7417 14.0917 14.4167 14.4167C14.0917 14.7417 14.0917 15.2667 14.4167 15.5917L16.0833 17.2583C16.25 17.425 16.4583 17.5 16.675 17.5C16.8917 17.5 17.1 17.4167 17.2667 17.2583H17.2583ZM3.925 17.2583L5.59167 15.5917C5.91667 15.2667 5.91667 14.7417 5.59167 14.4167C5.26667 14.0917 4.74167 14.0917 4.41667 14.4167L2.75 16.0833C2.425 16.4083 2.425 16.9333 2.75 17.2583C2.91667 17.425 3.125 17.5 3.34167 17.5C3.55833 17.5 3.76667 17.4167 3.93333 17.2583H3.925ZM15.5917 5.59167L17.2583 3.925C17.5833 3.6 17.5833 3.075 17.2583 2.75C16.9333 2.425 16.4083 2.425 16.0833 2.75L14.4167 4.41667C14.0917 4.74167 14.0917 5.26667 14.4167 5.59167C14.5833 5.75833 14.7917 5.83333 15.0083 5.83333C15.225 5.83333 15.4333 5.75 15.6 5.59167H15.5917Z" fill="black"/>
-          </g>
-          <defs>
-            <clipPath id="clip0_2158_5426">
-              <rect width="20" height="20" fill="white"/>
-            </clipPath>
-          </defs>
-        </svg>
-      </button>
-
-      <!-- Search Button -->
-      <button class="action-icon-btn" aria-label="Search">
+      <!-- Search -->
+      <button class="nav-icon-btn" aria-label="Search">
         <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
-          <path d="M8.70833 15.0417C12.2061 15.0417 15.0417 12.2061 15.0417 8.70833C15.0417 5.21053 12.2061 2.375 8.70833 2.375C5.21053 2.375 2.375 5.21053 2.375 8.70833C2.375 12.2061 5.21053 15.0417 8.70833 15.0417Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M16.6249 16.625L13.2207 13.2208" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8.708 15.042a6.333 6.333 0 1 0 0-12.667 6.333 6.333 0 0 0 0 12.667Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16.625 16.625L13.221 13.221" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </button>
 
-      
-      
-      <!-- Cart/Notification Badge -->
-      <div class="cart-badge-container">
-        <button class="action-icon-btn" aria-label="Cart">
+      <!-- Bookmark / Saved -->
+      <div class="nav-badge-wrap">
+        <button class="nav-icon-btn" aria-label="Saved">
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="17" viewBox="0 0 14 17" fill="none">
-            <path d="M13.3496 0.650391V15.6172L7.41406 10.7041C7.20372 10.5301 6.91159 10.5082 6.68066 10.6387L6.58594 10.7041L0.650391 15.6172V0.650391H13.3496Z" stroke="#241E20" stroke-width="1.3" stroke-linejoin="round"/>
+            <path d="M13.35.65V15.617l-5.936-4.913a.9.9 0 0 0-1.107 0L.65 15.617V.65h12.7Z" stroke="#241E20" stroke-width="1.3" stroke-linejoin="round"/>
           </svg>
-          <span class="badge">2</span>
+          <span class="nav-badge">2</span>
         </button>
       </div>
 
-      <!-- Contact Button -->
+      <!-- Theme Toggle -->
+      <button class="nav-icon-btn nav-icon-btn--theme" aria-label="Toggle theme" id="theme-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <g clip-path="url(#clip-theme)">
+            <path d="M10 14.167a4.167 4.167 0 1 0 0-8.334 4.167 4.167 0 0 0 0 8.334ZM10.833 3.333V.833A.833.833 0 0 0 10 0a.833.833 0 0 0-.833.833v2.5c0 .46.373.834.833.834.46 0 .833-.374.833-.834ZM10.833 19.167v-2.5A.833.833 0 0 0 10 15.833a.833.833 0 0 0-.833.834v2.5c0 .458.373.833.833.833.46 0 .833-.375.833-.833ZM4.167 10A.833.833 0 0 0 3.333 9.167H.833A.833.833 0 0 0 0 10c0 .458.375.833.833.833h2.5c.46 0 .834-.375.834-.833ZM20 10a.833.833 0 0 0-.833-.833h-2.5a.833.833 0 0 0-.834.833c0 .458.374.833.834.833h2.5A.833.833 0 0 0 20 10ZM5.592 5.592a.833.833 0 0 0 0-1.175L3.925 2.75a.833.833 0 0 0-1.175 1.175L4.417 5.592c.166.166.375.24.591.24.217 0 .425-.083.584-.24ZM17.258 17.258a.833.833 0 0 0 0-1.175l-1.666-1.666a.833.833 0 0 0-1.175 1.175l1.666 1.666c.167.167.375.242.592.242.216 0 .424-.083.583-.242ZM3.925 17.258L5.592 15.592a.833.833 0 0 0-1.175-1.175L2.75 16.083a.833.833 0 0 0 1.175 1.175ZM15.592 5.592L17.258 3.925a.833.833 0 0 0-1.175-1.175L14.417 4.417a.833.833 0 0 0 1.175 1.175Z" fill="black"/>
+          </g>
+          <defs><clipPath id="clip-theme"><rect width="20" height="20" fill="white"/></clipPath></defs>
+        </svg>
+      </button>
+
+      <!-- Contact -->
       <a href="#contact" class="btn btn-contact">Contact</a>
 
-      <!-- Talk to an Expert Button -->
+      <!-- Talk to an Expert -->
       <a href="#contact" class="btn btn-talk">
-        <img src="img/icon_phone.svg" alt="Phone">
+        <img src="img/icon_phone.svg" alt="" aria-hidden="true">
         <span>Talk to an Expert</span>
       </a>
 
-      <!-- Secondary Menu Icon -->
-      <button class="action-icon-btn menu-grid-btn" aria-label="Grid Menu">
+      <!-- Hamburger Menu (mobile + secondary) -->
+      <button class="nav-icon-btn nav-icon-btn--menu" aria-label="Menu" id="mobile-menu-toggle">
         <svg xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 29 29" fill="none">
-          <path d="M4.82422 14.4707H24.1183" stroke="#241E20" stroke-width="2.41176" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M4.82422 7.23541H24.1183" stroke="#241E20" stroke-width="2.41176" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M4.82422 21.706H24.1183" stroke="#241E20" stroke-width="2.41176" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M4.824 14.471H24.118M4.824 7.235H24.118M4.824 21.706H24.118" stroke="#241E20" stroke-width="2.412" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </button>
+
     </div>
   </div>
 </header>
