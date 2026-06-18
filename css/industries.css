@@ -137,6 +137,8 @@
   display: flex;
   flex-direction: column;
   transition: all 0.3s ease;
+
+  cursor: pointer;
 }
 
 .ind-accordion .accordion-item:last-child {
@@ -196,11 +198,16 @@
   opacity: 0;
 }
 
+.ind-accordion .accordion-header:hover .accordion-title {
+  color: var(--primary-blue);
+}
+
 /* Expanded Content */
 .ind-accordion .accordion-content {
   max-height: 0;
   overflow: hidden;
   transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: auto;
 }
 
 .ind-accordion-body {
