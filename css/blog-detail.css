@@ -1,0 +1,505 @@
+/* =============================================================
+   blog-detail.css — Blog / Case Study detail page styles
+   Base: 19px → scaled via global.css media queries
+   Reuses: .container from global.css. Contact section + header/footer
+           are NOT styled here — they come from the shared includes.
+
+   NOTE: .bl-toggle / .bl-tag-amber / .bl-tag-blue / .bl-card / .bl-grid
+   etc. are copied 1:1 from the blog listing + case studies stylesheets
+   so the reading-mode switch and the "Related Blogs" cards look and
+   behave exactly the same as those pages. New page-specific pieces use
+   the bd- prefix (article header, hero image, TOC, sidebar).
+   ============================================================= */
+
+/* ── 1. Local tokens ──────────────────────────────────────────── */
+.bd-article-header {
+  --bd-badge-amber-bg: rgba(248, 153, 35, 0.16);
+  --bd-badge-blue-bg: #ddeeff;
+  --bd-badge-green-bg: rgba(125, 255, 118, 0.16);
+  --bd-badge-grey-bg: #e8e8e8;
+}
+
+/* ── 2. Reused: reading-mode toggle (from blog.css) ─────────────── */
+
+.bl-toggle-wrap {
+  display: flex;
+  align-items: center;
+  gap: 1.053rem;
+}
+
+.bl-toggle {
+  position: relative;
+  display: inline-block;
+  width: 3.158rem;
+  height: 1.684rem;
+}
+
+.bl-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.bl-toggle-slider {
+  position: absolute;
+  inset: 0;
+  background: #cfd4e6;
+  border-radius: 1.684rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.bl-toggle-slider::before {
+  content: "";
+  position: absolute;
+  height: 1.368rem;
+  width: 1.368rem;
+  left: 0.158rem;
+  top: 0.158rem;
+  background: var(--bg-white);
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.bl-toggle input:checked + .bl-toggle-slider {
+  background: var(--primary-blue);
+}
+
+.bl-toggle input:checked + .bl-toggle-slider::before {
+  transform: translateX(1.474rem);
+}
+
+body.bd-reading-mode .bd-content p {
+  font-size: 1.15rem;
+  line-height: 1.85;
+}
+
+/* ── 3. Reused: badge/tag colors (from blog.css) ────────────────── */
+
+.bl-tag-amber {
+  background: var(--bd-badge-amber-bg);
+}
+
+.bl-tag-blue {
+  background: var(--bd-badge-blue-bg);
+}
+
+/* ── 4. Article header ────────────────────────────────────────── */
+
+.bd-article-header {
+  padding: 9.474rem 0 2.947rem;
+  background: var(--bg-white);
+}
+
+.bd-article-header-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.bd-article-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 56.421rem; /* ~1072px / 19 */
+}
+
+.bd-article-title {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 3.158rem;  /* 60px / 19 */
+  line-height: 3.684rem; /* 70px / 19 */
+  color: var(--base-dark);
+}
+
+.bd-tag-row {
+  display: flex;
+  align-items: center;
+  gap: 0.579rem;
+  flex-wrap: wrap;
+}
+
+.bd-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.895rem; /* 36px */
+  padding: 0.211rem 0.526rem;
+  border-radius: 0.211rem;
+  font-family: var(--font-primary);
+  font-size: 0.737rem;
+  color: var(--base-dark);
+  white-space: nowrap;
+}
+
+.bd-tag-grey {
+  background: var(--bd-badge-grey-bg);
+}
+
+.bd-tag-green {
+  background: var(--bd-badge-green-bg);
+}
+
+.bd-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 1.789rem;
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  line-height: 1.363rem;
+  color: var(--text-sub);
+  flex-wrap: wrap;
+}
+
+/* Share / reading-mode toolbar */
+.bd-share-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.263rem;
+  flex-shrink: 0;
+}
+
+.bd-icon-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.842rem;
+}
+
+.bd-icon-circle {
+  width: 2.737rem; /* 52px */
+  height: 2.737rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  border: 0.065rem solid #d2d2d2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--base-dark);
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s, background 0.2s, color 0.2s;
+}
+
+.bd-icon-circle:hover {
+  box-shadow: 0 4px 12px rgba(8, 75, 129, 0.12);
+  transform: translateY(-1px);
+}
+
+.bd-icon-circle.saved {
+  background: var(--primary-blue);
+  color: var(--bg-white);
+  border-color: var(--primary-blue);
+}
+
+/* ── 5. Hero image ────────────────────────────────────────────── */
+
+.bd-hero-image {
+  width: 100%;
+  aspect-ratio: 1615 / 583;
+  border-radius: 2.895rem; /* 55px */
+  overflow: hidden;
+  margin-bottom: 3.474rem;
+}
+
+.bd-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── 6. Three-column layout (TOC / content / sidebar) ───────────── */
+
+.bd-layout {
+  display: grid;
+  grid-template-columns: 19.579rem minmax(0, 36.316rem) 15.789rem;
+  gap: 2.947rem;
+  align-items: start;
+  padding-bottom: 3.158rem;
+}
+
+/* Table of Contents */
+.bd-toc-sidebar {
+  position: sticky;
+  top: 6.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.789rem;
+}
+
+.bd-toc-heading {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 1.158rem;
+  color: #141414;
+}
+
+.bd-progress-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.789rem;
+}
+
+.bd-progress-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-primary);
+  font-size: 0.947rem;
+  color: var(--base-dark);
+}
+
+.bd-progress-label-row span:last-child {
+  color: var(--text-sub);
+}
+
+.bd-progress-track {
+  background: #e0f1ff;
+  height: 0.737rem;
+  border-radius: 0.526rem;
+  overflow: hidden;
+}
+
+.bd-progress-fill {
+  background: #008dff;
+  height: 100%;
+  width: 0%;
+  border-radius: 0.526rem;
+  transition: width 0.15s ease-out;
+}
+
+.bd-toc-search {
+  display: flex;
+  align-items: center;
+  gap: 0.526rem;
+  height: 2.526rem; /* 48px */
+  border: 0.053rem solid #dedede;
+  border-radius: 1.158rem;
+  padding: 0 0.842rem;
+  color: var(--text-sub);
+}
+
+.bd-toc-search input {
+  flex: 1;
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 0.947rem;
+  color: var(--base-dark);
+  background: transparent;
+}
+
+.bd-toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.789rem;
+  max-height: 40rem;
+  overflow-y: auto;
+}
+
+.bd-toc-link {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  line-height: 1.363rem;
+  color: #313131;
+  transition: color 0.2s, font-weight 0.2s;
+}
+
+.bd-toc-link:hover {
+  color: var(--primary-blue);
+}
+
+.bd-toc-link.active {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+/* Article body */
+.bd-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.bd-content-section {
+  padding: 1.053rem 0;
+  border-bottom: 0.053rem solid #eee;
+}
+
+.bd-content-section:last-child {
+  border-bottom: none;
+}
+
+.bd-content-section h2 {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 1.263rem; /* 24px */
+  line-height: 1.642rem;
+  color: #141414;
+  margin-bottom: 1rem;
+}
+
+.bd-content-section p {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem; /* 20px */
+  line-height: 1.579rem;
+  color: #141414;
+  margin-top: 1.579rem;
+}
+
+.bd-content-section p:first-of-type {
+  margin-top: 0;
+}
+
+.bd-inline-link {
+  color: #013ad6;
+  text-decoration: underline;
+}
+
+/* You May Also Like sidebar */
+.bd-related-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.579rem;
+  position: sticky;
+  top: 6.5rem;
+}
+
+.bd-related-heading {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 1.579rem; /* 30px */
+  line-height: 2.353rem;
+  color: var(--base-dark);
+}
+
+.bd-related-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.bd-related-item {
+  display: flex;
+  gap: 1.158rem;
+  align-items: flex-start;
+  padding: 1.158rem 0;
+  border-bottom: 0.053rem solid #013ad6;
+}
+
+.bd-related-item-last {
+  border-bottom: none;
+}
+
+.bd-related-num {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.842rem;
+  color: var(--primary-blue);
+  flex-shrink: 0;
+}
+
+.bd-related-link {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  line-height: 1.363rem;
+  color: #141414;
+  transition: color 0.2s;
+}
+
+.bd-related-link:hover {
+  color: var(--primary-blue);
+}
+
+/* ── 7. Related Blogs (reuses .bl-grid / .bl-card from the blog listing / case studies pages) ── */
+
+.bd-related-blogs {
+  padding: 1.579rem 0 4rem;
+}
+
+.bd-section-title {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 1.649rem; /* 31.32px */
+  color: var(--base-dark);
+  margin-bottom: 2.368rem;
+}
+
+.bd-related-grid {
+  padding: 0;
+}
+
+.bd-related-tags {
+  display: flex;
+  align-items: center;
+  gap: 0.526rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.316rem;
+}
+
+/* ── 8. Responsive ────────────────────────────────────────────── */
+
+@media (max-width: 1200px) {
+  .bd-layout {
+    grid-template-columns: 17rem minmax(0, 1fr);
+  }
+
+  .bd-related-sidebar {
+    grid-column: 1 / -1;
+    position: static;
+    order: 3;
+  }
+}
+
+@media (max-width: 900px) {
+  .bd-article-header-inner {
+    flex-direction: column;
+  }
+
+  .bd-share-toolbar {
+    align-items: flex-start;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .bd-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .bd-toc-sidebar {
+    position: static;
+    order: 2;
+  }
+
+  .bd-content {
+    order: 1;
+  }
+
+  .bd-related-sidebar {
+    order: 3;
+  }
+
+  .bd-related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .bd-article-header {
+    padding-top: 7.5rem;
+  }
+
+  .bd-article-title {
+    font-size: 2rem;
+    line-height: 2.4rem;
+  }
+
+  .bd-hero-image {
+    border-radius: 1rem;
+  }
+}

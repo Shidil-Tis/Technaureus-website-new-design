@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Do WooCommerce Shortcodes Work? | Technaureus Blog</title>
+  <meta name="description" content="A Multinational Wholesaler Optimizes Operations with CatchW8 — read the full case study on Technaureus.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/blog-detail.css">
+  <link rel="stylesheet" href="css/case_studies.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- Dynamic Header Navigation Mount (reused, same as other pages) -->
+  <div id="navbar-container"></div>
+
+  <main>
+
+    <!-- ============================================================
+            SECTION 1: Article Header
+    ============================================================ -->
+    <section class="bd-article-header">
+      <div class="container bd-article-header-inner">
+        <div class="bd-article-heading">
+          <h1 class="bd-article-title">A Multinational Wholesaler Optimizes Operations with CatchW8</h1>
+
+          <div class="bd-tag-row">
+            <span class="bd-tag bd-tag-grey">UAE</span>
+            <span class="bd-tag bl-tag-blue">Seafood</span>
+            <span class="bd-tag bl-tag-amber">Dairy</span>
+            <span class="bd-tag bd-tag-green">Fruits &amp; Vegetables</span>
+          </div>
+
+          <div class="bd-meta-row">
+            <span>Published in Blog on April 15, 2025</span>
+            <span>8 mins read</span>
+          </div>
+        </div>
+
+        <div class="bd-share-toolbar">
+          <label class="bl-toggle-wrap bd-reading-toggle">
+            Reading Mode
+            <span class="bl-toggle">
+              <input type="checkbox" id="reading-mode-toggle">
+              <span class="bl-toggle-slider"></span>
+            </span>
+          </label>
+
+          <div class="bd-icon-stack">
+            <button class="bd-icon-circle" id="bd-bookmark-btn" aria-label="Bookmark this article">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </button>
+            <button class="bd-icon-circle" id="bd-share-btn" aria-label="Share this article">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+            </button>
+            <button class="bd-icon-circle" id="bd-print-btn" aria-label="Print this article">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+            SECTION 2: Hero Image
+    ============================================================ -->
+    <section class="container">
+      <div class="bd-hero-image">
+        <img src="https://www.figma.com/api/mcp/asset/cd945709-d9b0-48dc-aed9-e4a9ca0285f3" alt="Warehouse operations at the multinational wholesaler">
+      </div>
+    </section>
+
+    <!-- ============================================================
+            SECTION 3: TOC + Article Body + You May Also Like
+    ============================================================ -->
+    <section class="container bd-layout">
+
+      <!-- Table of Contents -->
+      <aside class="bd-toc-sidebar">
+        <h2 class="bd-toc-heading">Table of Contents</h2>
+
+        <div class="bd-progress-block">
+          <div class="bd-progress-label-row">
+            <span>Reading progress</span>
+            <span id="bd-progress-percent">0%</span>
+          </div>
+          <div class="bd-progress-track">
+            <div class="bd-progress-fill" id="bd-progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="bd-toc-search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="bd-toc-search-input" placeholder="Search keyword">
+        </div>
+
+        <nav class="bd-toc-list" id="bd-toc-list">
+          <a href="#section-1" class="bd-toc-link" data-target="section-1">What Are Shortcodes in WooCommerce?</a>
+          <a href="#section-2" class="bd-toc-link" data-target="section-2">How Do WooCommerce Shortcodes Work?</a>
+          <a href="#section-3" class="bd-toc-link" data-target="section-3">Essential WooCommerce Shortcodes</a>
+          <a href="#section-4" class="bd-toc-link" data-target="section-4">Advanced WooCommerce Shortcodes</a>
+          <a href="#section-5" class="bd-toc-link" data-target="section-5">Shortcodes for specific use cases</a>
+          <a href="#section-6" class="bd-toc-link" data-target="section-6">Conclusion</a>
+        </nav>
+      </aside>
+
+      <!-- Article Body -->
+      <article class="bd-content" id="bd-content">
+
+        <section class="bd-content-section" id="section-1">
+          <h2>What Are Shortcodes in WooCommerce?</h2>
+          <p>WooCommerce shortcodes are compact code segments written in square brackets (e.g., [woocommerce_cart]) through which users can embed dynamic content into pages, posts, or widgets without knowing any coding. These handy shortcodes give store owners the power to highlight essential <a href="#" class="bd-inline-link">WooCommerce</a> features—like product listings, shopping carts, checkout forms, and customer account pages—anywhere on their website.</p>
+          <p>With WooCommerce shortcodes, customization becomes a breeze, letting store owners choose how they want their products and features to appear. For example, [products category="books"] displays products from a given category, and [add_to_cart id="123"] places a useful "Add to Cart" button for a given product.</p>
+          <p>Such ease of flexibility provides both coders and non-coders alike the ability to customise their eCommerce experiences easily. These shortcodes allow the simple design of special products, easy site navigation, or straightforward checkout. In other words, with WooCommerce shortcodes, the ease of adding features and usability to an online store has been simplified even further.</p>
+        </section>
+
+        <section class="bd-content-section" id="section-2">
+          <h2>How Do WooCommerce Shortcodes Work?</h2>
+          <p>WooCommerce shortcodes function as powerful tools that allow store owners to embed eCommerce features into specific sections of their websites without writing complex code. They work by pulling predefined WooCommerce functionalities and displaying them dynamically wherever they are placed—whether in posts, pages, or widgets.</p>
+          <p>When a shortcode is added to a page, WooCommerce processes it and replaces it with the relevant content or functionality. For example, [woocommerce_cart] instantly loads and shows the shopping cart page, letting customers check their orders before moving on to checkout. WooCommerce shortcodes make it easy for store owners to control how their products are displayed. With <a href="#" class="bd-inline-link">WooCommerce</a>, businesses have less dependence on developers because its shortcodes provide flexibility for eCommerce changes, an improved customer experience, and a more appealing shop layout.</p>
+        </section>
+
+        <section class="bd-content-section" id="section-3">
+          <h2>Essential WooCommerce Shortcodes</h2>
+          <p>Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat. Lorem ipsum dolor sit amet consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </section>
+
+        <section class="bd-content-section" id="section-4">
+          <h2>Advanced WooCommerce Shortcodes</h2>
+          <p>Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat. Lorem ipsum dolor sit amet consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </section>
+
+        <section class="bd-content-section" id="section-5">
+          <h2>Shortcodes for specific use cases</h2>
+          <p>Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat. Lorem ipsum dolor sit amet consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </section>
+
+        <section class="bd-content-section" id="section-6">
+          <h2>Conclusion</h2>
+          <p>Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat. Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+        </section>
+
+      </article>
+
+      <!-- You May Also Like -->
+      <aside class="bd-related-sidebar">
+        <h2 class="bd-related-heading">You May Also Like</h2>
+        <ol class="bd-related-list">
+          <li class="bd-related-item">
+            <span class="bd-related-num">1</span>
+            <a href="#" class="bd-related-link">How to Speed up Your WooCommerce Site</a>
+          </li>
+          <li class="bd-related-item">
+            <span class="bd-related-num">2</span>
+            <a href="#" class="bd-related-link">What is WooCommerce? A Guide to WordPress E-Commerce</a>
+          </li>
+          <li class="bd-related-item">
+            <span class="bd-related-num">3</span>
+            <a href="#" class="bd-related-link">Top 7 WooCommerce Alternatives for 2026</a>
+          </li>
+          <li class="bd-related-item">
+            <span class="bd-related-num">4</span>
+            <a href="#" class="bd-related-link">Magento (Adobe Commerce) vs WooCommerce: Comparison of E-commerce Platforms</a>
+          </li>
+          <li class="bd-related-item bd-related-item-last">
+            <span class="bd-related-num">5</span>
+            <a href="#" class="bd-related-link">WooCommerce Pricing: How Much Does It Cost To Run A Store?</a>
+          </li>
+        </ol>
+      </aside>
+
+    </section>
+
+    <!-- ============================================================
+            SECTION 4: Related Blogs (reuses the blog listing / case
+            studies card pattern — .bl-card / .bl-tag / .bl-grid)
+    ============================================================ -->
+    <section class="container bd-related-blogs">
+      <h2 class="bd-section-title">Related Blogs</h2>
+
+      <div class="bl-grid bd-related-grid">
+
+        <article class="bl-card" data-post-id="related-1">
+          <button class="bl-bookmark-btn" aria-label="Save post">&#128278;</button>
+          <a href="#" class="bl-card-image">
+            <img src="https://www.figma.com/api/mcp/asset/1e61bab4-ccb4-432f-a08b-22f2a6fbacae" alt="Cloud solutions related post">
+          </a>
+          <div class="bl-card-body">
+            <div class="bd-related-tags">
+              <span class="bd-tag bd-tag-grey">India</span>
+              <span class="bl-tag bl-tag-amber">Cloud Solutions</span>
+            </div>
+            <h3 class="bl-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+            <p class="bl-card-text">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat. Lorem ipsum dolor sit amet consectetur.</p>
+          </div>
+        </article>
+
+        <article class="bl-card" data-post-id="related-2">
+          <button class="bl-bookmark-btn" aria-label="Save post">&#128278;</button>
+          <a href="#" class="bl-card-image">
+            <img src="https://www.figma.com/api/mcp/asset/8fcb2c3c-6dd0-4ce7-b6f8-44e25bce881e" alt="Catchweight solutions related post">
+          </a>
+          <div class="bl-card-body">
+            <div class="bd-related-tags">
+              <span class="bd-tag bd-tag-grey">India</span>
+              <span class="bl-tag bl-tag-blue">Catchweight Solutions</span>
+            </div>
+            <h3 class="bl-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+            <p class="bl-card-text">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat. Lorem ipsum dolor sit amet consectetur.</p>
+          </div>
+        </article>
+
+        <article class="bl-card" data-post-id="related-3">
+          <button class="bl-bookmark-btn" aria-label="Save post">&#128278;</button>
+          <a href="#" class="bl-card-image">
+            <img src="https://www.figma.com/api/mcp/asset/1e57d4a1-7fb6-4086-873e-9c82cfc3804f" alt="Mobile app development related post">
+          </a>
+          <div class="bl-card-body">
+            <div class="bd-related-tags">
+              <span class="bd-tag bd-tag-grey">India</span>
+              <span class="bl-tag bl-tag-blue">Mobile App Development</span>
+            </div>
+            <h3 class="bl-card-title"><a href="#">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat.</a></h3>
+            <p class="bl-card-text">Lorem ipsum dolor sit amet consectetur. Placerat a imperdiet neque cursus tempor. Volutpat. Lorem ipsum dolor sit amet consectetur.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Dynamic Contact Form Component Mount (reused, same as other pages) -->
+    <div id="contact-container"></div>
+  </main>
+
+  <!-- Dynamic Footer Component Mount (reused, same as other pages) -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script defer src="js/blog-detail.js"></script>
+</body>
+</html>
