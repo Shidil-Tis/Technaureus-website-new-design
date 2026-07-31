@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Buddy | Employee Self-Service App for Odoo | Technaureus</title>
+  <meta name="description" content="Office Buddy is a mobile employee self-service app integrated with Odoo ERP — leave requests, GPS attendance, payslips, expenses and more, for iOS and Android.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/industries.css">
+  <link rel="stylesheet" href="css/service-detail.css">
+  <link rel="stylesheet" href="css/office-buddy.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body>
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-theme');
+  </script>
+
+  <!-- Dynamic Header Navigation Mount -->
+  <div id="navbar-container"></div>
+
+  <!-- Sticky brochure tab -->
+  <a href="img/office_buddy_brochure.pdf" class="ob-brochure-tab" download>Download Brochure</a>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1: Hero + trusted-by logo marquee
+    ============================================================ -->
+    <section class="ob-hero">
+      <video class="ob-hero-bg-video" autoplay muted loop playsinline poster="img/office_buddy_hero_poster.jpg">
+        <source src="img/officebuddy.mp4" type="video/mp4">
+      </video>
+
+
+      <div class="container ob-hero-inner">
+      <span class="ob-eyebrow-badge">Office Self Service App</span>
+        
+        <h1 class="ob-hero-title">Simplify Attendance, Leave, Tasks &amp; Employee Requests in One App</h1>
+        <p class="ob-hero-desc">Meet Office Buddy, a comprehensive employee self-service mobile application seamlessly integrated with Odoo ERP. Designed for companies with large workforces, Office Buddy makes managing employee-related tasks easier and more efficient. With support for both Odoo Community Edition and Odoo Enterprise Edition, Office Buddy is the ideal solution for organizations with hundreds or thousands of employees. It offers features such as leave requests, attendance marking, payslip access, expense tracking, and more, all from a convenient mobile app available for iOS and Android.</p>
+
+        <div class="ob-hero-btns">
+          <a href="#contact-container" class="ob-hero-btn ob-hero-btn--outline">Book a Demo</a>
+          <a href="#" class="ob-hero-btn ob-hero-btn--solid">Visit Website</a>
+        </div>
+      </div>
+
+      <div class="ob-hero-marquee-section">
+        <div class="ob-marquee-track">
+          <img src="img/logos/odoo.svg" alt="Odoo">
+          <img src="img/logos/aws.svg" alt="AWS">
+          <img src="img/logos/oracle.svg" alt="Oracle Cloud">
+          <img src="img/logos/android.svg" alt="Android">
+          <img src="img/logos/ios.svg" alt="iOS">
+          <!-- duplicated for seamless marquee loop -->
+          <img src="img/logos/odoo.svg" alt="" aria-hidden="true">
+          <img src="img/logos/aws.svg" alt="" aria-hidden="true">
+          <img src="img/logos/oracle.svg" alt="" aria-hidden="true">
+          <img src="img/logos/android.svg" alt="" aria-hidden="true">
+          <img src="img/logos/ios.svg" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: Key Features of Office Buddy
+         Reuses .sd-benefits-* / .sd-benefit-* card styles from
+         service-detail.css ("Why DevOps Matters for Your Business")
+    ============================================================ -->
+    <section class="sd-benefits-section">
+      <div class="container">
+        <div class="sd-benefits-header">
+          <h2 class="sd-benefits-title">Key Features of <span class="sd-accent">Office Buddy</span></h2>
+          <div class="sd-benefits-underline"></div>
+        </div>
+
+        <div class="sd-benefits-grid">
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/Winner.png" alt=""></div>
+            <h3 class="sd-benefit-title">Leave Requests</h3>
+            <p class="sd-benefit-desc">Employees can easily submit leave requests from their mobile devices, with real-time status updates and approval workflow integrated with Odoo.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/Winner.png" alt=""></div>
+            <h3 class="sd-benefit-title">Attendance Marking with Geolocation</h3>
+            <p class="sd-benefit-desc">Track employee attendance accurately with GPS-based location marking, ideal for remote and field teams.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/Winner.png" alt=""></div>
+            <h3 class="sd-benefit-title">Payslip Access</h3>
+            <p class="sd-benefit-desc">Employees can view and download their payslips directly through the app, ensuring quick and easy access to important payroll documents.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/Winner.png" alt=""></div>
+            <h3 class="sd-benefit-title">Expense Management &amp; Reimbursement Requests</h3>
+            <p class="sd-benefit-desc">Employees can submit expenses and request reimbursements, all managed in Odoo ERP.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/Winner.png" alt=""></div>
+            <h3 class="sd-benefit-title">Personal Notes</h3>
+            <p class="sd-benefit-desc">Employees can store personal notes and reminders within the app for easy reference.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/Winner.png" alt=""></div>
+            <h3 class="sd-benefit-title">Remaining Leave Balance</h3>
+            <p class="sd-benefit-desc">View remaining leave balance in real-time, empowering employees to plan vacations and time off.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/Winner.png" alt=""></div>
+            <h3 class="sd-benefit-title">No Additional Licenses for Employees (Enterprise Edition)</h3>
+            <p class="sd-benefit-desc">Office Buddy saves costs by removing the need for individual Odoo licenses in the Enterprise Edition.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="ob-feature-stores">
+              <img src="img/ind_icon_track.svg" alt="Get it on Google Play">
+              <img src="img/ind_icon_track.svg" alt="Download on the App Store">
+            </div>
+            <h3 class="sd-benefit-title" style="margin-top:0.5rem;">Available on iOS and Android</h3>
+            <p class="sd-benefit-desc">Office Buddy is compatible with both iOS and Android devices, making it accessible for employees across different platforms.</p>
+            
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: Your Workplace, In Your Pocket
+         Figma node 3377:12638. Image src values below point at the
+         live Figma MCP asset URLs (temporary, ~7 day expiry) so the
+         real artwork renders while you're online — swap them for
+         exported/hosted copies before shipping.
+    ============================================================ -->
+    <section class="ob-workplace-section">
+      <div class="ob-workplace-glow" aria-hidden="true"></div>
+      <div class="ob-workplace-ring" aria-hidden="true">
+        <img src="https://www.figma.com/api/mcp/asset/06f9b7b1-af9b-44e8-a87a-897cfca87fb2" alt="">
+      </div>
+
+      <div class="container ob-workplace-inner">
+        <div class="ob-workplace-header">
+          <h2 class="ob-workplace-title">Your Workplace, In Your Pocket</h2>
+          <p class="ob-workplace-desc">Everything on the desktop dashboard, reachable in two taps from the OfficeBuddy app.</p>
+        </div>
+
+        <div class="ob-workplace-image-wrap">
+          <div class="ob-workplace-reflection" aria-hidden="true"></div>
+          <img class="ob-workplace-image" src="https://www.figma.com/api/mcp/asset/1477f32f-e1c8-47c8-9ee5-412bf9bf8097" alt="OfficeBuddy dashboard shown across desktop and mobile devices">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: Why Choose Office Buddy
+         Reuses the .ind-accordion / .hover-accordion pattern from
+         service-detail.html's "Our DevOps Solutions and Services"
+    ============================================================ -->
+    <section class="ind-revolutionize-section">
+      <div class="container">
+        <div class="ind-revolutionize-header">
+          <h2 class="ind-revolutionize-title">Why Choose <span class="sd-accent">Office Buddy</span></h2>
+        </div>
+
+        <div class="accordion ind-accordion hover-accordion" id="office-buddy-why-accordion">
+
+          <!-- Item 1 (Active by default) -->
+          <div class="accordion-item active">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Seamless Integration with Odoo</h3>
+            </div>
+            <div class="accordion-content" style="max-height: 20rem;">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/ob_why_odoo_integration.png" alt="Office Buddy integration with Odoo apps">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Office Buddy works seamlessly with your existing Odoo ERP system, whether you're using Odoo Community Edition or Enterprise Edition, ensuring smooth data flow and synchronization.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Improved Employee Productivity</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/ob_why_productivity.png" alt="Office Buddy productivity">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Self-service access to leave, attendance and payslips cuts down back-and-forth with HR, freeing up time for employees and administrators alike.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Cost-Effective for Large Teams</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/ob_why_cost_effective.png" alt="Office Buddy cost effective for large teams">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>With no per-employee Odoo license required on Enterprise Edition, Office Buddy scales affordably to organizations with hundreds or thousands of employees.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Easy to Use</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/ob_why_easy_to_use.png" alt="Office Buddy easy to use interface">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>A clean, intuitive mobile interface means employees need little to no training to start using the app from day one.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Supports Remote and Field Employees</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/ob_why_remote_field.png" alt="Office Buddy remote and field support">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>GPS-based attendance marking makes Office Buddy a strong fit for distributed teams, field staff, and multi-site operations.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- ============================================================
+         SECTION 5: Product Showcase
+    ============================================================ -->
+    <!-- <section class="ob-showcase-section">
+      <div class="container">
+        <div class="ob-showcase-image">
+          <img src="img/ob_product_showcase.png" alt="Office Buddy app dashboard preview">
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ============================================================
+         SECTION 6: App Interface Carousel
+    ============================================================ -->
+    <section class="ob-appshots-section">
+      <div class="container">
+        <div class="ob-appshots-header">
+          <h2 class="ob-appshots-title">Checkout Our App Interface Look</h2>
+          <p class="ob-appshots-desc">A quick look at how employees interact with leave requests, attendance, and approvals inside Office Buddy.</p>
+        </div>
+
+        <div class="ob-appshots-row">
+          <img src="img/ob_app_screen_1.png" alt="Office Buddy app screen" class="ob-shot-side">
+          <img src="img/ob_app_screen_2.png" alt="Office Buddy app screen" class="ob-shot-center">
+          <img src="img/ob_app_screen_3.png" alt="Office Buddy app screen" class="ob-shot-side">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: Website Redirection card
+         Figma node 3433:16076 — light-blue rounded card with a
+         decorative graphic bleeding off the top-right corner.
+    ============================================================ -->
+    <section class="ob-redirect-section">
+      <div class="container">
+        <div class="ob-redirect-card">
+          <div class="ob-redirect-card-glow" aria-hidden="true">
+            <img src="https://www.figma.com/api/mcp/asset/9592dd20-2780-44a4-a286-61397fbd5f9d" alt="">
+          </div>
+          <div class="ob-redirect-card-content">
+            <h2 class="ob-redirect-title">Want To Experience Everything OfficeBuddy Can Do?</h2>
+            <p class="ob-redirect-desc">Discover how OfficeBuddy simplifies attendance, leave management, employee requests, projects, and everyday HR operations — all from one powerful platform.</p>
+            <div class="ob-redirect-btns">
+              <a href="#" class="ob-redirect-btn ob-redirect-btn--solid">Visit OfficeBuddy Website</a>
+              <a href="#contact-container" class="ob-redirect-btn ob-redirect-btn--outline">Book a Free Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8: Video / Demo card
+         Figma node 3456:13352 — white rounded card with a soft
+         shadow, wrapping the text + video thumbnail in one unit.
+    ============================================================ -->
+    <section class="ob-video-section">
+      <div class="container">
+        <div class="ob-video-card">
+          <div>
+            <h2 class="ob-video-title">See OfficeBuddy In Action</h2>
+            <p class="ob-video-desc">Watch a quick demo to explore how OfficeBuddy helps HR teams simplify attendance, manage requests, and boost employee productivity.</p>
+
+            <div class="ob-video-points">
+              <div class="ob-video-point">
+                <span class="ob-video-point-icon">
+                  <img src="https://www.figma.com/api/mcp/asset/03b1b336-6ac2-4d83-bde1-082d9f835cc6" alt="">
+                </span>
+                <span class="ob-video-point-text">Real product walkthrough</span>
+              </div>
+              <div class="ob-video-point">
+                <span class="ob-video-point-icon">
+                  <img src="https://www.figma.com/api/mcp/asset/b4dde136-402c-4aa5-bf83-456d170daa1d" alt="">
+                </span>
+                <span class="ob-video-point-text">Only 10 minutes</span>
+              </div>
+              <div class="ob-video-point">
+                <span class="ob-video-point-icon">
+                  <img src="https://www.figma.com/api/mcp/asset/aaa22bd7-6dfc-482a-ac01-028b9181f6a2" alt="">
+                </span>
+                <span class="ob-video-point-text">See key features in action</span>
+              </div>
+            </div>
+
+            <a href="#" class="ob-video-watch-btn" id="ob-watch-demo-btn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M8 5v14l11-7L8 5Z" fill="white"/></svg>
+              Watch Demo Video
+            </a>
+          </div>
+
+          <div class="ob-video-frame">
+            <img src="https://www.figma.com/api/mcp/asset/2194165a-9938-48a0-bec1-082a2625ce79" alt="Office Buddy demo video thumbnail">
+            <span class="ob-video-play-btn">
+              <img src="https://www.figma.com/api/mcp/asset/c79cea87-c448-439d-95aa-22a394bddb8a" alt="">
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9: Industries Benefiting from Office Buddy
+         Reuses .ind-serve-* styling from industries.css, same as
+         service-detail.html's "Industries We Serve with DevOps
+         Solutions" section
+    ============================================================ -->
+    <section class="ind-serve-section">
+      <div class="container">
+        <div class="ind-serve-header" style="text-align:center;">
+          <h2 class="ind-serve-title" style="text-transform:capitalize;">Industries Benefiting from <span class="sd-accent">Office Buddy</span></h2>
+          <p class="ind-serve-subtitle" style="margin:0 auto; text-align:center; max-width:48rem;">We provide tailored solutions across a wide range of industries, addressing specific challenges and enabling growth.</p>
+        </div>
+
+        <div class="ind-serve-list">
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V10l8-5 8 5v10M9 20v-6h6v6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Manufacturing</span>
+                <p class="ind-serve-item-desc">Streamline attendance and leave management for workers across multiple locations.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 9h18M3 9l1.5-5h15L21 9M3 9v9a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M8 13h8" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Retail &amp; Distribution</span>
+                <p class="ind-serve-item-desc">Manage employee requests and expenses across stores and distribution centers effortlessly.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Hospitality &amp; Services</span>
+                <p class="ind-serve-item-desc">Easily handle employee scheduling, leave management, and payroll processing.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V9l4-4 4 4v11M12 20V13l4-4 4 4v7" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Contracting &amp; Construction</span>
+                <p class="ind-serve-item-desc">Track employee attendance from construction sites with GPS-enabled features.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 2v4M16 2v4M3 10h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Large Enterprises</span>
+                <p class="ind-serve-item-desc">Office Buddy is perfect for large organizations with thousands of employees, improving HR efficiency and employee satisfaction.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 3 7l9 4 9-4-9-4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Multi-Branch Organizations</span>
+                <p class="ind-serve-item-desc">Give employees across every branch the same self-service tools, backed by a single Odoo instance.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 10: FAQ (tabs + accordion, reuses .accordion JS)
+         NOTE: Figma source only had placeholder/lorem FAQ copy —
+         the questions below are representative Office Buddy content
+         to be reviewed and swapped in.
+    ============================================================ -->
+    <section class="ob-faq-section">
+      <div class="container">
+        <div class="ob-faq-header">
+          <h2 class="ob-faq-title">Frequently Asked <span class="sd-accent">Questions</span></h2>
+          <p class="ob-faq-subtitle">Everything teams ask before rolling out Office Buddy. Still curious? Chat with us — a human replies in minutes.</p>
+        </div>
+
+        <div class="ob-faq-tabs" role="tablist">
+          <button type="button" class="ob-faq-tab active" data-tab-target="ob-faq-general">General</button>
+          <button type="button" class="ob-faq-tab" data-tab-target="ob-faq-features">Features</button>
+        </div>
+
+        <div class="ob-faq-panel active" id="ob-faq-general">
+          <div class="accordion ob-faq-accordion">
+            <div class="accordion-item active">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Does Office Buddy work with Odoo Community Edition?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content" style="max-height: 8rem;">
+                <p class="accordion-text">Yes. Office Buddy supports both Odoo Community Edition and Odoo Enterprise Edition, so you can roll it out regardless of which version you're running.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Is there a per-employee license cost?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">On Odoo Enterprise Edition, Office Buddy removes the need for individual per-employee Odoo licenses, making it a cost-effective option for large teams.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Which platforms is the app available on?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Office Buddy is available on both iOS and Android, so employees can use whichever device they already carry.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">How long does implementation take?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Most organizations are up and running within a couple of weeks, depending on how your Odoo instance and employee data are already set up.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ob-faq-panel" id="ob-faq-features">
+          <div class="accordion ob-faq-accordion">
+            <div class="accordion-item active">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Can employees mark attendance remotely?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content" style="max-height: 8rem;">
+                <p class="accordion-text">Yes. GPS-based attendance marking is built in, making Office Buddy well suited to remote and field employees.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Can employees track expenses in the app?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Employees can submit expenses and reimbursement requests directly from the app, all synced back to Odoo ERP.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Do payslips update automatically?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Payslips are pulled directly from Odoo, so employees always see the latest version as soon as it's processed.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 11: Testimonials
+         Reuses the global testimonial slider (.testimonials-header /
+         .testimonials-slider-wrapper / .testimonial-card /
+         .slider-arrow-btn) exactly as used in service-detail.html's
+         "Don't just take our words" section, bound by
+         initTestimonialSlider() in main.js
+    ============================================================ -->
+    <section class="section" style="padding:6rem 0;">
+      <div class="container">
+        <div class="testimonials-header">
+          <div class="testimonials-title-wrapper">
+            <h2 class="testimonials-title">What Teams Say About <span class="sd-accent">Office Buddy</span></h2>
+            <p class="testimonials-subtitle">See what HR teams and administrators who rolled out Office Buddy have to say about working with Technaureus.</p>
+          </div>
+          <a href="#" class="view-all-link">View All
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="testimonials-slider-wrapper">
+          <button class="slider-arrow-btn" id="prev-testimonial" aria-label="Previous testimonial">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12 6 8l4-4" stroke="#084B81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="testimonials-track" id="testimonials-track">
+
+            <div class="testimonial-card">
+              <img src="img/testimonial-4.jpg" alt="Aisha Rahman" class="testimonial-avatar">
+              <div class="testimonial-content">
+                <div class="testimonial-stars">
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                </div>
+                <div class="testimonial-text">
+                  <p>Rolling out Office Buddy meant our field crew could finally mark attendance from site instead of calling it in. HR stopped chasing paper leave forms almost overnight.</p>
+                </div>
+                <div class="testimonial-user">
+                  <span class="user-name">Aisha Rahman</span>
+                  <span class="user-company">HR Lead, BuildWorks Contracting</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <img src="img/testimonial-5.jpg" alt="Marcus Chen" class="testimonial-avatar">
+              <div class="testimonial-content">
+                <div class="testimonial-stars">
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                </div>
+                <div class="testimonial-text">
+                  <p>Because it's built on Odoo Enterprise, we didn't need extra per-seat licenses for 800+ staff. That alone paid for the rollout within the first year.</p>
+                </div>
+                <div class="testimonial-user">
+                  <span class="user-name">Marcus Chen</span>
+                  <span class="user-company">Operations Director, Northline Retail Group</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <img src="img/testimonial-6.jpg" alt="Priya Nathan" class="testimonial-avatar">
+              <div class="testimonial-content">
+                <div class="testimonial-stars">
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                </div>
+                <div class="testimonial-text">
+                  <p>Onboarding used to mean a stack of forms on day one. Now new hires just install the app — leave, payslips, and expenses are ready from their first login.</p>
+                </div>
+                <div class="testimonial-user">
+                  <span class="user-name">Priya Nathan</span>
+                  <span class="user-company">People Ops Manager, Coastline Hospitality</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <button class="slider-arrow-btn" id="next-testimonial" aria-label="Next testimonial">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4 10 8l-4 4" stroke="#084B81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 12: Download App CTA
+    ============================================================ -->
+    <section class="ob-download-section">
+      <div class="ob-download-glow" aria-hidden="true"></div>
+      <div class="container ob-download-content">
+        <h2 class="ob-download-title">Download App Now</h2>
+        <p class="ob-download-desc">Get Office Buddy on your phone and give your team self-service access to leave, attendance, payslips, and expenses — anywhere, anytime.</p>
+        <div class="ob-store-btns">
+          <a href="#"><img src="img/play_store_badge.png" alt="Get it on Google Play"></a>
+          <a href="#"><img src="img/app_store_badge.png" alt="Download on the App Store"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Contact Form Component Mount -->
+    <div id="contact-container"></div>
+  </main>
+
+  <!-- Dynamic Footer Component Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script>
+    // FAQ tab switcher (General / Features)
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabs = document.querySelectorAll('.ob-faq-tab');
+      const panels = document.querySelectorAll('.ob-faq-panel');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          panels.forEach(p => p.classList.remove('active'));
+          tab.classList.add('active');
+          document.getElementById(tab.dataset.tabTarget).classList.add('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Solutions | Technaureus - AI-Powered IT Solutions</title>
+  <meta name="description" content="Technaureus DevOps Solutions help you accelerate development, automate deployment, and scale infrastructure with CI/CD, IaC, containerization, and DevSecOps.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/industries.css">
+  <link rel="stylesheet" href="css/service-detail.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body>
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-theme');
+  </script>
+
+  <!-- Dynamic Header Navigation Mount -->
+  <div id="navbar-container"></div>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1: Hero
+    ============================================================ -->
+    <section class="sd-hero">
+      <div class="container sd-hero-inner">
+        <div class="sd-hero-text">
+          <div class="sd-hero-title-block">
+            <div class="sd-hero-title-wrap">
+              <h1 class="sd-hero-title">Accelerate Your Development with Robust <span class="sd-accent">DevOps Solutions</span></h1>
+            </div>
+            <p class="sd-hero-desc">In today&rsquo;s fast-paced digital world, businesses need to deploy software quickly, efficiently, and with minimal risk. <strong>DevOps Solutions from Technaureus</strong> enable your development and operations teams to collaborate seamlessly, automate processes, and deliver high-quality software at speed. Our <strong>DevOps solutions</strong> integrate development, testing, deployment, and operations, helping businesses innovate faster, reduce downtime, and improve scalability. Whether you are looking to optimize your infrastructure or adopt a fully automated deployment pipeline, we provide the tools and expertise to streamline your software development lifecycle.</p>
+          </div>
+          <a href="#contact-container" class="sd-hero-btn btn-secondary">Lets Talk</a>
+        </div>
+        <div class="sd-hero-image">
+          <img src="img/devops.png" alt="DevOps engineering team collaborating">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: Why DevOps Matters (benefits grid)
+    ============================================================ -->
+    <section class="sd-benefits-section">
+      <div class="container">
+        <div class="sd-benefits-header">
+          <h2 class="sd-benefits-title"><span class="sd-accent">Why DevOps</span> Matters for Your Business</h2>
+          <div class="sd-benefits-underline">
+          </div>
+        </div>
+
+        <div class="sd-benefits-grid">
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon">
+              <img src="img/Winner.png" alt="">
+            </div>
+            <h3 class="sd-benefit-title">Faster Time to Market</h3>
+            <p class="sd-benefit-desc">Streamline the development and deployment process, enabling you to deliver new features and updates faster.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon">
+              <img src="img/Problem Solving.png" alt="">
+            </div>
+            <h3 class="sd-benefit-title">Enhanced Collaboration</h3>
+            <p class="sd-benefit-desc">Foster collaboration between development, operations, and quality assurance teams for a smoother workflow and fewer bottlenecks.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon">
+              <img src="img/Quality Check.png" alt="">
+            </div>
+            <h3 class="sd-benefit-title">Improved Quality</h3>
+            <p class="sd-benefit-desc">Automated testing, continuous integration, and real-time monitoring help ensure higher-quality software with fewer defects.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon">
+              <img src="img/Winner.png" alt="">
+            </div>
+            <h3 class="sd-benefit-title">Scalability</h3>
+            <p class="sd-benefit-desc">Scalable infrastructure that grows with your business, enabling you to manage increased workloads and user demands effectively.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon">
+              <img src="img/Problem Solving.png" alt="">
+            </div>
+            <h3 class="sd-benefit-title">Cost Efficiency</h3>
+            <p class="sd-benefit-desc">Reduce operational costs through automation, better resource allocation, and more efficient infrastructure management.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon">
+              <img src="img/Winner.png" alt="">
+            </div>
+            <h3 class="sd-benefit-title">Increased Reliability</h3>
+            <p class="sd-benefit-desc">Enhance the reliability of your applications and infrastructure with continuous monitoring and quick response to issues.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon">
+              <img src="img/Winner.png" alt="">
+            </div>
+            <h3 class="sd-benefit-title">Better Security</h3>
+            <p class="sd-benefit-desc">Continuous security integration ensures that your application and infrastructure remain secure throughout the development and deployment process.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: Our DevOps Solutions and Services (accordion)
+         Reuses .ind-accordion styling + generic .accordion JS behavior
+    ============================================================ -->
+    <section class="ind-revolutionize-section">
+      <div class="container">
+        <div class="ind-revolutionize-header">
+          <h2 class="ind-revolutionize-title">Our DevOps <span class="sd-accent">Solutions and Services</span></h2>
+          
+        </div>
+
+        <div class="accordion ind-accordion hover-accordion">
+          <!-- Item 1 (Active by default) -->
+          <div class="accordion-item active">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Efficient Inventory Management</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content" style="max-height: 20rem;">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_inventory.png" alt="Efficient Inventory Management in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Track inventory across multiple locations with Odoo’s Inventory Module. Manage stock levels for various apparel sizes, colors, and styles, ensuring the right products are always available.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Production Planning &amp; Management</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_production.png" alt="Production Planning & Management in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Optimize your apparel manufacturing process with Odoo's Bill of Materials (BOM) and routing features. Plan production schedules, manage work centers, track material consumption, and ensure timely delivery of seasonal collections.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Order &amp; Sales Management</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_retail.png" alt="Order & Sales Management in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Streamline your sales channels, whether wholesale or retail. Automate order processing, manage customer relationships (CRM), generate quotes, and track orders from placement to final dispatch in real-time.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Point-of-Sale (POS) Integration</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_retail.png" alt="Point-of-Sale (POS) Integration in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Unify your online and physical retail channels with Odoo's POS. Manage sales, track customer purchase histories, process payments, and sync stock levels instantly across all brick-and-mortar stores.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Supplier &amp; Procurement Management</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_production.png" alt="Supplier & Procurement Management in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Automate purchase orders and manage supplier relationships efficiently. Track lead times, monitor raw material costs (fabrics, buttons, zippers), and set reordering rules to prevent production delays.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">E-commerce Solutions</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_inventory.png" alt="E-commerce Solutions in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Build a stunning web store integrated directly with your inventory and accounting. Odoo's e-commerce module supports seamless online ordering, multi-currency pricing, and real-time inventory updates for customers.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 7 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Dynamic Pricing &amp; Promotions</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_retail.png" alt="Dynamic Pricing & Promotions in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Implement flexible pricing strategies and promotional campaigns. Set up volume discounts, seasonal sales, coupon codes, and loyalty programs to attract and retain fashion-conscious consumers.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 8 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Customization &amp; Made-to-Order Features</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_production.png" alt="Customization & Made-to-Order Features in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Support specialized apparel business models, including custom tailoring and made-to-order (MTO) requests. Automatically generate manufacturing orders when MTO sales are confirmed.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 9 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Advanced Reporting &amp; Analytics</h3>
+              <!-- <div class="ind-accordion-toggle-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="16" class="vertical-line"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div> -->
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/industries_inventory.png" alt="Advanced Reporting & Analytics in Odoo">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Gain deep insights into sales performance, inventory turnover, and production costs. Use Odoo's advanced reporting dashboards to make data-driven decisions for your next fashion season.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: Industries We Serve with DevOps Solutions
+         Reuses .ind-serve-* styling from industries.css as-is
+    ============================================================ -->
+    <section class="ind-serve-section">
+      <div class="container">
+        <div class="ind-serve-header" style="text-align:center;">
+          <h2 class="ind-serve-title" style="text-transform:capitalize;">Industries We Serve with <span class="sd-accent">DevOps Solutions</span></h2>
+          <p class="ind-serve-subtitle" style="margin:0 auto; text-align:center; max-width:48rem;">We provide tailored solutions across a wide range of industries, addressing specific challenges and enabling growth.</p>
+        </div>
+
+        <div class="ind-serve-list">
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M9.5 3 4 8v8a1 1 0 0 0 1 1h4v-5h6v5h4a1 1 0 0 0 1-1V8l-5.5-5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Technology &amp; Software Development</span>
+                <p class="ind-serve-item-desc">Optimize your software development lifecycle and accelerate application delivery through DevOps practices.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 9h18M3 9l1.5-5h15L21 9M3 9v9a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M8 13h8" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Retail</span>
+                <p class="ind-serve-item-desc">Improve inventory management systems, customer-facing applications, and e-commerce platforms with faster release cycles and better scalability.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-9.5-8.5C.9 8.9 2.7 5.5 6 5.5c2 0 3.3 1.1 4 2.2 0.7-1.1 2-2.2 4-2.2 3.3 0 5.1 3.4 3.5 7C19 16.65 12 21 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Healthcare</span>
+                <p class="ind-serve-item-desc">Ensure rapid deployment of healthcare applications while maintaining regulatory compliance and data security.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 10h18M8 14h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Financial Services</span>
+                <p class="ind-serve-item-desc">Enable continuous delivery of financial software while adhering to industry standards for security and compliance.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V10l4-3 4 3v10M12 20v-6l4-3 4 3v6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Manufacturing</span>
+                <p class="ind-serve-item-desc">Integrate IoT systems, improve factory automation, and streamline production management through DevOps automation.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 18V9l8-5 8 5v9M9 18v-6h6v6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Telecommunications</span>
+                <p class="ind-serve-item-desc">Enhance service delivery, optimize network management, and reduce downtime with efficient DevOps practices.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 2v4M16 2v4M3 10h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Public Sector</span>
+                <p class="ind-serve-item-desc">Improve public service systems and streamline government applications for better accessibility and responsiveness.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 3 7l9 4 9-4-9-4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Education</span>
+                <p class="ind-serve-item-desc">Facilitate the development of educational platforms, e-learning solutions, and student management systems through automated DevOps pipelines.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: Why Choose Technaureus (static feature list + image)
+         Reuses .why-choose-right / .shadow-backdrop / .purple-container
+    ============================================================ -->
+    <section class="sd-why-section">
+      <div class="container">
+        <div class="why-choose-container">
+          <div class="why-choose-left">
+            <div class="sd-benefits-header" style="margin-bottom:0;">
+              <h2 class="sd-benefits-title">Why Choose <span class="sd-accent">Technaureus</span><br>for DevOps Solutions?</h2>
+              <div class="why-title-underline">
+                <img src="img/underline_decoration.png" alt="underline vector decoration">
+              </div>
+            </div>
+
+            <div class="accordion">
+            <!-- Item 1 (Active by default) -->
+            <div class="accordion-item active">
+              <div class="accordion-header">
+                <div class="accordion-title-block">
+                  <div class="accordion-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <path d="M9.59677 15.6253C9.50005 15.2504 9.30463 14.9082 9.03085 14.6344C8.75707 14.3607 8.41493 14.1652 8.04001 14.0685L1.39376 12.3547C1.28037 12.3225 1.18057 12.2542 1.10951 12.1602C1.03845 12.0661 1 11.9515 1 11.8336C1 11.7157 1.03845 11.6011 1.10951 11.507C1.18057 11.413 1.28037 11.3447 1.39376 11.3125L8.04001 9.5976C8.41479 9.50098 8.75685 9.30572 9.03062 9.03215C9.30439 8.75857 9.49988 8.41665 9.59677 8.04194L11.3106 1.39569C11.3425 1.28185 11.4107 1.18156 11.5049 1.11011C11.599 1.03867 11.714 1 11.8322 1C11.9504 1 12.0654 1.03867 12.1596 1.11011C12.2538 1.18156 12.322 1.28185 12.3538 1.39569L14.0666 8.04194C14.1633 8.41685 14.3587 8.75899 14.6325 9.03277C14.9063 9.30655 15.2484 9.50197 15.6233 9.59869L22.2696 11.3114C22.3839 11.343 22.4847 11.4111 22.5565 11.5054C22.6283 11.5998 22.6672 11.715 22.6672 11.8336C22.6672 11.9522 22.6283 12.0674 22.5565 12.1618C22.4847 12.2561 22.3839 12.3242 22.2696 12.3558L15.6233 14.0685C15.2484 14.1652 14.9063 14.3607 14.6325 14.6344C14.3587 14.9082 14.1633 15.2504 14.0666 15.6253L12.3528 22.2715C12.3209 22.3854 12.2527 22.4857 12.1585 22.5571C12.0643 22.6285 11.9494 22.6672 11.8311 22.6672C11.7129 22.6672 11.598 22.6285 11.5038 22.5571C11.4096 22.4857 11.3414 22.3854 11.3095 22.2715L9.59677 15.6253Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 class="accordion-title">Expertise in Odoo ERP Solutions</h3>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow">
+                  <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="accordion-content" style="max-height: 10.526rem;">
+                <p class="accordion-text">
+                  As an official Odoo Partner with a successful track record, we specialize in delivering customized Odoo ERP solutions that help businesses streamline their processes, from finance and inventory to HR and sales.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <div class="accordion-title-block">
+                  <div class="accordion-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <path d="M9.59677 15.6253C9.50005 15.2504 9.30463 14.9082 9.03085 14.6344C8.75707 14.3607 8.41493 14.1652 8.04001 14.0685L1.39376 12.3547C1.28037 12.3225 1.18057 12.2542 1.10951 12.1602C1.03845 12.0661 1 11.9515 1 11.8336C1 11.7157 1.03845 11.6011 1.10951 11.507C1.18057 11.413 1.28037 11.3447 1.39376 11.3125L8.04001 9.5976C8.41479 9.50098 8.75685 9.30572 9.03062 9.03215C9.30439 8.75857 9.49988 8.41665 9.59677 8.04194L11.3106 1.39569C11.3425 1.28185 11.4107 1.18156 11.5049 1.11011C11.599 1.03867 11.714 1 11.8322 1C11.9504 1 12.0654 1.03867 12.1596 1.11011C12.2538 1.18156 12.322 1.28185 12.3538 1.39569L14.0666 8.04194C14.1633 8.41685 14.3587 8.75899 14.6325 9.03277C14.9063 9.30655 15.2484 9.50197 15.6233 9.59869L22.2696 11.3114C22.3839 11.343 22.4847 11.4111 22.5565 11.5054C22.6283 11.5998 22.6672 11.715 22.6672 11.8336C22.6672 11.9522 22.6283 12.0674 22.5565 12.1618C22.4847 12.2561 22.3839 12.3242 22.2696 12.3558L15.6233 14.0685C15.2484 14.1652 14.9063 14.3607 14.6325 14.6344C14.3587 14.9082 14.1633 15.2504 14.0666 15.6253L12.3528 22.2715C12.3209 22.3854 12.2527 22.4857 12.1585 22.5571C12.0643 22.6285 11.9494 22.6672 11.8311 22.6672C11.7129 22.6672 11.598 22.6285 11.5038 22.5571C11.4096 22.4857 11.3414 22.3854 11.3095 22.2715L9.59677 15.6253Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 class="accordion-title">AWS and Oracle Cloud Expertise</h3>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow">
+                  <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">
+                  As partners with AWS and Oracle Cloud, we help businesses migrate, deploy, and manage their cloud infrastructure with maximum security, reliability, and scaling capacity. We implement high-availability setups optimized for cost and performance.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <div class="accordion-title-block">
+                  <div class="accordion-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <path d="M9.59677 15.6253C9.50005 15.2504 9.30463 14.9082 9.03085 14.6344C8.75707 14.3607 8.41493 14.1652 8.04001 14.0685L1.39376 12.3547C1.28037 12.3225 1.18057 12.2542 1.10951 12.1602C1.03845 12.0661 1 11.9515 1 11.8336C1 11.7157 1.03845 11.6011 1.10951 11.507C1.18057 11.413 1.28037 11.3447 1.39376 11.3125L8.04001 9.5976C8.41479 9.50098 8.75685 9.30572 9.03062 9.03215C9.30439 8.75857 9.49988 8.41665 9.59677 8.04194L11.3106 1.39569C11.3425 1.28185 11.4107 1.18156 11.5049 1.11011C11.599 1.03867 11.714 1 11.8322 1C11.9504 1 12.0654 1.03867 12.1596 1.11011C12.2538 1.18156 12.322 1.28185 12.3538 1.39569L14.0666 8.04194C14.1633 8.41685 14.3587 8.75899 14.6325 9.03277C14.9063 9.30655 15.2484 9.50197 15.6233 9.59869L22.2696 11.3114C22.3839 11.343 22.4847 11.4111 22.5565 11.5054C22.6283 11.5998 22.6672 11.715 22.6672 11.8336C22.6672 11.9522 22.6283 12.0674 22.5565 12.1618C22.4847 12.2561 22.3839 12.3242 22.2696 12.3558L15.6233 14.0685C15.2484 14.1652 14.9063 14.3607 14.6325 14.6344C14.3587 14.9082 14.1633 15.2504 14.0666 15.6253L12.3528 22.2715C12.3209 22.3854 12.2527 22.4857 12.1585 22.5571C12.0643 22.6285 11.9494 22.6672 11.8311 22.6672C11.7129 22.6672 11.598 22.6285 11.5038 22.5571C11.4096 22.4857 11.3414 22.3854 11.3095 22.2715L9.59677 15.6253Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 class="accordion-title">Award-Winning Team</h3>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow">
+                  <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">
+                  Our team of consultants, developers, and designers has been recognized for its delivery of exceptional solutions, winning accolades for customer satisfaction and service excellence. We are driven by a passion for technical perfection.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <div class="accordion-title-block">
+                  <div class="accordion-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <path d="M9.59677 15.6253C9.50005 15.2504 9.30463 14.9082 9.03085 14.6344C8.75707 14.3607 8.41493 14.1652 8.04001 14.0685L1.39376 12.3547C1.28037 12.3225 1.18057 12.2542 1.10951 12.1602C1.03845 12.0661 1 11.9515 1 11.8336C1 11.7157 1.03845 11.6011 1.10951 11.507C1.18057 11.413 1.28037 11.3447 1.39376 11.3125L8.04001 9.5976C8.41479 9.50098 8.75685 9.30572 9.03062 9.03215C9.30439 8.75857 9.49988 8.41665 9.59677 8.04194L11.3106 1.39569C11.3425 1.28185 11.4107 1.18156 11.5049 1.11011C11.599 1.03867 11.714 1 11.8322 1C11.9504 1 12.0654 1.03867 12.1596 1.11011C12.2538 1.18156 12.322 1.28185 12.3538 1.39569L14.0666 8.04194C14.1633 8.41685 14.3587 8.75899 14.6325 9.03277C14.9063 9.30655 15.2484 9.50197 15.6233 9.59869L22.2696 11.3114C22.3839 11.343 22.4847 11.4111 22.5565 11.5054C22.6283 11.5998 22.6672 11.715 22.6672 11.8336C22.6672 11.9522 22.6283 12.0674 22.5565 12.1618C22.4847 12.2561 22.3839 12.3242 22.2696 12.3558L15.6233 14.0685C15.2484 14.1652 14.9063 14.3607 14.6325 14.6344C14.3587 14.9082 14.1633 15.2504 14.0666 15.6253L12.3528 22.2715C12.3209 22.3854 12.2527 22.4857 12.1585 22.5571C12.0643 22.6285 11.9494 22.6672 11.8311 22.6672C11.7129 22.6672 11.598 22.6285 11.5038 22.5571C11.4096 22.4857 11.3414 22.3854 11.3095 22.2715L9.59677 15.6253Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 class="accordion-title">Global Reach, Local Expertise</h3>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow">
+                  <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">
+                  We combine our deep local knowledge with global standards and deployment capabilities to support organizations worldwide in their growth plans. No matter where you operate, we ensure compliance and structural alignment.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <div class="accordion-title-block">
+                  <div class="accordion-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <path d="M9.59677 15.6253C9.50005 15.2504 9.30463 14.9082 9.03085 14.6344C8.75707 14.3607 8.41493 14.1652 8.04001 14.0685L1.39376 12.3547C1.28037 12.3225 1.18057 12.2542 1.10951 12.1602C1.03845 12.0661 1 11.9515 1 11.8336C1 11.7157 1.03845 11.6011 1.10951 11.507C1.18057 11.413 1.28037 11.3447 1.39376 11.3125L8.04001 9.5976C8.41479 9.50098 8.75685 9.30572 9.03062 9.03215C9.30439 8.75857 9.49988 8.41665 9.59677 8.04194L11.3106 1.39569C11.3425 1.28185 11.4107 1.18156 11.5049 1.11011C11.599 1.03867 11.714 1 11.8322 1C11.9504 1 12.0654 1.03867 12.1596 1.11011C12.2538 1.18156 12.322 1.28185 12.3538 1.39569L14.0666 8.04194C14.1633 8.41685 14.3587 8.75899 14.6325 9.03277C14.9063 9.30655 15.2484 9.50197 15.6233 9.59869L22.2696 11.3114C22.3839 11.343 22.4847 11.4111 22.5565 11.5054C22.6283 11.5998 22.6672 11.715 22.6672 11.8336C22.6672 11.9522 22.6283 12.0674 22.5565 12.1618C22.4847 12.2561 22.3839 12.3242 22.2696 12.3558L15.6233 14.0685C15.2484 14.1652 14.9063 14.3607 14.6325 14.6344C14.3587 14.9082 14.1633 15.2504 14.0666 15.6253L12.3528 22.2715C12.3209 22.3854 12.2527 22.4857 12.1585 22.5571C12.0643 22.6285 11.9494 22.6672 11.8311 22.6672C11.7129 22.6672 11.598 22.6285 11.5038 22.5571C11.4096 22.4857 11.3414 22.3854 11.3095 22.2715L9.59677 15.6253Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 class="accordion-title">Comprehensive Solutions</h3>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow">
+                  <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">
+                  From initial IT consulting and planning to ERP implementation, custom software development, DevOps, and managed IT services, we cover your complete digital lifecycle. We serve as a single point of responsibility.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <div class="accordion-title-block">
+                  <div class="accordion-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <path d="M9.59677 15.6253C9.50005 15.2504 9.30463 14.9082 9.03085 14.6344C8.75707 14.3607 8.41493 14.1652 8.04001 14.0685L1.39376 12.3547C1.28037 12.3225 1.18057 12.2542 1.10951 12.1602C1.03845 12.0661 1 11.9515 1 11.8336C1 11.7157 1.03845 11.6011 1.10951 11.507C1.18057 11.413 1.28037 11.3447 1.39376 11.3125L8.04001 9.5976C8.41479 9.50098 8.75685 9.30572 9.03062 9.03215C9.30439 8.75857 9.49988 8.41665 9.59677 8.04194L11.3106 1.39569C11.3425 1.28185 11.4107 1.18156 11.5049 1.11011C11.599 1.03867 11.714 1 11.8322 1C11.9504 1 12.0654 1.03867 12.1596 1.11011C12.2538 1.18156 12.322 1.28185 12.3538 1.39569L14.0666 8.04194C14.1633 8.41685 14.3587 8.75899 14.6325 9.03277C14.9063 9.30655 15.2484 9.50197 15.6233 9.59869L22.2696 11.3114C22.3839 11.343 22.4847 11.4111 22.5565 11.5054C22.6283 11.5998 22.6672 11.715 22.6672 11.8336C22.6672 11.9522 22.6283 12.0674 22.5565 12.1618C22.4847 12.2561 22.3839 12.3242 22.2696 12.3558L15.6233 14.0685C15.2484 14.1652 14.9063 14.3607 14.6325 14.6344C14.3587 14.9082 14.1633 15.2504 14.0666 15.6253L12.3528 22.2715C12.3209 22.3854 12.2527 22.4857 12.1585 22.5571C12.0643 22.6285 11.9494 22.6672 11.8311 22.6672C11.7129 22.6672 11.598 22.6285 11.5038 22.5571C11.4096 22.4857 11.3414 22.3854 11.3095 22.2715L9.59677 15.6253Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 class="accordion-title">Customer-Centric Approach</h3>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow">
+                  <path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">
+                  We place our clients at the center of our work, working collaboratively to build long-term relationships, understand specific needs, and deliver high-impact results. Your success is the primary measure of our performance.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Logo Banner (Offset graphic cards) -->
+        <div class="why-choose-right">
+          <div class="shadow-backdrop"></div>
+          <div class="purple-container">
+            <img src="img/odoo_logo_inverted.png" alt="Odoo Logo Inverted">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION 6: Testimonials (reuses global testimonial styles/JS)
+    ============================================================ -->
+    <section class="section" style="padding:6rem 0;">
+      <div class="container">
+        <div class="testimonials-header">
+          <div class="testimonials-title-wrapper">
+            <h2 class="testimonials-title">Don&rsquo;t just take our words</h2>
+            <p class="testimonials-subtitle">See what businesses that partnered with us for DevOps transformation have to say about working with Technaureus.</p>
+          </div>
+          <a href="#" class="view-all-link">View All
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="testimonials-slider-wrapper">
+          <button class="slider-arrow-btn" id="prev-testimonial" aria-label="Previous testimonial">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12 6 8l4-4" stroke="#084B81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="testimonials-track" id="testimonials-track">
+
+            <div class="testimonial-card">
+              <img src="img/testimonial-1.jpg" alt="Jenny Wilson" class="testimonial-avatar">
+              <div class="testimonial-content">
+                <div class="testimonial-stars">
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                </div>
+                <div class="testimonial-text">
+                  <p>Working with Technaureus on our CI/CD pipeline cut our release cycle from weeks to days. Their team understood our infrastructure quickly and automated the parts that used to slow us down the most.</p>
+                </div>
+                <div class="testimonial-user">
+                  <span class="user-name">Jenny Wilson</span>
+                  <span class="user-company">Grower.io</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <img src="img/testimonial-2.jpg" alt="Devon Lane" class="testimonial-avatar">
+              <div class="testimonial-content">
+                <div class="testimonial-stars">
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                </div>
+                <div class="testimonial-text">
+                  <p>The infrastructure-as-code setup they built for us made our environments predictable for the first time. Onboarding new engineers used to take days, now it takes an afternoon.</p>
+                </div>
+                <div class="testimonial-user">
+                  <span class="user-name">Devon Lane</span>
+                  <span class="user-company">DLDesign.co</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <img src="img/testimonial-3.jpg" alt="Courtney Henry" class="testimonial-avatar">
+              <div class="testimonial-content">
+                <div class="testimonial-stars">
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                  <svg viewBox="0 0 17 17" fill="#FFC107"><polygon points="8.5,0 10.6,5.5 16.5,5.8 11.8,9.5 13.4,15.2 8.5,11.8 3.6,15.2 5.2,9.5 0.5,5.8 6.4,5.5"/></svg>
+                </div>
+                <div class="testimonial-text">
+                  <p>DevSecOps was the missing piece for us. Vulnerabilities are caught in the pipeline now instead of after launch, and our audits went from painful to routine.</p>
+                </div>
+                <div class="testimonial-user">
+                  <span class="user-name">Courtney Henry</span>
+                  <span class="user-company">Norvex Labs</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <button class="slider-arrow-btn" id="next-testimonial" aria-label="Next testimonial">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4 10 8l-4 4" stroke="#084B81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: CTA Banner (reused global .cta-section styles)
+    ============================================================ -->
+    <section class="cta-section">
+      <div class="cta-inner">
+        <div class="bg-cta-glow" aria-hidden="true"></div>
+        <img src="img/cta_glow.svg" alt="" class="cta-glow">
+        <img src="img/cta_stars_left.svg" alt="" class="cta-stars-left">
+        <div class="cta-content">
+          <p class="cta-heading">Transform Your Development Process with DevOps</p>
+          <a href="#contact-container" class="cta-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3 11H6C6.53043 11 7.03914 11.2107 7.41421 11.5858C7.78929 11.9609 8 12.4696 8 13V16C8 16.5304 7.78929 17.0391 7.41421 17.4142C7.03914 17.7893 6.53043 18 6 18H5C4.46957 18 3.96086 17.7893 3.58579 17.4142C3.21071 17.0391 3 16.5304 3 16V11ZM3 11C3 9.8181 3.23279 8.64778 3.68508 7.55585C4.13738 6.46392 4.80031 5.47177 5.63604 4.63604C6.47177 3.80031 7.46392 3.13738 8.55585 2.68508C9.64778 2.23279 10.8181 2 12 2C13.1819 2 14.3522 2.23279 15.4442 2.68508C16.5361 3.13738 17.5282 3.80031 18.364 4.63604C19.1997 5.47177 19.8626 6.46392 20.3149 7.55585C20.7672 8.64778 21 9.8181 21 11M21 11V16C21 16.5304 20.7893 17.0391 20.4142 17.4142C20.0391 17.7893 19.5304 18 19 18H18C17.4696 18 16.9609 17.7893 16.5858 17.4142C16.2107 17.0391 16 16.5304 16 16V13C16 12.4696 16.2107 11.9609 16.5858 11.5858C16.9609 11.2107 17.4696 11 18 11H21Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 16V18C21 19.0609 20.5786 20.0783 19.8284 20.8284C19.0783 21.5786 18.0609 22 17 22H12" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Talk to Our Development Team
+          </a>
+        </div>
+        <img src="img/cta_stars_right.svg" alt="" class="cta-stars-right">
+      </div>
+    </section>
+
+    <!-- Dynamic Contact Form Component Mount -->
+    <div id="contact-container"></div>
+  </main>
+
+  <!-- Dynamic Footer Component Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

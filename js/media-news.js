@@ -5,7 +5,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initBookmarks();
   initSidebarScroll();
-  initCarousel();
+  initVideoPlayer();
 });
 
 /**
@@ -14,7 +14,8 @@ document.addEventListener('DOMContentLoaded', () => {
 function initBookmarks() {
   const bookmarkBtns = document.querySelectorAll('.mn-press-card-bookmark');
   bookmarkBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
       btn.classList.toggle('bookmarked');
       const isBookmarked = btn.classList.contains('bookmarked');
       btn.setAttribute('aria-label', isBookmarked ? 'Remove bookmark' : 'Bookmark');
@@ -36,7 +37,9 @@ function initSidebarScroll() {
     const trackHeight = track.clientHeight;
     const thumbHeight = thumb.clientHeight;
     const maxThumbTop = trackHeight - thumbHeight - 29; // 10px padding bottom
-    const scrollRatio = list.scrollTop / (list.scrollHeight - list.clientHeight);
+    const maxScroll = list.scrollHeight - list.clientHeight;
+    if (maxScroll <= 0) return;
+    const scrollRatio = list.scrollTop / maxScroll;
     const thumbTop = 15 + scrollRatio * maxThumbTop; // 10px padding top
     thumb.style.top = thumbTop + 'px';
   }
@@ -83,60 +86,33 @@ function initSidebarScroll() {
 }
 
 /**
- * 3. Featured Article Carousel (prev/next on sidebar posts)
+ * 3. Featured Video Player (selecting video from right scrollable sidebar list)
  */
-function initCarousel() {
-  const prevBtn = document.getElementById('mn-prev-btn');
-  const nextBtn = document.getElementById('mn-next-btn');
-  const sidebarPosts = document.querySelectorAll('.mn-sidebar-post');
-  const featuredImg = document.getElementById('mn-featured-img');
+function initVideoPlayer() {
+  const mainPlayer = document.getElementById('mn-main-video-player');
+  const sidebarVideos = document.querySelectorAll('.mn-sidebar-post');
 
-  if (!prevBtn || !nextBtn || !sidebarPosts.length) return;
+  if (!mainPlayer || !sidebarVideos.length) return;
 
-  // Collect sidebar images as carousel source
-  const images = Array.from(sidebarPosts).map(post => {
-    const img = post.querySelector('.mn-sidebar-post-img');
-    return img ? img.src : null;
-  }).filter(Boolean);
+  function setVideo(index) {
+    sidebarVideos.forEach((post, i) => {
+      post.classList.toggle('active', i === index);
+    });
 
-  let currentIndex = 0;
+    const targetVideo = sidebarVideos[index];
+    const videoUrl = targetVideo.getAttribute('data-video-url');
 
-  function setActive(index) {
-    sidebarPosts.forEach((p, i) => p.classList.toggle('active', i === index));
-    // Fade featured image to new src
-    if (featuredImg && images[index]) {
-      featuredImg.style.opacity = '0';
-      setTimeout(() => {
-        featuredImg.src = images[index];
-        featuredImg.style.opacity = '1';
-      }, 250);
-    }
-
-    // Scroll sidebar so the active post is visible
-    const activePost = sidebarPosts[index];
-    if (activePost) {
-      activePost.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    if (videoUrl) {
+      // Append autoplay when selected by user click
+      const hasParam = videoUrl.includes('?');
+      const autoplayUrl = videoUrl.includes('autoplay=1') ? videoUrl : `${videoUrl}${hasParam ? '&' : '?'}autoplay=1`;
+      mainPlayer.src = autoplayUrl;
     }
   }
 
-  prevBtn.addEventListener('click', () => {
-    currentIndex = (currentIndex - 1 + sidebarPosts.length) % sidebarPosts.length;
-    setActive(currentIndex);
-  });
-
-  nextBtn.addEventListener('click', () => {
-    currentIndex = (currentIndex + 1) % sidebarPosts.length;
-    setActive(currentIndex);
-  });
-
-  // Clicking a sidebar post updates the featured image
-  sidebarPosts.forEach((post, i) => {
-    post.addEventListener('click', () => {
-      currentIndex = i;
-      setActive(currentIndex);
+  sidebarVideos.forEach((videoItem, index) => {
+    videoItem.addEventListener('click', () => {
+      setVideo(index);
     });
   });
-
-  // Set initial active
-  setActive(0);
 }

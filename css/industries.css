@@ -494,3 +494,62 @@
     padding: 4rem 0;
   }
 }
+
+
+
+
+
+
+
+/* =============================================================
+   industries.css — All Industries listing page styles
+   All rem values based on global.css base (19px)
+
+   This page is visually near-identical to the Services page hero +
+   grid, so it REUSES those classes directly (link services.css on
+   this page too — same pattern career.css uses to reuse ct-step-card
+   / ju-benefits-grid from other stylesheets):
+
+   Reused from services.css:
+     .sv-hero, .sv-hero-bg-svg, .sv-hero-dot, .sv-hero-inner,
+     .sv-hero-title, .sv-hero-desc, .sv-hero-btn
+     .sv-services-section, .sv-section-title, .sv-services-grid,
+     .sv-service-card, .sv-service-thumb, .sv-service-title,
+     .sv-service-desc, .sv-service-link
+
+   Reused from global.css:
+     .container, .section, .cta-section / .cta-inner / .cta-content /
+     .cta-heading / .cta-btn
+
+   Everything below is unique to the Industries listing page.
+   ============================================================= */
+
+/* ---------------------------------------------------------------
+   Hero title needs a touch more room — "Transforming Industries
+   with Intelligent Technology" runs longer than the Services
+   headline, so loosen the max-width sv-hero-title sets.
+--------------------------------------------------------------- */
+.in-hero-title {
+  max-width: 58rem;
+}
+
+/* ---------------------------------------------------------------
+   Optional: small badge/eyebrow above the grid section title,
+   not present on the Services page.
+--------------------------------------------------------------- */
+.in-section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.421rem;
+  padding: 0.263rem 0.842rem;
+  border-radius: 100rem;
+  background: #eef6ff;
+  border: 1px solid #d8edff;
+  color: #008dff;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.737rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}

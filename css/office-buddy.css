@@ -1,0 +1,822 @@
+/* =============================================================
+   office-buddy.css — Office Buddy product landing page
+   All rem values based on global.css base (19px)
+
+   REUSE MAP — intentionally NOT redefined here, reused as-is:
+     .container                                          -> global.css
+     .cta-section / .cta-inner / .cta-content /
+       .cta-heading / .cta-btn                            -> global.css
+     .accordion / .accordion-item / .accordion-header /
+       .accordion-title / .accordion-content /
+       .accordion-icon / .accordion-arrow / .accordion-text -> global.css
+       (bound automatically by initAccordion() / initHoverAccordion() in main.js)
+     .sd-benefits-section / -header / -title / -underline /
+       .sd-benefit-card / -icon / -title / -desc           -> service-detail.css
+       ("Key Features of Office Buddy" reuses the DevOps page's
+       "Why DevOps Matters for Your Business" card styles)
+     .ind-revolutionize-section / -header / -title /
+       .ind-accordion / .ind-accordion-body /
+       .ind-accordion-img-wrap / .ind-accordion-desc        -> industries.css
+       (bound by initHoverAccordion(); "Why Choose Office Buddy"
+       reuses the DevOps page's "Our DevOps Solutions and
+       Services" accordion styles)
+     .ind-serve-section / -header / -title / -underline /
+       -subtitle / -list / -divider / -row / -item /
+       -icon / -text / -item-title / -item-desc            -> industries.css
+     .testimonials-header / .testimonials-title /
+       .testimonials-slider-wrapper / .testimonial-card /
+       .testimonials-track / .slider-arrow-btn / .view-all-link
+                                                             -> global.css
+       (bound by initTestimonialSlider(); testimonials reuse the
+       DevOps page's "Don't just take our words" slider styles)
+     .sd-accent                                            -> service-detail.css
+     .btn-secondary                                        -> global.css
+
+   Everything below is unique to the Office Buddy page:
+     1. Hero (+ trusted-by logo marquee)
+     2. Your Workplace, In Your Pocket
+     3. Product Showcase
+     4. App Interface Carousel
+     5. Website Redirection card
+     6. Video / Demo card
+     7. FAQ (tabs + accordion) — reuses .accordion
+     8. Download App CTA
+     9. Sticky "Download Brochure" tab + eyebrow badge
+   ============================================================= */
+
+.sd-accent { color: #006cc2; }
+
+/* ---------------------------------------------------------------
+   Fix: give the "Why Choose Office Buddy" accordion room to show
+   its taller image+list content when a panel is open. global.css
+   caps .accordion-item.active .accordion-content at a fixed
+   height sized for a shorter accordion, so override it here the
+   same way service-detail.css does for the DevOps accordion.
+--------------------------------------------------------------- */
+#office-buddy-why-accordion .accordion-item.active .accordion-content {
+  max-height: none;
+}
+
+/* ---------------------------------------------------------------
+   1. HERO
+--------------------------------------------------------------- */
+.ob-hero {
+  position: relative;
+  width: 100%;
+  min-height: 46.105rem; /* 876px / 19 */
+  overflow: hidden;
+  background-image: linear-gradient(155deg, #0a4e96 0%, #1e6fd9 100%);
+  display: flex;
+  align-items: center;
+  padding: 12.1rem 0 6.4rem;
+  color: #ffffff;
+  padding-bottom: 12rem;
+}
+
+.ob-hero-bg-video {
+  position: absolute;
+  inset: -3.2rem 0 0 0;
+  width: 100%;
+  height: calc(100% + 3.2rem);
+  object-fit: cover;
+  opacity: 0.55;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ob-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.474rem; /* 28px */
+  text-align: center;
+  max-width: 58rem;
+  margin: 0 auto;
+}
+
+.ob-hero-title {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 3.158rem; /* 60px */
+  line-height: 4.316rem; /* 82px */
+  color: #ffffff;
+  max-width: 56rem;
+}
+
+.ob-hero-desc {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem; /* 20px */
+  line-height: 1.521rem;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 66rem;
+}
+
+.ob-hero-btns {
+  display: flex;
+  gap: 0.632rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.ob-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.632rem; /* 50px */
+  padding: 0 1.9rem;
+  border-radius: 1.579rem;
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  border: 0.042rem solid #ffffff;
+}
+
+.ob-hero-btn--outline {
+  background: transparent;
+  color: #ffffff;
+}
+
+.ob-hero-btn--outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.ob-hero-btn--solid {
+  background: #ffffff;
+  color: var(--primary-blue);
+}
+
+.ob-hero-btn--solid:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Trusted-by logo marquee, overlapping the bottom of the hero */
+.ob-hero-marquee-section {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6.474rem; /* 123px */
+  background-color: var(--bg-white);
+  border-top-left-radius: 2.526rem;
+  border-top-right-radius: 2.526rem;
+  overflow: hidden;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+}
+
+.ob-marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 4.2rem;
+  white-space: nowrap;
+  animation: ob-marquee-scroll 28s linear infinite;
+}
+
+.ob-marquee-track img {
+  height: 2.1rem;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.75;
+  filter: grayscale(100%);
+}
+
+@keyframes ob-marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 1024px) {
+  .ob-hero { padding: 9rem 0 5rem; min-height: 38rem; }
+  .ob-hero-title { font-size: 2.4rem; line-height: 1.25; }
+}
+
+@media (max-width: 600px) {
+  .ob-hero-title { font-size: 1.9rem; }
+}
+
+/* Eyebrow badge, floats over hero (top area) */
+.ob-eyebrow-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.526rem 1.05rem;
+  border-radius: 100rem;
+  background: rgba(255, 255, 255, 0.14);
+  border: 0.053rem solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 0.842rem;
+  letter-spacing: 0.02em;
+}
+
+/* Sticky "Download Brochure" side tab */
+.ob-brochure-tab {
+  position: fixed;
+  right: 0;
+  top: 55%;
+  transform: translateY(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+  z-index: 60;
+  background-color: var(--bg-light);
+  color: var(--text-sub);
+  font-family: var(--font-primary);
+  font-size: 0.789rem;
+  letter-spacing: 0.06em;
+  padding: 1.4rem 0.6rem;
+  border-radius: 0 0.632rem 0.632rem 0;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+  transition: padding 0.25s ease;
+  box-shadow: -6px 1px 23px 0 rgba(0, 98, 178, 0.18);
+}
+
+.ob-brochure-tab:hover {
+  padding-right: 1rem;
+  box-shadow: -6px 1px 23px 0 rgba(0, 98, 178, 0.35);
+  /* background-color: rgba(0, 141, 255, 0.8); */
+  /* color: var(--bg-white); */
+}
+
+/* ---------------------------------------------------------------
+   "Available on iOS and Android" store badges — the one feature
+   card that keeps its own layout when reused inside .sd-benefit-card
+--------------------------------------------------------------- */
+.ob-feature-stores {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.ob-feature-stores img {
+  width: 2.316rem; /* 44px */
+  height: 2.316rem;
+  border-radius: 0.368rem;
+}
+
+/* ---------------------------------------------------------------
+   2. YOUR WORKPLACE, IN YOUR POCKET
+   Figma node 3377:12638 — full-bleed blue gradient section with a
+   glow behind the title, a large decorative ring on the left, and
+   the OfficeBuddy dashboard artwork sitting on soft "reflection"
+   ellipses.
+--------------------------------------------------------------- */
+.ob-workplace-section {
+  position: relative;
+  overflow: hidden;
+  background-image: linear-gradient(151deg, #a8c8ff 0%, #4a8aff 25%, #1a5ce6 55%, #0f3fa8 100%);
+  padding: 6.5rem 0 8rem;
+}
+
+.ob-workplace-glow {
+  position: absolute;
+  top: -12.7rem;
+  left: 50%;
+  transform: translateX(-53%);
+  width: 36.8rem;
+  height: 27.4rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0) 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ob-workplace-ring {
+  position: absolute;
+  left: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 45.6rem;
+  height: 45.6rem;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ob-workplace-ring img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ob-workplace-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* gap: 3.2rem; */
+  text-align: center;
+}
+
+.ob-workplace-header {
+  max-width: 42rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ob-workplace-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 2.263rem; /* 43px */
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.ob-workplace-desc {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem; /* 20px */
+  line-height: 1.632rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.ob-workplace-image-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 66.9rem;
+}
+
+.ob-workplace-reflection {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: -0.8rem;
+  height: 2.6rem;
+  background: radial-gradient(ellipse, rgba(3, 10, 40, 0.45) 0%, rgba(3, 10, 40, 0) 75%);
+  filter: blur(6px);
+  z-index: 1;
+}
+
+.ob-workplace-image {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: block;
+  filter: drop-shadow(0 30px 55px rgba(4, 12, 46, 0.35));
+}
+
+@media (max-width: 1024px) {
+  .ob-workplace-ring { display: none; }
+  .ob-workplace-title { font-size: 1.9rem; }
+}
+
+@media (max-width: 600px) {
+  .ob-workplace-section { padding: 4.5rem 0 5rem; }
+}
+
+/* ---------------------------------------------------------------
+   3. PRODUCT SHOWCASE
+--------------------------------------------------------------- */
+.ob-showcase-section {
+  position: relative;
+  padding: 6rem 0 4rem;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 20%, #eaf4ff 0%, #ffffff 62%);
+}
+
+.ob-showcase-image {
+  position: relative;
+  z-index: 2;
+  max-width: 66.9rem;
+  margin: 0 auto;
+  border-radius: 0.947rem;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(8, 75, 129, 0.12);
+}
+
+.ob-showcase-image img { width: 100%; display: block; }
+
+/* ---------------------------------------------------------------
+   4. APP INTERFACE CAROUSEL
+--------------------------------------------------------------- */
+.ob-appshots-section {
+  padding: 4rem 0 6rem;
+  background-color: var(--bg-white);
+  text-align: center;
+}
+
+.ob-appshots-header {
+  max-width: 48.8rem;
+  margin: 0 auto 3rem;
+}
+
+.ob-appshots-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 2.263rem;
+  color: var(--base-dark, #101828);
+  margin-bottom: 0.8rem;
+}
+
+.ob-appshots-desc {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #363434;
+}
+
+.ob-appshots-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8rem;
+}
+
+.ob-appshots-row img {
+  border-radius: 1.474rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.ob-appshots-row .ob-shot-center {
+  width: 17.05rem;
+  z-index: 2;
+}
+
+.ob-appshots-row .ob-shot-side {
+  width: 15.74rem;
+  opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+  .ob-appshots-row { flex-wrap: wrap; }
+  .ob-appshots-row .ob-shot-side { display: none; }
+}
+
+/* ---------------------------------------------------------------
+   5. WEBSITE REDIRECTION CARD
+   Figma node 3433:16076 — light-blue rounded card with a decorative
+   graphic bleeding off the top-right corner.
+--------------------------------------------------------------- */
+.ob-redirect-section {
+  padding: 5.5rem 0;
+  background-color: var(--bg-white);
+}
+
+.ob-redirect-card {
+  position: relative;
+  overflow: visible;
+  background-color: #e8f5ff;
+  border-radius: 1.684rem; /* 32px */
+  padding: 4rem 4.2rem;
+}
+
+.ob-redirect-card-glow {
+  position: absolute;
+  top: -5.6rem;
+  right: -8rem;
+  width: 41.3rem;
+  height: 28.5rem;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ob-redirect-card-glow img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: top right;
+}
+
+.ob-redirect-card-content {
+  position: relative;
+  z-index: 2;
+  max-width: 45.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.7rem;
+}
+
+.ob-redirect-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 2.263rem;
+  line-height: 1.25;
+  text-transform: capitalize;
+  color: #000000;
+}
+
+.ob-redirect-desc {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  line-height: 1.6rem;
+  color: #363434;
+}
+
+.ob-redirect-btns { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+.ob-redirect-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.632rem; /* 50px */
+  padding: 0 1.6rem;
+  border-radius: 1.579rem;
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.ob-redirect-btn--solid {
+  background-color: #008dff;
+  color: #ffffff;
+  border: 0.042rem solid #008dff;
+}
+
+.ob-redirect-btn--solid:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 141, 255, 0.3);
+}
+
+.ob-redirect-btn--outline {
+  background: transparent;
+  color: #363434;
+  border: 0.042rem solid #006cc2;
+}
+
+.ob-redirect-btn--outline:hover {
+  background-color: rgba(0, 108, 194, 0.08);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .ob-redirect-card { padding: 3rem 1.8rem; }
+  .ob-redirect-card-glow { display: none; }
+}
+
+/* ---------------------------------------------------------------
+   6. VIDEO / DEMO CARD
+   Figma node 3456:13352 — white rounded card with shadow, text +
+   bullet list on the left and the video thumbnail on the right.
+--------------------------------------------------------------- */
+.ob-video-section {
+  padding: 2rem 0 5.5rem;
+  background-color: var(--bg-white);
+}
+
+.ob-video-card {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 3.5rem;
+  align-items: center;
+  background-color: var(--bg-white);
+  border-radius: 1.684rem; /* 32px */
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.08);
+  padding: 3.2rem 3.2rem;
+}
+
+.ob-video-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 2.263rem;
+  line-height: 1.25;
+  text-transform: capitalize;
+  color: #000000;
+  margin-bottom: 0.8rem;
+}
+
+.ob-video-desc {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  line-height: 1.6rem;
+  color: #363434;
+  margin-bottom: 1.6rem;
+}
+
+.ob-video-points { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.6rem; }
+
+.ob-video-point {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  height: 2.42rem;
+}
+
+.ob-video-point-icon {
+  width: 2.42rem;
+  height: 2.42rem;
+  flex-shrink: 0;
+  border-radius: 0.6rem;
+  background: #e6eefd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-blue);
+  overflow: hidden;
+}
+
+.ob-video-point-icon img { width: 1.2rem; height: 1.2rem; }
+
+.ob-video-point-text {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  color: #000000;
+}
+
+.ob-video-watch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 2.632rem;
+  padding: 0 1.4rem;
+  border-radius: 1.579rem;
+  background-color: #006cc2;
+  color: #ffffff;
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+  transition: all 0.3s ease;
+}
+
+.ob-video-watch-btn:hover { transform: translateY(-2px); }
+
+.ob-video-frame {
+  position: relative;
+  border-radius: 0.842rem;
+  overflow: hidden;
+  aspect-ratio: 688/502;
+  background-color: #dedede;
+}
+
+.ob-video-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+.ob-video-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.ob-video-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 4.8rem;
+  height: 4.8rem;
+  z-index: 2;
+}
+
+.ob-video-play-btn img { width: 100%; height: 100%; display: block; }
+
+@media (max-width: 900px) {
+  .ob-video-card { grid-template-columns: 1fr; padding: 2.2rem; }
+}
+
+/* ---------------------------------------------------------------
+   7. FAQ (Tabs + accordion, reuses .accordion / .accordion-item)
+--------------------------------------------------------------- */
+.ob-faq-section {
+  padding: 6rem 0;
+  background-color: #f8fafc;
+}
+
+.ob-faq-header { max-width: 58rem; margin-bottom: 2.9rem; }
+
+.ob-faq-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 2.263rem;
+  text-transform: capitalize;
+  color: var(--base-dark, #101828);
+  margin-bottom: 0.6rem;
+}
+
+.ob-faq-subtitle {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #363434;
+}
+
+.ob-faq-tabs {
+  display: inline-flex;
+  gap: 0.6rem;
+  background-color: #fbfbfe;
+  border: 0.053rem solid #f1f2f9;
+  border-radius: 0.632rem;
+  padding: 0.6rem;
+  margin-bottom: 1.8rem;
+}
+
+.ob-faq-tab {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.421rem;
+  font-family: var(--font-primary);
+  font-size: 1.053rem;
+  color: #514f6e;
+  transition: all 0.2s ease;
+}
+
+.ob-faq-tab.active {
+  background: linear-gradient(154deg, #a8c8ff 0%, #4a8aff 25%, #1a5ce6 55%, #0f3fa8 100%);
+  color: #ffffff;
+}
+
+.ob-faq-panel { display: none; }
+.ob-faq-panel.active { display: block; }
+
+.ob-faq-accordion {
+  background-color: var(--bg-white);
+  border-radius: 1.263rem;
+  box-shadow: 0 2px 6px rgba(25, 33, 61, 0.1);
+  padding: 0 2rem;
+}
+
+.ob-faq-accordion .accordion-item {
+  border-bottom: 0.053rem solid #eef0f7;
+  padding: 1.474rem 0;
+}
+
+.ob-faq-accordion .accordion-item:last-child { border-bottom: none; }
+
+.ob-faq-accordion .accordion-title {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  color: var(--base-dark, #101828);
+}
+
+.ob-faq-accordion .accordion-item.active .accordion-title { color: var(--primary-blue); }
+
+.ob-faq-accordion .accordion-text {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 0.947rem;
+  line-height: 1.6;
+  color: #363434;
+  padding-top: 0.9rem;
+}
+
+/* ---------------------------------------------------------------
+   8. DOWNLOAD APP CTA
+--------------------------------------------------------------- */
+.ob-download-section {
+  position: relative;
+  background-color: #154b77;
+  padding: 5.5rem 0;
+  overflow: hidden;
+  text-align: center;
+}
+
+.ob-download-glow {
+  position: absolute;
+  top: -16.6rem;
+  left: 50%;
+  transform: translateX(-15%);
+  width: 41.2rem;
+  height: 37.4rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.16) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.ob-download-content { position: relative; z-index: 2; max-width: 41rem; margin: 0 auto; }
+
+.ob-download-title {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.ob-download-desc {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.263rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.6rem;
+}
+
+.ob-store-btns { display: flex; gap: 0.6rem; justify-content: center; }
+.ob-store-btns img { height: 2.474rem; border-radius: 0.4rem; }
+
+/* ---------------------------------------------------------------
+   Small in-page eyebrow used above section titles
+--------------------------------------------------------------- */
+.ob-section-underline {
+  width: 100%;
+  display: flex;
+  margin-top: 0.6rem;
+}
+
+.ob-section-underline svg { width: 14.4rem; height: auto; margin-left: 27.5rem; }
