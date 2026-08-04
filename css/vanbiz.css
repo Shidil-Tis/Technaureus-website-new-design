@@ -1,0 +1,643 @@
+/* =============================================================
+   vanbiz.css — VanBiz product landing page
+   All rem values based on global.css base (19px)
+
+   REUSE MAP — intentionally NOT redefined here, reused as-is
+   from other stylesheets already loaded on this page:
+     .container, .btn-secondary, .cta-section/.cta-inner/
+       .cta-content/.cta-heading                          -> global.css
+     .accordion / .accordion-item / .accordion-header /
+       .accordion-title / .accordion-content               -> global.css
+     .testimonials-* / .slider-arrow-btn / .view-all-link   -> global.css
+     .ejc-hero* / .ejc-features-* / .ejc-pitch-* /
+       .ejc-comparison-* / .ejc-vs-*                        -> ejari-cloud.css
+       (already a green theme — reused verbatim, only content differs)
+     .ind-revolutionize-* / .ind-accordion*                 -> industries.css
+       (bound by initHoverAccordion() in main.js)
+     .ob-redirect-* / .ob-video-* / .ob-faq-* /
+       .ob-store-btns / .ob-brochure-tab                    -> office-buddy.css
+     .sd-accent                                             -> service-detail.css
+       (already overridden to green by ejari-cloud.css, which
+       loads after service-detail.css on this page)
+
+   Everything below is unique to the VanBiz page:
+     1. Section title accent (belt-and-braces, matches ejc green)
+     2. "Why Choose VanBiz" accordion — max-height fix (matches
+        the same fix ejari-cloud.css / office-buddy.css apply)
+     3. Mobile pitch section — checklist item colour overrides
+        for the dark, borderless VanBiz style
+     4. Phone / route-dashboard mockup (replaces the static
+        phone screenshot used on Office Buddy / EjariCloud)
+     5. "Complete Visibility. Zero Guesswork." live ops dashboard
+     6. Website redirection — green colour overrides
+     7. Video — green colour overrides
+     8. Reviews section spacing
+     9. FAQ — green colour overrides
+     10. CTA — green glow override
+   ============================================================= */
+
+/* ---------------------------------------------------------------
+   1. Section accent colour
+--------------------------------------------------------------- */
+.vb-accent { color: #128807; }
+
+/* ---------------------------------------------------------------
+   2. "Why Choose VanBiz" accordion — allow full height when open
+--------------------------------------------------------------- */
+#vanbiz-why-accordion .accordion-item.active .accordion-content {
+  max-height: none;
+}
+
+#vanbiz-why-accordion .accordion-item.active .accordion-title {
+  color: #128807;
+}
+
+/* ---------------------------------------------------------------
+   3. MOBILE PITCH SECTION — checklist colour overrides
+   The VanBiz Figma checklist sits directly on the dark background
+   (no light card), unlike the Office Buddy / EjariCloud version,
+   so override the card chrome + text colours here.
+--------------------------------------------------------------- */
+.vb-pitch-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.526rem 1.05rem;
+  border-radius: 100rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 0.053rem solid rgba(255, 255, 255, 0.2);
+  color: #4ade80;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.075rem;
+  text-transform: uppercase;
+  margin-bottom: 1.3rem;
+}
+
+.vb-applist { gap: 1rem; }
+
+.vb-al {
+  background: transparent;
+  border: none;
+  padding: 0;
+  align-items: flex-start;
+}
+
+.vb-al-icon {
+  background-color: rgba(22, 163, 74, 0.2);
+  border: 0.053rem solid rgba(22, 163, 74, 0.3);
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.84rem;
+}
+
+.vb-al-icon img { width: 1rem; height: 1rem; filter: brightness(0) invert(1); }
+
+.vb-al-title {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.vb-al-desc {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.9rem;
+}
+
+/* ---------------------------------------------------------------
+   4. PHONE / ROUTE-DASHBOARD MOCKUP
+--------------------------------------------------------------- */
+.vb-phone-shell {
+  position: relative;
+  width: 18rem;
+  border-radius: 2.1rem;
+  background-color: #101828;
+  border: 0.053rem solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+  padding: 0.8rem;
+}
+
+.vb-phone-notch {
+  width: 6rem;
+  height: 1.5rem;
+  background-color: #101828;
+  border-radius: 100rem;
+  margin: 0 auto 0.5rem;
+}
+
+.vb-phone-screen {
+  background-color: #0a1a10;
+  border-radius: 1.6rem;
+  overflow: hidden;
+}
+
+.vb-phone-statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem 0.5rem;
+  color: #7bf1a8;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.vb-phone-status-icons {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #ffffff;
+}
+
+.vb-phone-body {
+  padding: 0 1.25rem 1rem;
+}
+
+.vb-phone-greeting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.vb-phone-greeting {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: #05df72;
+  margin-bottom: 0.1rem;
+}
+
+.vb-phone-username {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.vb-phone-avatar {
+  width: 2.26rem;
+  height: 2.26rem;
+  border-radius: 0.84rem;
+  background-color: rgba(22, 163, 74, 0.3);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.vb-phone-stat-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.vb-phone-stat-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.053rem solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.84rem;
+  padding: 0.8rem;
+}
+
+.vb-phone-stat-label {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 0.75rem;
+  color: #99a1af;
+  margin-bottom: 0.3rem;
+}
+
+.vb-phone-stat-value {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.vb-stat-green { color: #16a34a; }
+.vb-stat-blue { color: #0ea5e9; }
+.vb-stat-amber { color: #f59e0b; }
+.vb-stat-muted { color: #6b7280; }
+
+.vb-phone-route-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.053rem solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.84rem;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.vb-phone-route-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-primary);
+  font-size: 0.75rem;
+  color: #99a1af;
+  margin-bottom: 0.5rem;
+}
+
+.vb-phone-route-head .vb-stat-green {
+  font-weight: 600;
+}
+
+.vb-phone-progress {
+  height: 0.37rem;
+  border-radius: 100rem;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.vb-phone-progress span {
+  display: block;
+  height: 100%;
+  border-radius: 100rem;
+  background: #16a34a;
+}
+
+.vb-phone-stop-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.vb-phone-stop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.053rem solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.84rem;
+  padding: 0.68rem 0.8rem;
+  font-family: var(--font-primary);
+  font-size: 0.75rem;
+}
+
+.vb-phone-stop-name {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.vb-phone-stop-dot {
+  width: 0.47rem;
+  height: 0.47rem;
+  border-radius: 50%;
+  background: #16a34a;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.vb-phone-badge {
+  position: absolute;
+  right: -1.6rem;
+  top: 7.8rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 0.053rem solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.84rem;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.vb-phone-badge-value {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 1rem;
+  color: #4ade80;
+}
+
+.vb-phone-badge-label {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 1024px) {
+  .vb-phone-badge { display: none; }
+}
+
+/* ---------------------------------------------------------------
+   5. COMPLETE VISIBILITY. ZERO GUESSWORK. — live ops dashboard
+--------------------------------------------------------------- */
+.vb-dash-section {
+  padding: 6.25rem 0;
+}
+
+.vb-dash-header {
+  text-align: center;
+  max-width: 44rem;
+  margin: 0 auto 3.3rem;
+}
+
+.vb-dash-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 2.263rem;
+  line-height: 1.25;
+  color: var(--base-dark);
+  margin-bottom: 0.8rem;
+}
+
+
+.vb-dash-subtitle {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 1.053rem;
+  line-height: 1.632rem;
+  color: var(--text-sub);
+}
+
+.vb-dash-card {
+  background-color: #101828;
+  border: 0.053rem solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.263rem;
+  max-width: 76rem;
+  margin: 0 auto;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+}
+
+.vb-dash-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1.2rem;
+}
+
+.vb-dash-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.42rem;
+}
+
+.vb-dash-dots span {
+  width: 0.72rem;
+  height: 0.72rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  display: inline-block;
+}
+
+.vb-dash-window-title {
+  margin-left: 0.9rem;
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 0.842rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.vb-dash-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 0.79rem;
+  color: #4ade80;
+}
+
+.vb-dash-live i {
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: #4ade80;
+  display: inline-block;
+  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.18);
+}
+
+.vb-dash-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.vb-dash-stat {
+  background: rgba(255, 255, 255, 0.03);
+  border: 0.053rem solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.84rem;
+  padding: 1rem 1.1rem;
+}
+
+.vb-dash-stat-label {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 0.842rem;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 0.4rem;
+}
+
+.vb-dash-stat-value {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+}
+
+.vb-dash-stat-delta {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 0.79rem;
+}
+
+.vb-dash-stat-delta.up { color: #4ade80; }
+
+.vb-dash-lower-grid {
+  display: grid;
+  grid-template-columns: 2fr 1.3fr;
+  gap: 1rem;
+}
+
+.vb-dash-panel {
+  background: rgba(255, 255, 255, 0.03);
+  border: 0.053rem solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.84rem;
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.vb-dash-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 0.947rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.vb-dash-panel-sub {
+  font-family: var(--font-primary);
+  font-weight: 300;
+  font-size: 0.79rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.vb-dash-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.6rem;
+  height: 7rem;
+}
+
+.vb-dash-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.vb-dash-bar {
+  display: block;
+  width: 100%;
+  border-radius: 0.3rem 0.3rem 0 0;
+  background: rgba(74, 222, 128, 0.35);
+}
+
+.vb-dash-bar--today { background: #4ade80; }
+
+.vb-dash-bar-col em {
+  font-style: normal;
+  font-family: var(--font-primary);
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.vb-dash-fleet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.vb-dash-fleet-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-primary);
+  font-size: 0.842rem;
+}
+
+.vb-dash-fleet-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffffff;
+}
+
+.vb-dash-fleet-dot {
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.vb-dash-fleet-dot.on { background: #4ade80; }
+.vb-dash-fleet-dot.amber { background: #f59e0b; }
+.vb-dash-fleet-dot.blue { background: #0ea5e9; }
+.vb-dash-fleet-dot.muted { background: #6b7280; }
+
+@media (max-width: 1200px) {
+  .vb-dash-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .vb-dash-lower-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .vb-dash-stats-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------------------------------------------------------------
+   6. WEBSITE REDIRECTION — green colour override
+--------------------------------------------------------------- */
+.vb-redirect-section .ob-redirect-card {
+  background-color: #f3f9f6;
+  overflow: hidden;
+}
+
+.vb-redirect-card-glow {
+  width: 22.375rem;
+  height: 16.5rem;
+  top: -2rem;
+  right: 0rem;
+}
+
+.vb-redirect-section .ob-redirect-btn--solid {
+  background-image: linear-gradient(168deg, #00c950 0%, #00a63e 100%);
+  border: none;
+}
+
+.vb-redirect-section .ob-redirect-btn--solid:hover {
+  box-shadow: 0 8px 20px rgba(0, 166, 62, 0.3);
+}
+
+.vb-redirect-section .ob-redirect-btn--outline {
+  border-color: #00c950;
+  color: #363434;
+}
+
+/* ---------------------------------------------------------------
+   7. VIDEO — green colour override
+--------------------------------------------------------------- */
+.vb-video-section { padding: 2rem 0 6rem; background-color: var(--bg-white); }
+
+.vb-video-section .ob-video-title span {
+  background-image: linear-gradient(172deg, #00c950 0%, #00a63e 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.vb-video-section .ob-video-point-icon {
+  background: #ccffdf;
+  color: #00a63e;
+}
+
+.vb-video-section .ob-video-watch-btn {
+  background-image: linear-gradient(168deg, #00c950 0%, #00a63e 100%);
+}
+
+.vb-video-section .ob-video-watch-btn:hover {
+  box-shadow: 0 8px 20px rgba(0, 166, 62, 0.3);
+}
+
+.vb-video-section .ob-video-thumb-play {
+  background: #00a63e;
+}
+
+/* ---------------------------------------------------------------
+   8. REVIEWS SECTION spacing
+--------------------------------------------------------------- */
+.vb-reviews-section { padding: 6rem 0; }
+
+/* ---------------------------------------------------------------
+   9. FAQ — green colour override
+--------------------------------------------------------------- */
+.vb-faq-section .ob-faq-tab.active {
+  background: linear-gradient(155deg, #00c950 0%, #00a63e 100%);
+}
+
+.vb-faq-section .ob-faq-accordion .accordion-item.active .accordion-title {
+  color: #128807;
+}
+
+/* ---------------------------------------------------------------
+   10. CTA — green glow override
+--------------------------------------------------------------- */
+.vb-cta-section .bg-cta-glow {
+  background: radial-gradient(ellipse at center, rgba(0, 136, 7, 0.55) 0%, transparent 70%);
+}
+
+.vb-cta-section {
+  background-color: #061a0b;
+}
+
+.vb-cta-section .cta-btn {
+  background-image: linear-gradient(168deg, #00c950 0%, #00a63e 100%);
+  color: #ffffff;
+}

@@ -1,0 +1,597 @@
+{% include 'tis_website_header.html' %}
+{%load static%}
+
+<link rel="stylesheet" type="text/css" href="{% static 'css/services.css' %}">
+<link rel="stylesheet" type="text/css" href="{% static 'css/industries.css' %}">
+<link rel="stylesheet" type="text/css" href="{% static 'css/service-detail.css' %}">
+<link rel="stylesheet" type="text/css" href="{% static 'css/office-buddy.css' %}">
+<link rel="stylesheet" type="text/css" href="{% static 'css/ejari-cloud.css' %}">
+<link rel="stylesheet" type="text/css" href="{% static 'css/vanbiz.css' %}">
+
+
+
+<!-- Sticky brochure tab -->
+<a href="" class="ob-brochure-tab" download>Download Brochure</a>
+
+<main>
+
+  <!-- ============================================================
+       SECTION 1: Hero
+       Reuses .ejc-hero* (already a green theme in ejari-cloud.css)
+  ============================================================ -->
+  <section class="ejc-hero">
+    <div class="ejc-hero-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="ejc-hero-inner">
+        <span class="ejc-eyebrow-badge">{{ hero_badge_text }}</span>
+        <h1 class="ejc-hero-title">{{ hero_title }}</h1>
+        <div class="ejc-hero-desc">
+          {{ hero_description|safe }}
+        </div>
+        <div class="ejc-hero-btns">
+          <a href="#contact-container" class="ejc-hero-btn ejc-hero-btn--outline">Lets Talk</a>
+          {% if website_url %}
+          <a href="{{ website_url }}" class="ejc-hero-btn ejc-hero-btn--solid" target="_blank" rel="noopener noreferrer">Visit website</a>
+          {% else %}
+          <a href="#" class="ejc-hero-btn ejc-hero-btn--solid" target="_blank" rel="noopener noreferrer">Visit website</a>
+          {% endif %}
+        </div>
+      </div>
+      <div class="ejc-hero-image-wrap">
+        {% if hero_image %}
+        <img src="{{ hero_image }}" alt="VanBiz sales van">
+        {% else %}
+        <img src="{% static 'images/vanbiz/hero-van.png' %}" alt="VanBiz sales van">
+        {% endif %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 2: Everything You Need feature grid
+       Reuses .ejc-features-* as-is
+  ============================================================ -->
+  {% if features %}
+  <section class="ejc-features-section">
+    <div class="container">
+      <div class="ejc-features-header">
+        <h2 class="ejc-features-title">{{ features_title }} <span class="sd-accent vb-accent">{{ features_title_highlight }}</span></h2>
+        <div class="ejc-features-desc">{{ features_description|safe }}</div>
+      </div>
+
+      <div class="ejc-features-grid">
+
+        {% for feature in features %}
+        <div class="ejc-feature-card">
+          <div class="ejc-feature-icon">
+            {% if feature.image %}
+            <img src="{{ feature.image }}" alt="{{ feature.image_alt }}">
+            {% endif %}
+          </div>
+          <h3 class="ejc-feature-title">{{ feature.title }}</h3>
+          <div class="ejc-feature-desc">{{ feature.description|safe }}</div>
+        </div>
+        {% endfor %}
+
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ============================================================
+       SECTION 3: AI-Powered Mobile App Built for the Field
+       Reuses .ejc-pitch-* shell (same #001f08 dark bg as Figma),
+       with a custom vb-phone-mockup replacing the static phone image.
+  ============================================================ -->
+  <section class="ejc-pitch-section">
+    <div class="ejc-pitch-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="ejc-pitch-inner">
+        <div>
+          <span class="vb-pitch-badge">{{ pitch_badge_text|default:"Mobile-First Platform" }}</span>
+          <h2 class="ejc-pitch-heading">{{ pitch_title }}<br><span>{{ pitch_title_highlight }}</span></h2>
+          <div class="ejc-pitch-desc">{{ pitch_description|safe }}</div>
+
+          <div class="ejc-applist vb-applist">
+            {% for point in pitch_points %}
+            <div class="ejc-al vb-al">
+              <div class="ejc-al-icon vb-al-icon">
+                {% if point.image %}
+                <img src="{{ point.image }}" alt="{{ point.image_alt }}">
+                {% endif %}
+              </div>
+              <div>
+                <p class="ejc-al-title vb-al-title">{{ point.title }}</p>
+                <div class="ejc-al-desc vb-al-desc">{{ point.description|safe }}</div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="ejc-pitch-visual">
+          <!-- Custom phone mockup: live route dashboard -->
+          <div class="vb-phone-shell">
+            <div class="vb-phone-notch"></div>
+            <div class="vb-phone-screen">
+              <div class="vb-phone-statusbar">
+                <span>9:41</span>
+                <span class="vb-phone-status-icons">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M2 8.5C8 3 16 3 22 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 12.5C10 9 14 9 18 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.4" fill="currentColor"/></svg>
+                  <svg width="19" height="14" viewBox="0 0 24 18" fill="none"><rect x="1" y="1" width="19" height="16" rx="3" stroke="currentColor" stroke-width="1.6"/><rect x="21.5" y="6" width="1.5" height="6" rx="0.75" fill="currentColor"/><rect x="3" y="3" width="15" height="12" rx="1.5" fill="currentColor"/></svg>
+                </span>
+              </div>
+              <div class="vb-phone-body">
+                <div class="vb-phone-greeting-row">
+                  <div>
+                    <p class="vb-phone-greeting">Good morning,</p>
+                    <p class="vb-phone-username">Omar&rsquo;s Route</p>
+                  </div>
+                  <span class="vb-phone-avatar">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  </span>
+                </div>
+
+                <div class="vb-phone-stat-row">
+                  <div class="vb-phone-stat-card">
+                    <p class="vb-phone-stat-label">Orders</p>
+                    <p class="vb-phone-stat-value vb-stat-green">12</p>
+                  </div>
+                  <div class="vb-phone-stat-card">
+                    <p class="vb-phone-stat-label">Collected</p>
+                    <p class="vb-phone-stat-value vb-stat-blue">$2,340</p>
+                  </div>
+                </div>
+
+                <div class="vb-phone-route-card">
+                  <div class="vb-phone-route-head">
+                    <span>Today&rsquo;s Route</span>
+                    <span class="vb-stat-green">8 / 15 stops</span>
+                  </div>
+                  <div class="vb-phone-progress"><span style="width:53%"></span></div>
+                </div>
+
+                <div class="vb-phone-stop-list">
+                  <div class="vb-phone-stop">
+                    <span class="vb-phone-stop-name"><i class="vb-phone-stop-dot"></i>Al-Noor Mart</span>
+                    <span class="vb-stat-green">Delivered</span>
+                  </div>
+                  <div class="vb-phone-stop">
+                    <span class="vb-phone-stop-name"><i class="vb-phone-stop-dot"></i>City Pharmacy</span>
+                    <span class="vb-stat-amber">Next Stop</span>
+                  </div>
+                  <div class="vb-phone-stop">
+                    <span class="vb-phone-stop-name"><i class="vb-phone-stop-dot"></i>Hassan Grocery</span>
+                    <span class="vb-stat-muted">Pending</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="vb-phone-badge">
+              <p class="vb-phone-badge-value">+40%</p>
+              <p class="vb-phone-badge-label">Daily orders</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 4: Complete Visibility. Zero Guesswork.
+       New — live operations dashboard (dark section)
+  ============================================================ -->
+  <section class="vb-dash-section">
+    <div class="container">
+      <div class="vb-dash-header">
+        <h2 class="vb-dash-title">Complete Visibility. <span>Zero Guesswork.</span></h2>
+        <p class="vb-dash-subtitle">Your entire distribution operation in one live view — every van, every order, every rupee, updated in real time.</p>
+      </div>
+
+      <div class="vb-dash-card">
+        <div class="vb-dash-toolbar">
+          <div class="vb-dash-dots"><span></span><span></span><span></span>
+            <span class="vb-dash-window-title">VanBiz Dashboard &mdash; Operations View</span>
+          </div>
+          <div class="vb-dash-live"><i></i>Live</div>
+        </div>
+
+        <div class="vb-dash-stats-grid">
+          <div class="vb-dash-stat">
+            <p class="vb-dash-stat-label">Active Vans</p>
+            <p class="vb-dash-stat-value">24</p>
+            <p class="vb-dash-stat-delta up">&uarr; +2</p>
+          </div>
+          <div class="vb-dash-stat">
+            <p class="vb-dash-stat-label">Orders Today</p>
+            <p class="vb-dash-stat-value">312</p>
+            <p class="vb-dash-stat-delta up">&uarr; +47</p>
+          </div>
+          <div class="vb-dash-stat">
+            <p class="vb-dash-stat-label">Revenue</p>
+            <p class="vb-dash-stat-value">$41,280</p>
+            <p class="vb-dash-stat-delta up">&uarr; +18%</p>
+          </div>
+          <div class="vb-dash-stat">
+            <p class="vb-dash-stat-label">Collections</p>
+            <p class="vb-dash-stat-value">$38,400</p>
+            <p class="vb-dash-stat-delta up">&uarr; +23%</p>
+          </div>
+        </div>
+
+        <div class="vb-dash-lower-grid">
+          <div class="vb-dash-panel">
+            <div class="vb-dash-panel-head">
+              <span>Daily Sales &mdash; This Week</span>
+              <span class="vb-dash-panel-sub">vs Last Week</span>
+            </div>
+            <div class="vb-dash-bars" aria-hidden="true">
+              <div class="vb-dash-bar-col"><span class="vb-dash-bar" style="height:38%"></span><em>M</em></div>
+              <div class="vb-dash-bar-col"><span class="vb-dash-bar" style="height:55%"></span><em>T</em></div>
+              <div class="vb-dash-bar-col"><span class="vb-dash-bar" style="height:47%"></span><em>W</em></div>
+              <div class="vb-dash-bar-col"><span class="vb-dash-bar" style="height:70%"></span><em>T</em></div>
+              <div class="vb-dash-bar-col"><span class="vb-dash-bar" style="height:62%"></span><em>F</em></div>
+              <div class="vb-dash-bar-col"><span class="vb-dash-bar" style="height:88%"></span><em>S</em></div>
+              <div class="vb-dash-bar-col"><span class="vb-dash-bar vb-dash-bar--today" style="height:74%"></span><em>S</em></div>
+            </div>
+          </div>
+
+          <div class="vb-dash-panel">
+            <div class="vb-dash-panel-head"><span>Live Fleet Status</span></div>
+            <div class="vb-dash-fleet-list">
+              <div class="vb-dash-fleet-row">
+                <span class="vb-dash-fleet-name"><i class="vb-dash-fleet-dot on"></i>Van-01 &nbsp;Omar Khalid</span>
+                <span class="vb-stat-green">Delivering</span>
+              </div>
+              <div class="vb-dash-fleet-row">
+                <span class="vb-dash-fleet-name"><i class="vb-dash-fleet-dot amber"></i>Van-04 &nbsp;Raj Patel</span>
+                <span class="vb-stat-amber">Loading</span>
+              </div>
+              <div class="vb-dash-fleet-row">
+                <span class="vb-dash-fleet-name"><i class="vb-dash-fleet-dot on"></i>Van-07 &nbsp;Aisha Nour</span>
+                <span class="vb-stat-green">Delivering</span>
+              </div>
+              <div class="vb-dash-fleet-row">
+                <span class="vb-dash-fleet-name"><i class="vb-dash-fleet-dot blue"></i>Van-12 &nbsp;James Liu</span>
+                <span class="vb-stat-blue">Returning</span>
+              </div>
+              <div class="vb-dash-fleet-row">
+                <span class="vb-dash-fleet-name"><i class="vb-dash-fleet-dot muted"></i>Van-18 &nbsp;Faisal Ali</span>
+                <span class="vb-stat-muted">Break</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 5: Why Choose VanBiz (hover accordion)
+       Reuses .ind-revolutionize-* / .ind-accordion* exactly as
+       ejari-cloud.css reuses them for "Why Choose Ejari Cloud"
+  ============================================================ -->
+  {% if why_choose_items %}
+  <section class="ind-revolutionize-section">
+    <div class="container">
+      <div class="ind-revolutionize-header">
+        <h2 class="ind-revolutionize-title">{{ why_choose_title }} <span class="sd-accent vb-accent">{{ why_choose_title_highlight }}</span></h2>
+      </div>
+
+      <div class="accordion ind-accordion hover-accordion" id="vanbiz-why-accordion">
+
+        {% for item in why_choose_items %}
+        <div class="accordion-item{% if forloop.first %} active{% endif %}">
+          <div class="accordion-header">
+            <h3 class="accordion-title">{{ item.title }}</h3>
+          </div>
+          <div class="accordion-content"{% if forloop.first %} style="max-height: 20rem;"{% endif %}>
+            <div class="ind-accordion-body">
+              <div class="ind-accordion-img-wrap">
+                {% if item.image %}
+                <img src="{{ item.image }}" alt="{{ item.image_alt }}">
+                {% endif %}
+              </div>
+              <div class="ind-accordion-desc">
+                {{ item.description|safe }}
+              </div>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ============================================================
+       SECTION 6: Comparison — Traditional Van Sales vs VanBiz
+       Reuses .ejc-comparison-* / .ejc-vs-* exactly
+  ============================================================ -->
+  {% if traditional_items %}
+  <section class="ejc-comparison-section">
+    <div class="container">
+      <div class="ejc-comparison-header">
+        <h2 class="ejc-comparison-title">{{ comparison_title }} <span class="sd-accent vb-accent">{{ comparison_title_highlight }}</span></h2>
+        <div class="ejc-comparison-subtitle">{{ comparison_subtitle|safe }}</div>
+      </div>
+
+      <div class="ejc-vs-row">
+        <div class="ejc-vs-card ejc-vs-card--traditional">
+          <p class="ejc-vs-title">{{ comparison_traditional_label }}</p>
+          <div class="ejc-vs-list">
+            {% for item in traditional_items %}
+            <div class="ejc-vs-item"><span class="ejc-vs-mark">✕</span><span class="ejc-vs-text">{{ item.text }}</span></div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <span class="ejc-vs-badge">VS</span>
+
+        <div class="ejc-vs-card ejc-vs-card--ejari">
+          <p class="ejc-vs-title">{{ comparison_vanbiz_label }}</p>
+          <div class="ejc-vs-list">
+            {% for item in vanbiz_items %}
+            <div class="ejc-vs-item"><span class="ejc-vs-mark">✓</span><span class="ejc-vs-text">{{ item.text }}</span></div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ============================================================
+       SECTION 7: Website Redirection card
+       Reuses .ob-redirect-* with a green colour override
+  ============================================================ -->
+  <section class="ob-redirect-section vb-redirect-section">
+    <div class="container">
+      <div class="ob-redirect-card">
+        <div class="ob-redirect-card-glow vb-redirect-card-glow" aria-hidden="true">
+          <img src="{% static 'images/vanbiz/redirect-graphic.png' %}" alt="">
+        </div>
+        <div class="ob-redirect-card-content">
+          <h2 class="ob-redirect-title">{{ redirect_title }}</h2>
+          <div class="ob-redirect-desc">
+            {{ redirect_description|safe }}
+          </div>
+          <div class="ob-redirect-btns">
+            {% if website_url %}
+            <a href="{{ website_url }}" class="ob-redirect-btn ob-redirect-btn--solid" target="_blank" rel="noopener noreferrer">Visit VanBiz Website</a>
+            {% else %}
+            <a href="#" class="ob-redirect-btn ob-redirect-btn--solid" target="_blank" rel="noopener noreferrer">Visit VanBiz Website</a>
+            {% endif %}
+            <a href="#contact-container" class="ob-redirect-btn ob-redirect-btn--outline">Book a Free Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 8: Video / Demo card
+       Reuses .ob-video-* with a green colour override
+  ============================================================ -->
+  <section class="ob-video-section vb-video-section">
+    <div class="container">
+      <div class="ob-video-card">
+        <div>
+          <h2 class="ob-video-title">{{ video_title }}</h2>
+          <div class="ob-video-desc">
+            {{ video_description|safe }}
+          </div>
+
+          <div class="ob-video-points">
+            <div class="ob-video-point">
+              <span class="ob-video-point-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M15.033 9.44008C15.1312 9.49691 15.2127 9.57856 15.2694 9.67686C15.3261 9.77515 15.356 9.88661 15.356 10.0001C15.356 10.1135 15.3261 10.225 15.2694 10.3233C15.2127 10.4216 15.1312 10.5033 15.033 10.5601L10.968 12.9121C10.8698 12.9689 10.7584 12.9988 10.645 12.9988C10.5316 12.9988 10.4202 12.9689 10.322 12.9121C10.2238 12.8553 10.1424 12.7736 10.0858 12.6753C10.0293 12.577 9.9997 12.4655 10 12.3521V7.64808C9.9998 7.53481 10.0294 7.42349 10.0859 7.32531C10.1424 7.22713 10.2237 7.14556 10.3218 7.08879C10.4198 7.03203 10.531 7.00208 10.6443 7.00195C10.7576 7.00183 10.8689 7.03153 10.967 7.08808L15.033 9.44008Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M7 21H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M20 3H4C2.89543 3 2 3.89543 2 5V15C2 16.1046 2.89543 17 4 17H20C21.1046 17 22 16.1046 22 15V5C22 3.89543 21.1046 3 20 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="ob-video-point-text">Real product walkthrough</span>
+            </div>
+            <div class="ob-video-point">
+              <span class="ob-video-point-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="ob-video-point-text">Only 10 minutes</span>
+            </div>
+            <div class="ob-video-point">
+              <span class="ob-video-point-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12.6413 21.7716C12.8208 21.6225 12.9425 21.4153 12.9854 21.186C13.3302 19.1355 14.3056 17.2436 15.7758 15.7734C17.2461 14.3032 19.138 13.3278 21.1884 12.983C21.4178 12.9401 21.625 12.8184 21.7741 12.6389C21.9232 12.4593 22.0048 12.2333 22.0048 12C22.0048 11.7666 21.9232 11.5406 21.7741 11.3611C21.625 11.1815 21.4178 11.0598 21.1884 11.017C19.138 10.6721 17.2461 9.69673 15.7758 8.22651C14.3056 6.75629 13.3302 4.86436 12.9854 2.81395C12.9425 2.58456 12.8208 2.37737 12.6413 2.22827C12.4618 2.07917 12.2358 1.99756 12.0024 1.99756C11.769 1.99756 11.543 2.07917 11.3635 2.22827C11.184 2.37737 11.0622 2.58456 11.0194 2.81395C10.6746 4.86436 9.69917 6.75629 8.22895 8.22651C6.75874 9.69673 4.8668 10.6721 2.81639 11.017C2.587 11.0598 2.37981 11.1815 2.23071 11.3611C2.08162 11.5406 2 11.7666 2 12C2 12.2333 2.08162 12.4593 2.23071 12.6389C2.37981 12.8184 2.587 12.9401 2.81639 12.983C4.8668 13.3278 6.75874 14.3032 8.22895 15.7734C9.69917 17.2436 10.6746 19.1355 11.0194 21.186C11.0622 21.4153 11.184 21.6225 11.3635 21.7716C11.543 21.9207 11.769 22.0023 12.0024 22.0023C12.2358 22.0023 12.4618 21.9207 12.6413 21.7716Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="ob-video-point-text">See key features in action</span>
+            </div>
+          </div>
+
+          <button type="button" class="ob-video-watch-btn" id="vb-watch-demo-btn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M8 5v14l11-7L8 5Z" fill="white"/></svg>
+            Watch Demo Video
+          </button>
+        </div>
+
+        <div class="ob-video-player-wrap" id="vb-video-player-wrap">
+          <div class="ob-video-thumbnail" id="vb-video-thumbnail">
+            {% if action_video_thumbnail %}
+            <img src="{{ action_video_thumbnail }}" alt="VanBiz demo video thumbnail">
+            {% endif %}
+            <button class="ob-video-thumb-play" id="vb-video-thumb-play" aria-label="Play demo video">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M8 5v14l11-7L8 5Z" fill="white"/></svg>
+            </button>
+            <div class="ob-video-thumb-overlay"></div>
+          </div>
+          <video id="vb-demo-video" class="ob-video-player" controls preload="none" playsinline style="display:none;">
+            {% if action_video %}
+            <source src="{{ action_video }}" type="video/mp4">
+            {% endif %}
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 9: Testimonials
+       Reuses global.css testimonials block exactly
+  ============================================================ -->
+  <section class="section vb-reviews-section">
+    <div class="container">
+      <div class="testimonials-header">
+        <div class="testimonials-title-wrapper">
+          <h2 class="testimonials-title">{{ testimonials_title }}</h2>
+          <div class="testimonials-subtitle">{{ testimonials_subtitle|safe }}</div>
+        </div>
+        <a href="#" class="view-all-link">View All
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="testimonials-slider-wrapper">
+        <button class="slider-arrow-btn" id="prev-testimonial" aria-label="Previous testimonial">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12 6 8l4-4" stroke="#084B81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div class="testimonials-track" id="testimonials-track"></div>
+
+        <button class="slider-arrow-btn" id="next-testimonial" aria-label="Next testimonial">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4 10 8l-4 4" stroke="#084B81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 10: FAQ
+       Reuses .ob-faq-* with a green colour override
+  ============================================================ -->
+  {% if general_faqs or feature_faqs %}
+  <section class="ob-faq-section vb-faq-section">
+    <div class="container">
+      <div class="ob-faq-header">
+        <h2 class="ob-faq-title">{{ faq_title }}</h2>
+        <div class="ob-faq-subtitle">{{ faq_subtitle|safe }}</div>
+      </div>
+
+      <div class="ob-faq-tabs" role="tablist">
+        <button type="button" class="ob-faq-tab active" data-tab-target="vb-faq-general">General</button>
+        <button type="button" class="ob-faq-tab" data-tab-target="vb-faq-features">Features</button>
+      </div>
+
+      <div class="ob-faq-panel active" id="vb-faq-general">
+        <div class="accordion ob-faq-accordion">
+          {% for faq in general_faqs %}
+          <div class="accordion-item{% if forloop.first %} active{% endif %}">
+            <div class="accordion-header">
+              <h3 class="accordion-title">{{ faq.question }}</h3>
+              <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="accordion-content"{% if forloop.first %} style="max-height: 8rem;"{% endif %}>
+              <div class="accordion-text">{{ faq.answer|safe }}</div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="ob-faq-panel" id="vb-faq-features">
+        <div class="accordion ob-faq-accordion">
+          {% for faq in features_faqs %}
+          <div class="accordion-item{% if forloop.first %} active{% endif %}">
+            <div class="accordion-header">
+              <h3 class="accordion-title">{{ faq.question }}</h3>
+              <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="accordion-content"{% if forloop.first %} style="max-height: 8rem;"{% endif %}>
+              <div class="accordion-text">{{ faq.answer|safe }}</div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ============================================================
+       SECTION 11: Ready to Transform Your Fleet? (CTA)
+       Reuses global CTA band with a green glow override
+  ============================================================ -->
+  <section class="cta-section vb-cta-section">
+    <div class="cta-inner">
+      <div class="bg-cta-glow" aria-hidden="true"></div>
+      <div class="cta-content">
+        <h2 class="cta-heading">{{ cta_title }}</h2>
+        <div style="color:rgba(255,255,255,0.75); font-family:var(--font-primary); font-weight:300; font-size:1rem; line-height:1.6rem;">
+          {{ cta_description|safe }}
+        </div>
+        <div class="ob-store-btns">
+          {% if play_store_link %}
+          <a href="{{ play_store_link }}" target="_blank" rel="noopener noreferrer"><img src="{% static 'images/common/playstore-main.png' %}" alt="Get it on Google Play"></a>
+          {% endif %}
+          {% if app_store_link %}
+          <a href="{{ app_store_link }}" target="_blank" rel="noopener noreferrer"><img src="{% static 'images/common/appstore-main.png' %}" alt="Download on the App Store"></a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  {% include 'components/contact.html' %}
+
+</main>
+
+<!-- Dynamic Footer -->
+{% include 'components/footer.html' %}
+
+
+  <!-- Scripts -->
+  <script type="module" src="{% static 'js/main.js' %}"></script>
+
+<script>
+  // Video play/pause toggle (mirrors initOfficeBuddyVideo / ejari-cloud pattern)
+  (function () {
+    const thumbWrap = document.getElementById('vb-video-thumbnail');
+    const playBtn = document.getElementById('vb-video-thumb-play');
+    const watchBtn = document.getElementById('vb-watch-demo-btn');
+    const video = document.getElementById('vb-demo-video');
+    if (!video) return;
+    function playVideo() {
+      if (thumbWrap) thumbWrap.style.display = 'none';
+      video.style.display = 'block';
+      video.play();
+    }
+    if (playBtn) playBtn.addEventListener('click', playVideo);
+    if (watchBtn) watchBtn.addEventListener('click', playVideo);
+  })();
+</script>
+
+{% if testimonials %}
+<script>
+  window.__vanbiz_testimonials__ = [
+    {% for t in testimonials %}
+    {
+      "avatar": "{{ t.avatar|default:'' }}",
+      "avatar_alt": "{{ t.avatar_alt|escapejs }}",
+      "review_text": "{{ t.review_text|escapejs }}",
+      "client_name": "{{ t.client_name|escapejs }}",
+      "client_position": "{{ t.client_position|escapejs }}",
+      "client_company": "{{ t.client_company|escapejs }}",
+      "rating": {{ t.rating }},
+      "rating_filled": {{ t.rating_filled|length }},
+      "rating_empty": {{ t.rating_empty|length }}
+    }{% if not forloop.last %},{% endif %}
+    {% endfor %}
+  ];
+</script>
+{% endif %}

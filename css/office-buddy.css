@@ -150,10 +150,7 @@
   color: var(--primary-blue);
 }
 
-.ob-hero-btn--solid:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-}
+
 
 /* Trusted-by logo marquee, overlapping the bottom of the hero */
 .ob-hero-marquee-section {
@@ -161,7 +158,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  height: 6.474rem; /* 123px */
+  height: 6.474rem;
   background-color: var(--bg-white);
   border-top-left-radius: 2.526rem;
   border-top-right-radius: 2.526rem;
@@ -171,25 +168,76 @@
   align-items: center;
 }
 
+/* Wrapper clips the scrolling track */
+.ob-marquee-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Fade edges for a softer entry/exit */
+.ob-marquee-wrapper::before,
+.ob-marquee-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5rem;
+  z-index: 2;
+  pointer-events: none;
+}
+.ob-marquee-wrapper::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-white) 0%, transparent 100%);
+}
+.ob-marquee-wrapper::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-white) 0%, transparent 100%);
+}
+
 .ob-marquee-track {
   display: flex;
   align-items: center;
-  gap: 4.2rem;
+  /* gap scales with viewport but never drops below 4rem */
+  gap: clamp(4rem, 7vw, 8rem);
   white-space: nowrap;
+  width: max-content;
   animation: ob-marquee-scroll 28s linear infinite;
+  will-change: transform;
 }
 
-.ob-marquee-track img {
+/* Pause on hover */
+.ob-marquee-wrapper:hover .ob-marquee-track {
+  animation-play-state: paused;
+}
+
+.ob-marquee-item {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.ob-marquee-item img {
   height: 2.1rem;
   width: auto;
   object-fit: contain;
   opacity: 0.75;
   filter: grayscale(100%);
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.ob-marquee-item:hover img {
+  opacity: 1;
+  filter: grayscale(0%);
 }
 
 @keyframes ob-marquee-scroll {
   from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  to   { transform: translateX(-50%); }
+}
+
+.ob-feat-title {
+  margin-bottom: 0.5rem;
 }
 
 @media (max-width: 1024px) {
@@ -402,6 +450,7 @@
   padding: 4rem 0 6rem;
   background-color: var(--bg-white);
   text-align: center;
+  overflow: hidden;
 }
 
 .ob-appshots-header {
@@ -425,31 +474,125 @@
   color: #363434;
 }
 
-.ob-appshots-row {
+/* Full-width carousel outer wrapper (constrained to ~3 visible slides) */
+.ob-appshots-carousel-outer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 0 3.5rem;
+}
+
+/* Arrow buttons */
+.ob-appshots-arrow {
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 0.053rem solid var(--accent-cyan);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.8rem;
+  cursor: pointer;
+  color: var(--accent-cyan);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.18s;
+  z-index: 5;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
-.ob-appshots-row img {
-  border-radius: 1.474rem;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+.ob-appshots-arrow--prev { left: 0; }
+.ob-appshots-arrow--next { right: 0; }
+
+.ob-appshots-arrow:hover {
+  background: var(--accent-cyan);
+  color: var(--bg-white);
+  box-shadow: 0 6px 20px rgba(8,75,129,0.18);
+  transform: translateY(-50%) scale(1.08);
 }
 
-.ob-appshots-row .ob-shot-center {
-  width: 17.05rem;
+/* Scrollable track wrapper */
+.ob-appshots-track-wrap {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+  padding: 2.5rem 0 2.5rem;  /* room for drop-shadow */
+}
+
+.ob-appshots-track-wrap::-webkit-scrollbar { display: none; }
+
+/* Inner track: flex row of slides */
+.ob-appshots-track {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.4rem;
+  width: max-content;
+  padding: 0 calc(50% - 7.5rem); /* padding centers slide 0 with empty space on the left */
+}
+
+/* Individual slide */
+.ob-appshots-slide {
+  flex-shrink: 0;
+  width: 15rem;
+  scroll-snap-align: center;
+  transition: transform 0.35s ease, opacity 0.35s ease, box-shadow 0.35s ease;
+  transform: scale(0.88);
+  opacity: 0.5;
+  border-radius: 1.6rem;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* Centre/active slide: larger, fully opaque, lifted */
+.ob-appshots-slide--center,
+.ob-appshots-slide--active {
+  transform: scale(1.0);
+  opacity: 1;
+  box-shadow: 0 24px 60px rgba(8,75,129,0.18);
   z-index: 2;
 }
 
-.ob-appshots-row .ob-shot-side {
-  width: 15.74rem;
-  opacity: 0.85;
+.ob-appshots-slide img {
+  width: 100%;
+  display: block;
+  border-radius: 1.6rem;
+}
+
+/* Dot indicators */
+.ob-appshots-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.6rem;
+}
+
+.ob-appshots-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #d0d5dd;
+  border: none;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s, width 0.25s;
+  padding: 0;
+}
+
+.ob-appshots-dot.active {
+  background: #084B81;
+  width: 1.4rem;
+  border-radius: 0.35rem;
 }
 
 @media (max-width: 900px) {
-  .ob-appshots-row { flex-wrap: wrap; }
-  .ob-appshots-row .ob-shot-side { display: none; }
+  .ob-appshots-slide { width: 12rem; }
+  .ob-appshots-arrow { display: none; }
 }
 
 /* ---------------------------------------------------------------
@@ -545,10 +688,7 @@
   border: 0.042rem solid #006cc2;
 }
 
-.ob-redirect-btn--outline:hover {
-  background-color: rgba(0, 108, 194, 0.08);
-  transform: translateY(-2px);
-}
+
 
 @media (max-width: 900px) {
   .ob-redirect-card { padding: 3rem 1.8rem; }
@@ -557,8 +697,6 @@
 
 /* ---------------------------------------------------------------
    6. VIDEO / DEMO CARD
-   Figma node 3456:13352 — white rounded card with shadow, text +
-   bullet list on the left and the video thumbnail on the right.
 --------------------------------------------------------------- */
 .ob-video-section {
   padding: 2rem 0 5.5rem;
@@ -571,9 +709,9 @@
   gap: 3.5rem;
   align-items: center;
   background-color: var(--bg-white);
-  border-radius: 1.684rem; /* 32px */
+  border-radius: 1.684rem;
   box-shadow: 0 24px 54px rgba(0, 0, 0, 0.08);
-  padding: 3.2rem 3.2rem;
+  padding: 3.2rem;
 }
 
 .ob-video-title {
@@ -820,3 +958,8 @@
 }
 
 .ob-section-underline svg { width: 14.4rem; height: auto; margin-left: 27.5rem; }
+
+.ob-benefit-card {
+  border-radius: 1.75rem;
+  box-shadow: 0 4px 8px 0 rgba(113, 75, 103, 0.05);
+}

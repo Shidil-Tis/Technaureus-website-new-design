@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CatchWeight Solutions | Weight-Based Inventory for Odoo | Technaureus</title>
+  <meta name="description" content="CatchWeight Solutions from Technaureus simplify weight and volume-based inventory management in Odoo ERP — dual unit of measure, accurate costing, and regulatory compliance.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/industries.css">
+  <link rel="stylesheet" href="css/service-detail.css">
+  <link rel="stylesheet" href="css/catchweight.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body>
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-theme');
+  </script>
+
+  <!-- Dynamic Header Navigation Mount -->
+  <div id="navbar-container"></div>
+
+  <!-- Sticky brochure tab -->
+  <a href="img/catchweight_brochure.pdf" class="cw-brochure-tab" download>Download Brochure</a>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1: Hero
+    ============================================================ -->
+    <section class="cw-hero">
+      <video class="cw-hero-bg-video" autoplay muted loop playsinline poster="img/catchweight_hero_poster.jpg">
+        <source src="img/catchweight.mp4" type="video/mp4">
+      </video>
+      <div class="cw-hero-overlay"></div>
+
+      <div class="container cw-hero-inner">
+        <span class="cw-eyebrow-badge">Catchweight Solution</span>
+
+        <h1 class="cw-hero-title">CatchWeight Solutions: Simplifying Complex Inventory Challenges</h1>
+        <p class="cw-hero-desc">Struggling with products that vary in weight or volume? Technaureus's CatchWeight Solutions are designed to address industry-specific challenges where accurate weight-based inventory management is critical. With our expertise, businesses can ensure precise stock control, seamless transactions, and enhanced efficiency.</p>
+
+        <div class="cw-hero-btns">
+          <a href="#contact-container" class="cw-hero-btn cw-hero-btn--outline">Let's Talk</a>
+          <a href="#" class="cw-hero-btn cw-hero-btn--solid">Visit Website</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: Trusted-by logo marquee
+    ============================================================ -->
+    <section class="cw-marquee-section">
+      <div class="cw-marquee-wrapper">
+        <div class="cw-marquee-track">
+          <div class="cw-marquee-item"><img src="img/Logoipsum1.png" alt="logo"></div>
+          <div class="cw-marquee-item"><img src="img/Logoipsum2.png" alt="logo"></div>
+          <div class="cw-marquee-item"><img src="img/Logoipsum3.png" alt="logo"></div>
+          <div class="cw-marquee-item"><img src="img/Logoipsum4.png" alt="logo"></div>
+          <div class="cw-marquee-item"><img src="img/Logoipsum5.png" alt="logo"></div>
+          <div class="cw-marquee-item"><img src="img/Logoipsum6.png" alt="logo"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: Why CatchWeight Solutions Matter (feature cards)
+         Reuses .sd-benefits-* / .sd-benefit-* card styles from
+         service-detail.css, same pattern Office Buddy's "Key
+         Features" grid reuses.
+    ============================================================ -->
+    <section class="sd-benefits-section cw-benefits-section">
+      <div class="container">
+        <div class="sd-benefits-header">
+          <h2 class="sd-benefits-title">Key Features of <span class="sd-accent">CatchWeight Solutions</span></h2>
+          <div class="sd-benefits-underline"></div>
+          <p style="font-family:var(--font-primary); font-weight:300; font-size:1rem; line-height:1.632rem; color:var(--base-dark); max-width:56rem; margin-top:1rem;">CatchWeight Solutions cater to industries where the actual weight or volume of products determines pricing, inventory, and sales. They provide:</p>
+        </div>
+
+        <div class="sd-benefits-grid">
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/cw_icon_inventory.png" alt=""></div>
+            <h3 class="sd-benefit-title">Accurate Inventory Management</h3>
+            <p class="sd-benefit-desc">Track and manage items with varying weights or measures effectively.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/cw_icon_costing.png" alt=""></div>
+            <h3 class="sd-benefit-title">Improved Costing</h3>
+            <p class="sd-benefit-desc">Ensure accurate pricing based on real product weight or volume.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/cw_icon_compliance.png" alt=""></div>
+            <h3 class="sd-benefit-title">Regulatory Compliance</h3>
+            <p class="sd-benefit-desc">Meet industry-specific standards and regulations effortlessly.</p>
+          </div>
+
+          <div class="sd-benefit-card">
+            <div class="sd-benefit-icon"><img src="img/cw_icon_efficiency.png" alt=""></div>
+            <h3 class="sd-benefit-title">Enhanced Efficiency</h3>
+            <p class="sd-benefit-desc">Reduce manual interventions and errors with automated processes.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: Key Features of Our CatchWeight Solutions
+         (accordion) — reuses .ind-accordion / .hover-accordion,
+         same pattern as Office Buddy's "Why Choose Office Buddy"
+         section, per request: cards above for features, accordion
+         below for the expandable feature list.
+    ============================================================ -->
+    <section class="ind-revolutionize-section">
+      <div class="container">
+        <div class="ind-revolutionize-header">
+          <h2 class="ind-revolutionize-title">Why Choose <span class="sd-accent">CatchWeight</span> </h2>
+        </div>
+
+        <div class="accordion ind-accordion hover-accordion" id="cw-features-accordion">
+
+          <!-- Item 1 (Active by default) -->
+          <div class="accordion-item active">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Dual Unit of Measure Support</h3>
+            </div>
+            <div class="accordion-content" style="max-height: 20rem;">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/cw_why_dual_uom.png" alt="Dual unit of measure support">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Maintain product records with two units of measure, such as pieces and kilograms or rolls and meters.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Seamless Weight-Based Transactions</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/cw_why_transactions.png" alt="Seamless weight-based transactions">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Process sales and purchases based on the actual weight or volume captured at checkout, ensuring accurate billing every time.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Customizable Reports</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/cw_why_reports.png" alt="Customizable reports">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Generate weight-based inventory and sales reports tailored to your business needs for better decision-making.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Real-Time Integration</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/cw_why_integration.png" alt="Real-time integration">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Sync CatchWeight data instantly with your Odoo inventory, sales, and accounting modules for up-to-date stock visibility.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h3 class="accordion-title">Multi-Industry Application</h3>
+            </div>
+            <div class="accordion-content">
+              <div class="ind-accordion-body">
+                <div class="ind-accordion-img-wrap">
+                  <img src="img/cw_why_multi_industry.png" alt="Multi-industry application">
+                </div>
+                <div class="ind-accordion-desc">
+                  <ul>
+                    <li>Apply CatchWeight logic across textiles, food, dairy, and distribution businesses — anywhere weight-based pricing matters.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: Industries Benefiting from CatchWeight Solutions
+         Reuses .ind-serve-* styling from industries.css
+    ============================================================ -->
+    <section class="ind-serve-section">
+      <div class="container">
+        <div class="ind-serve-header" style="text-align:center;">
+          <h2 class="ind-serve-title" style="text-transform:capitalize;">Industries Benefiting from <span class="sd-accent">CatchWeight Solutions</span></h2>
+          <p class="ind-serve-subtitle" style="margin:0 auto; text-align:center; max-width:48rem;">Our CatchWeight module for Odoo ERP is ideal for businesses in:</p>
+        </div>
+
+        <div class="ind-serve-list">
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v4l-4 3 4 3v6H4v-6l4-3-4-3V4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Textile Manufacturing</span>
+                <p class="ind-serve-item-desc">Track fabric rolls by both length and weight for precise stock and pricing control.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-3 3-5 6-5 9a5 5 0 0 0 10 0c0-3-2-6-5-9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Food Industry</span>
+                <p class="ind-serve-item-desc">Price and package products accurately when quantities vary batch to batch.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 10h16M6 10V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4M4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Dairy Industry</span>
+                <p class="ind-serve-item-desc">Manage milk, cheese, and other dairy goods sold by fluctuating weight or volume.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 16V6a1 1 0 0 1 1-1h9v11M13 16h8v-5l-3-4h-5v9ZM6.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm12 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Distribution</span>
+                <p class="ind-serve-item-desc">Keep weight-based stock accurate across warehouses and multiple delivery routes.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+
+          <div class="ind-serve-row">
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v6M12 9c-4 0-7 3-7 7v2h14v-2c0-4-3-7-7-7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Agriculture</span>
+                <p class="ind-serve-item-desc">Handle grain, produce, and livestock feed priced by weight, from harvest to sale.</p>
+              </div>
+            </div>
+            <div class="ind-serve-item">
+              <span class="ind-serve-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 9h18M3 9l1.5-5h15L21 9M3 9v9a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M8 13h8" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ind-serve-text">
+                <span class="ind-serve-item-title">Retail &amp; Warehousing</span>
+                <p class="ind-serve-item-desc">Give store and warehouse teams a single source of truth for weight-variable stock.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ind-serve-divider"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: Why Choose Technaureus for CatchWeight Solutions
+         Reuses .sd-why-list / .sd-why-item from service-detail.css
+         + a re-themed offset image frame.
+    ============================================================ -->
+    <section class="sd-why-section">
+      <div class="container">
+        <div class="why-choose-container">
+          <div class="why-choose-left" style="gap: 2.5rem;">
+            <div class="sd-benefits-header" style="margin-bottom: 0;">
+              <h2 class="sd-benefits-title" style="line-height:1.3;">Why Choose Technaureus for <span class="sd-accent">CatchWeight Solutions?</span></h2>
+              <div class="sd-benefits-underline"></div>
+            </div>
+
+            <div class="sd-why-list">
+              <div class="sd-why-item">
+                <span class="sd-why-icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 6.5L21 9l-5 4.5 1.5 7L12 17l-5.5 3.5L8 13.5 3 9l6.5-.5L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="sd-why-text">
+                  <span class="sd-why-item-title">Proven Expertise</span>
+                  <p class="sd-why-item-desc">Successfully implemented CatchWeight Solutions for global clients across industries.</p>
+                </div>
+              </div>
+
+              <div class="sd-why-item">
+                <span class="sd-why-icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 6.5L21 9l-5 4.5 1.5 7L12 17l-5.5 3.5L8 13.5 3 9l6.5-.5L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="sd-why-text">
+                  <span class="sd-why-item-title">Tailored Approach</span>
+                  <p class="sd-why-item-desc">Customization to meet the specific requirements of your business.</p>
+                </div>
+              </div>
+
+              <div class="sd-why-item">
+                <span class="sd-why-icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 6.5L21 9l-5 4.5 1.5 7L12 17l-5.5 3.5L8 13.5 3 9l6.5-.5L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="sd-why-text">
+                  <span class="sd-why-item-title">End-to-End Support</span>
+                  <p class="sd-why-item-desc">From implementation to training and post-deployment support.</p>
+                </div>
+              </div>
+
+              <div class="sd-why-item">
+                <span class="sd-why-icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 6.5L21 9l-5 4.5 1.5 7L12 17l-5.5 3.5L8 13.5 3 9l6.5-.5L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="sd-why-text">
+                  <span class="sd-why-item-title">Innovative Solutions</span>
+                  <p class="sd-why-item-desc">Designed to solve complex inventory challenges with ease.</p>
+                </div>
+              </div>
+
+              <div class="sd-why-item">
+                <span class="sd-why-icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 6.5L21 9l-5 4.5 1.5 7L12 17l-5.5 3.5L8 13.5 3 9l6.5-.5L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </span>
+                <div class="sd-why-text">
+                  <span class="sd-why-item-title">Scalable Technology</span>
+                  <p class="sd-why-item-desc">Built on Odoo ERP, so it scales seamlessly as your business grows.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cw-why-image-wrap">
+            <div class="cw-why-image-backdrop"></div>
+            <div class="cw-why-image-frame">
+              <img src="img/cw_why_choose.png" alt="CatchWeight solutions in a modern warehouse">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: FAQ (tabs + accordion, reuses .accordion JS)
+    ============================================================ -->
+    <section class="cw-faq-section">
+      <div class="container">
+        <div class="cw-faq-header">
+          <h2 class="cw-faq-title">Frequently Asked <span class="sd-accent">Questions</span></h2>
+          <p class="cw-faq-subtitle">Everything teams ask before rolling out CatchWeight Solutions. Still curious? Chat with us — a human replies in minutes.</p>
+        </div>
+
+        <div class="cw-faq-tabs" role="tablist">
+          <button type="button" class="cw-faq-tab active" data-tab-target="cw-faq-general">General</button>
+          <button type="button" class="cw-faq-tab" data-tab-target="cw-faq-features">Features</button>
+        </div>
+
+        <div class="cw-faq-panel active" id="cw-faq-general">
+          <div class="accordion cw-faq-accordion">
+            <div class="accordion-item active">
+              <div class="accordion-header">
+                <h3 class="accordion-title">What is a CatchWeight solution?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content" style="max-height: 8rem;">
+                <p class="accordion-text">A CatchWeight solution manages inventory and pricing for products whose actual weight or volume varies from unit to unit, such as meat, cheese, or textiles.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Does it work with Odoo Community Edition?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Yes. The CatchWeight module works with both Odoo Community Edition and Odoo Enterprise Edition.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Which industries benefit most?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Industries where products are priced by weight or volume — such as food, textiles, dairy, and distribution — benefit the most.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">How long does implementation take?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Most implementations are completed within a few weeks, depending on your existing Odoo setup and data complexity.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cw-faq-panel" id="cw-faq-features">
+          <div class="accordion cw-faq-accordion">
+            <div class="accordion-item active">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Can I use two units of measure for one product?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content" style="max-height: 8rem;">
+                <p class="accordion-text">Yes. You can track a single product using two units of measure, such as pieces and kilograms, or rolls and meters.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Are weight-based reports customizable?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Yes. Reports can be tailored to your business needs for better visibility into stock and sales.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3 class="accordion-title">Does it integrate with Odoo in real time?</h3>
+                <svg width="14" height="8" viewBox="0 0 14 8" fill="none" class="accordion-arrow"><path d="M1 1L7 7L13 1" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="accordion-content">
+                <p class="accordion-text">Yes. All weight-based transactions sync instantly with your Odoo inventory, sales, and accounting modules.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8: Transform Your Inventory Management Today (CTA)
+         Reuses .cta-section / .cta-inner / .cta-content / .cta-heading
+    ============================================================ -->
+    <section class="cta-section">
+      <div class="cta-inner">
+        <div class="bg-cta-glow" aria-hidden="true"></div>
+        <div class="cta-content">
+          <h2 class="cta-heading">Transform Your Inventory Management Today</h2>
+          <div class="cw-cta-btns">
+            <a href="#" class="cw-cta-btn cw-cta-btn--outline">Visit CatchWeight Website</a>
+            <a href="#contact-container" class="cw-cta-btn cw-cta-btn--solid">Talk to an Expert</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Contact Form Component Mount -->
+    <div id="contact-container"></div>
+  </main>
+
+  <!-- Dynamic Footer Component Mount -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+  <script>
+    // FAQ tab switcher (General / Features)
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabs = document.querySelectorAll('.cw-faq-tab');
+      const panels = document.querySelectorAll('.cw-faq-panel');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          panels.forEach(p => p.classList.remove('active'));
+          tab.classList.add('active');
+          document.getElementById(tab.dataset.tabTarget).classList.add('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -17,6 +17,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   initAccordion();
   initHoverAccordion();  // New for industries revolutionize section
   initTestimonialSlider();
+  initOfficeBuddyFaq();
+  initOfficeBuddyMarquee();
+  initOfficeBuddyAppShots();
+  initOfficeBuddyVideo();
 
   document.dispatchEvent(new CustomEvent('components:loaded'));
 });
@@ -363,4 +367,144 @@ function initTestimonialSlider() {
     currentIndex = (currentIndex + 1) % testimonials.length;
     renderTestimonials();
   });
+}
+/* =============================================================================
+   Office Buddy Page Components (Reusable)
+   ============================================================================= */
+
+export function initOfficeBuddyFaq() {
+  const tabs = document.querySelectorAll('.ob-faq-tab');
+  const panels = document.querySelectorAll('.ob-faq-panel');
+  if (!tabs.length) return;
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      const target = document.getElementById(tab.dataset.tabTarget);
+      if (target) target.classList.add('active');
+    });
+  });
+}
+
+export function initOfficeBuddyMarquee() {
+  const wrapper = document.querySelector('.ob-marquee-wrapper');
+  const track = document.getElementById('ob-marquee-track');
+  if (!track || !wrapper) return;
+
+  const baseItems = Array.from(track.children);
+  if (!baseItems.length) return;
+
+  const wrapperWidth = wrapper.getBoundingClientRect().width;
+
+  function trackWidth() {
+    return Array.from(track.children)
+      .reduce((sum, el) => sum + el.getBoundingClientRect().width, 0);
+  }
+
+  let safety = 0;
+  while (trackWidth() < wrapperWidth * 1.2 && safety < 25) {
+    baseItems.forEach(item => {
+      const clone = item.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      track.appendChild(clone);
+    });
+    safety++;
+  }
+
+  const filledSet = Array.from(track.children);
+  filledSet.forEach(item => {
+    const clone = item.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.appendChild(clone);
+  });
+
+  const PX_PER_SECOND = 55;
+  const distance = trackWidth() / 2;
+  const duration = Math.max(12, distance / PX_PER_SECOND);
+  track.style.animationDuration = duration + 's';
+}
+
+export function initOfficeBuddyAppShots() {
+  const track      = document.getElementById('ob-appshots-track');
+  const wrap       = document.getElementById('ob-appshots-track-wrap');
+  const prevBtn    = document.getElementById('ob-appshots-prev');
+  const nextBtn    = document.getElementById('ob-appshots-next');
+  const dotsWrap   = document.getElementById('ob-appshots-dots');
+  if (!track || !wrap || !prevBtn || !nextBtn || !dotsWrap) return;
+
+  const slides = Array.from(track.querySelectorAll('.ob-appshots-slide'));
+  if (!slides.length) return;
+
+  let current = 0;
+
+  dotsWrap.innerHTML = '';
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'ob-appshots-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+    dot.addEventListener('click', () => goTo(i));
+    dotsWrap.appendChild(dot);
+  });
+
+  function goTo(index) {
+    current = (index + slides.length) % slides.length;
+    const slideEl = slides[current];
+    const offset = slideEl.offsetLeft - (wrap.clientWidth / 2 - slideEl.clientWidth / 2);
+    wrap.scrollTo({ left: offset, behavior: 'smooth' });
+
+    dotsWrap.querySelectorAll('.ob-appshots-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+    });
+
+    slides.forEach((s, i) => {
+      const isActive = (i === current);
+      s.classList.toggle('ob-appshots-slide--active', isActive);
+      s.classList.toggle('ob-appshots-slide--center', isActive);
+    });
+  }
+
+  prevBtn.addEventListener('click', () => goTo(current - 1));
+  nextBtn.addEventListener('click', () => goTo(current + 1));
+
+  wrap.addEventListener('scroll', () => {
+    const center = wrap.scrollLeft + wrap.clientWidth / 2;
+    let closest = 0, minDist = Infinity;
+    slides.forEach((s, i) => {
+      const dist = Math.abs(s.offsetLeft + s.offsetWidth / 2 - center);
+      if (dist < minDist) { minDist = dist; closest = i; }
+    });
+    if (closest !== current) {
+      current = closest;
+      dotsWrap.querySelectorAll('.ob-appshots-dot').forEach((d, i) => {
+        d.classList.toggle('active', i === current);
+      });
+      slides.forEach((s, i) => {
+        const isActive = (i === current);
+        s.classList.toggle('ob-appshots-slide--active', isActive);
+        s.classList.toggle('ob-appshots-slide--center', isActive);
+      });
+    }
+  }, { passive: true });
+
+  goTo(0);
+}
+
+export function initOfficeBuddyVideo() {
+  const watchBtn   = document.getElementById('ob-watch-demo-btn');
+  const thumbBtn   = document.getElementById('ob-video-thumb-play');
+  const thumbnail  = document.getElementById('ob-video-thumbnail');
+  const videoEl    = document.getElementById('ob-demo-video');
+
+  if (!videoEl || !thumbnail) return;
+
+  function startVideo() {
+    thumbnail.style.display = 'none';
+    videoEl.style.display   = 'block';
+    if (typeof videoEl.play === 'function') videoEl.play();
+  }
+
+  if (watchBtn) watchBtn.addEventListener('click', startVideo);
+  if (thumbBtn) thumbBtn.addEventListener('click', startVideo);
 }
